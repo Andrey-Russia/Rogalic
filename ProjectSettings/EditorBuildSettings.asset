@@ -6,13 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/_project/DemoGenerated/Scenes/MainMenu.unity
-    guid: 064ee4910b31ec0458d2742566f60887
-  - enabled: 1
-    path: Assets/_project/DemoGenerated/Scenes/RogalikDemo.unity
-    guid: ca193eb9d765adb4a8887da3a9720668
-  - enabled: 1
-    path: Assets/_project/Scenes/SampleScene.unity
+    path: Assets/_Project/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
