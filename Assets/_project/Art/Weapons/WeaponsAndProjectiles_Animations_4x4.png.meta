@@ -1,0 +1,789 @@
+fileFormatVersion: 2
+guid: ee52217b00f2ed34cbd8f643b622720a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5804271620735618344
+    second: WeaponsAndProjectiles_Animations_4x4_0
+  - first:
+      213: 5028045446730822790
+    second: WeaponsAndProjectiles_Animations_4x4_1
+  - first:
+      213: 5050173719158959268
+    second: WeaponsAndProjectiles_Animations_4x4_2
+  - first:
+      213: -3886499727344972830
+    second: WeaponsAndProjectiles_Animations_4x4_3
+  - first:
+      213: 1053956401610804473
+    second: WeaponsAndProjectiles_Animations_4x4_4
+  - first:
+      213: -235078735331079976
+    second: WeaponsAndProjectiles_Animations_4x4_5
+  - first:
+      213: 7793181835604236083
+    second: WeaponsAndProjectiles_Animations_4x4_6
+  - first:
+      213: -5853549142849138906
+    second: WeaponsAndProjectiles_Animations_4x4_7
+  - first:
+      213: -9202103871934365118
+    second: WeaponsAndProjectiles_Animations_4x4_8
+  - first:
+      213: -4225046016373220515
+    second: WeaponsAndProjectiles_Animations_4x4_9
+  - first:
+      213: 1495764997780640097
+    second: WeaponsAndProjectiles_Animations_4x4_10
+  - first:
+      213: -4905515234089419685
+    second: WeaponsAndProjectiles_Animations_4x4_11
+  - first:
+      213: 8985820495669250556
+    second: WeaponsAndProjectiles_Animations_4x4_12
+  - first:
+      213: 3948376695079177399
+    second: WeaponsAndProjectiles_Animations_4x4_13
+  - first:
+      213: -8369429071081371806
+    second: WeaponsAndProjectiles_Animations_4x4_14
+  - first:
+      213: 7636863182196959159
+    second: WeaponsAndProjectiles_Animations_4x4_15
+  - first:
+      213: -3050771607410591933
+    second: WeaponsAndProjectiles_Animations_4x4_16
+  - first:
+      213: -6265123879303881428
+    second: WeaponsAndProjectiles_Animations_4x4_17
+  - first:
+      213: 7107902436702929648
+    second: WeaponsAndProjectiles_Animations_4x4_18
+  - first:
+      213: 1467791518805456536
+    second: WeaponsAndProjectiles_Animations_4x4_19
+  - first:
+      213: 2307456604644299089
+    second: WeaponsAndProjectiles_Animations_4x4_20
+  - first:
+      213: -6038929622251897805
+    second: WeaponsAndProjectiles_Animations_4x4_21
+  - first:
+      213: 3941872830620426956
+    second: WeaponsAndProjectiles_Animations_4x4_22
+  - first:
+      213: 1129472630040829436
+    second: WeaponsAndProjectiles_Animations_4x4_23
+  - first:
+      213: 4154166796345180062
+    second: WeaponsAndProjectiles_Animations_4x4_24
+  - first:
+      213: 3891191007445515793
+    second: WeaponsAndProjectiles_Animations_4x4_25
+  - first:
+      213: 1765896479392277208
+    second: WeaponsAndProjectiles_Animations_4x4_26
+  - first:
+      213: -7459009922445155255
+    second: WeaponsAndProjectiles_Animations_4x4_27
+  - first:
+      213: -7270932621266681526
+    second: WeaponsAndProjectiles_Animations_4x4_28
+  - first:
+      213: 1552809963981421946
+    second: WeaponsAndProjectiles_Animations_4x4_29
+  - first:
+      213: -4593639358869896322
+    second: WeaponsAndProjectiles_Animations_4x4_30
+  - first:
+      213: -448083390559494328
+    second: WeaponsAndProjectiles_Animations_4x4_31
+  - first:
+      213: -3611976004564680422
+    second: WeaponsAndProjectiles_Animations_4x4_32
+  - first:
+      213: 3330399900382790661
+    second: WeaponsAndProjectiles_Animations_4x4_33
+  - first:
+      213: 2156903623747266912
+    second: WeaponsAndProjectiles_Animations_4x4_34
+  - first:
+      213: -304807725957749575
+    second: WeaponsAndProjectiles_Animations_4x4_35
+  - first:
+      213: 4414592502107032284
+    second: WeaponsAndProjectiles_Animations_4x4_36
+  - first:
+      213: -4832654990674725524
+    second: WeaponsAndProjectiles_Animations_4x4_37
+  - first:
+      213: -3106871714251060356
+    second: WeaponsAndProjectiles_Animations_4x4_38
+  - first:
+      213: 8130808355605057624
+    second: WeaponsAndProjectiles_Animations_4x4_39
+  - first:
+      213: 23003018516254752
+    second: WeaponsAndProjectiles_Animations_4x4_40
+  - first:
+      213: 2394753867674984938
+    second: WeaponsAndProjectiles_Animations_4x4_41
+  - first:
+      213: 7914112667380467184
+    second: WeaponsAndProjectiles_Animations_4x4_42
+  - first:
+      213: 981492631990516483
+    second: WeaponsAndProjectiles_Animations_4x4_43
+  - first:
+      213: -3816625737640241678
+    second: WeaponsAndProjectiles_Animations_4x4_44
+  - first:
+      213: -1021837554705489673
+    second: WeaponsAndProjectiles_Animations_4x4_45
+  - first:
+      213: 2422040491344828782
+    second: WeaponsAndProjectiles_Animations_4x4_46
+  - first:
+      213: 2343179744982460508
+    second: WeaponsAndProjectiles_Animations_4x4_47
+  - first:
+      213: 5605806169142269611
+    second: WeaponsAndProjectiles_Animations_4x4_48
+  - first:
+      213: 1565675529246752296
+    second: WeaponsAndProjectiles_Animations_4x4_49
+  - first:
+      213: 4587563440896840743
+    second: WeaponsAndProjectiles_Animations_4x4_50
+  - first:
+      213: -2390051570802553771
+    second: WeaponsAndProjectiles_Animations_4x4_51
+  - first:
+      213: -3929343177057363743
+    second: WeaponsAndProjectiles_Animations_4x4_52
+  - first:
+      213: 1144939409952202881
+    second: WeaponsAndProjectiles_Animations_4x4_53
+  - first:
+      213: -3214104969206289028
+    second: WeaponsAndProjectiles_Animations_4x4_54
+  - first:
+      213: 1636719471185060815
+    second: WeaponsAndProjectiles_Animations_4x4_55
+  - first:
+      213: -7475334057262703825
+    second: WeaponsAndProjectiles_Animations_4x4_56
+  - first:
+      213: -5710078113754648882
+    second: WeaponsAndProjectiles_Animations_4x4_57
+  - first:
+      213: -6960024110769822742
+    second: WeaponsAndProjectiles_Animations_4x4_58
+  - first:
+      213: 9210884760719735042
+    second: WeaponsAndProjectiles_Animations_4x4_59
+  - first:
+      213: 2270127204241503635
+    second: WeaponsAndProjectiles_Animations_4x4_60
+  - first:
+      213: 8351870630320304148
+    second: WeaponsAndProjectiles_Animations_4x4_61
+  - first:
+      213: 2637999169129523799
+    second: WeaponsAndProjectiles_Animations_4x4_62
+  - first:
+      213: -5333848569967831340
+    second: WeaponsAndProjectiles_Animations_4x4_63
+  - first:
+      213: 6467083330191206230
+    second: WeaponsAndProjectiles_Animations_4x4_64
+  - first:
+      213: 8314369348287038007
+    second: WeaponsAndProjectiles_Animations_4x4_65
+  - first:
+      213: -6041916164131528951
+    second: WeaponsAndProjectiles_Animations_4x4_66
+  - first:
+      213: -7984208901474827675
+    second: WeaponsAndProjectiles_Animations_4x4_67
+  - first:
+      213: -5949196656981840412
+    second: WeaponsAndProjectiles_Animations_4x4_68
+  - first:
+      213: 3342037567032574484
+    second: WeaponsAndProjectiles_Animations_4x4_69
+  - first:
+      213: -1094223359830186598
+    second: WeaponsAndProjectiles_Animations_4x4_70
+  - first:
+      213: 1133416271052621552
+    second: WeaponsAndProjectiles_Animations_4x4_71
+  - first:
+      213: -5019296471219462157
+    second: WeaponsAndProjectiles_Animations_4x4_72
+  - first:
+      213: 533831188927125800
+    second: WeaponsAndProjectiles_Animations_4x4_73
+  - first:
+      213: -7995377258477953509
+    second: WeaponsAndProjectiles_Animations_4x4_74
+  - first:
+      213: 2767108225801354846
+    second: WeaponsAndProjectiles_Animations_4x4_75
+  - first:
+      213: -6716895472683707865
+    second: WeaponsAndProjectiles_Animations_4x4_76
+  - first:
+      213: 2614511724380204886
+    second: WeaponsAndProjectiles_Animations_4x4_77
+  - first:
+      213: -7570154402674440571
+    second: WeaponsAndProjectiles_Animations_4x4_78
+  - first:
+      213: -5454622510840975973
+    second: WeaponsAndProjectiles_Animations_4x4_79
+  - first:
+      213: -4920171991416570574
+    second: WeaponsAndProjectiles_Animations_4x4_80
+  - first:
+      213: -3107774164813297547
+    second: WeaponsAndProjectiles_Animations_4x4_81
+  - first:
+      213: -4551116507603408231
+    second: WeaponsAndProjectiles_Animations_4x4_82
+  - first:
+      213: 6979306745234444469
+    second: WeaponsAndProjectiles_Animations_4x4_83
+  - first:
+      213: -7704271544774972054
+    second: WeaponsAndProjectiles_Animations_4x4_84
+  - first:
+      213: 7733275366106173589
+    second: WeaponsAndProjectiles_Animations_4x4_85
+  - first:
+      213: 4100432846515968278
+    second: WeaponsAndProjectiles_Animations_4x4_86
+  - first:
+      213: -3340986823872882417
+    second: WeaponsAndProjectiles_Animations_4x4_87
+  - first:
+      213: 5133537239454392191
+    second: WeaponsAndProjectiles_Animations_4x4_88
+  - first:
+      213: -7844709988538860473
+    second: WeaponsAndProjectiles_Animations_4x4_89
+  - first:
+      213: -4983676798381937319
+    second: WeaponsAndProjectiles_Animations_4x4_90
+  - first:
+      213: 6370776997551948169
+    second: WeaponsAndProjectiles_Animations_4x4_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 313
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d23c2a96b5137fa0800000000000000
+      internalID: -5804271620735618344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68439eea1b437c540800000000000000
+      internalID: 5028045446730822790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acab789d32d51640800000000000000
+      internalID: 5050173719158959268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb43fbe611601ac0800000000000000
+      internalID: -3886499727344972830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcc2ce53c760ae00800000000000000
+      internalID: 1053956401610804473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8c75eb225dcbcf0800000000000000
+      internalID: -235078735331079976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3379735e691f62c60800000000000000
+      internalID: 7793181835604236083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f4f29611404cea0800000000000000
+      internalID: -5853549142849138906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2420b17884f8b4080800000000000000
+      internalID: -9202103871934365118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b156a880f9d55c0800000000000000
+      internalID: -4225046016373220515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1619d20375602c410800000000000000
+      internalID: 1495764997780640097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c35d792eb1cebb0800000000000000
+      internalID: -4905515234089419685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf94ac3c12c04bc70800000000000000
+      internalID: 8985820495669250556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc00ad4fa37bc630800000000000000
+      internalID: 3948376695079177399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2670e5d5a90d9db80800000000000000
+      internalID: -8369429071081371806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponsAndProjectiles_Animations_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7eb153a969bf960800000000000000
+      internalID: 7636863182196959159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5b3f71fa09d65b640ac6627bbb2c5940
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      WeaponsAndProjectiles_Animations_4x4_0: -5804271620735618344
+      WeaponsAndProjectiles_Animations_4x4_1: 5028045446730822790
+      WeaponsAndProjectiles_Animations_4x4_10: 1495764997780640097
+      WeaponsAndProjectiles_Animations_4x4_11: -4905515234089419685
+      WeaponsAndProjectiles_Animations_4x4_12: 8985820495669250556
+      WeaponsAndProjectiles_Animations_4x4_13: 3948376695079177399
+      WeaponsAndProjectiles_Animations_4x4_14: -8369429071081371806
+      WeaponsAndProjectiles_Animations_4x4_15: 7636863182196959159
+      WeaponsAndProjectiles_Animations_4x4_2: 5050173719158959268
+      WeaponsAndProjectiles_Animations_4x4_3: -3886499727344972830
+      WeaponsAndProjectiles_Animations_4x4_4: 1053956401610804473
+      WeaponsAndProjectiles_Animations_4x4_5: -235078735331079976
+      WeaponsAndProjectiles_Animations_4x4_6: 7793181835604236083
+      WeaponsAndProjectiles_Animations_4x4_7: -5853549142849138906
+      WeaponsAndProjectiles_Animations_4x4_8: -9202103871934365118
+      WeaponsAndProjectiles_Animations_4x4_9: -4225046016373220515
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

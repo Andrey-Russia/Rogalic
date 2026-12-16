@@ -1,0 +1,1698 @@
+fileFormatVersion: 2
+guid: d93f95c2e8af8f54596ca48b57e9be22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4588528133308612000
+    second: VaultWarden_Animations_8x8_0
+  - first:
+      213: 6247454522568940276
+    second: VaultWarden_Animations_8x8_1
+  - first:
+      213: -2817910676514612236
+    second: VaultWarden_Animations_8x8_2
+  - first:
+      213: 1537914987307676946
+    second: VaultWarden_Animations_8x8_3
+  - first:
+      213: -8590068211016835932
+    second: VaultWarden_Animations_8x8_4
+  - first:
+      213: -7818101436219262740
+    second: VaultWarden_Animations_8x8_5
+  - first:
+      213: 2883574922364489636
+    second: VaultWarden_Animations_8x8_6
+  - first:
+      213: -1638821827411762881
+    second: VaultWarden_Animations_8x8_7
+  - first:
+      213: 3061641230203663595
+    second: VaultWarden_Animations_8x8_8
+  - first:
+      213: 6039596293935841817
+    second: VaultWarden_Animations_8x8_9
+  - first:
+      213: 152118603352679756
+    second: VaultWarden_Animations_8x8_10
+  - first:
+      213: -4282325436760143302
+    second: VaultWarden_Animations_8x8_11
+  - first:
+      213: -8284210037635618126
+    second: VaultWarden_Animations_8x8_12
+  - first:
+      213: 7404684941685669739
+    second: VaultWarden_Animations_8x8_13
+  - first:
+      213: -5768993966274286620
+    second: VaultWarden_Animations_8x8_14
+  - first:
+      213: 132542087916097804
+    second: VaultWarden_Animations_8x8_15
+  - first:
+      213: 6108405427281080970
+    second: VaultWarden_Animations_8x8_16
+  - first:
+      213: -48637670418063696
+    second: VaultWarden_Animations_8x8_17
+  - first:
+      213: -5330551811949797048
+    second: VaultWarden_Animations_8x8_18
+  - first:
+      213: -7658315370732351547
+    second: VaultWarden_Animations_8x8_19
+  - first:
+      213: -1270004483734522458
+    second: VaultWarden_Animations_8x8_20
+  - first:
+      213: 2346413136030472406
+    second: VaultWarden_Animations_8x8_21
+  - first:
+      213: -2771046128295837590
+    second: VaultWarden_Animations_8x8_22
+  - first:
+      213: -237503453892066183
+    second: VaultWarden_Animations_8x8_23
+  - first:
+      213: 2926642965953157035
+    second: VaultWarden_Animations_8x8_24
+  - first:
+      213: 5602221145122849484
+    second: VaultWarden_Animations_8x8_25
+  - first:
+      213: -1559915406942472141
+    second: VaultWarden_Animations_8x8_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 78
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adfeb3b60abdaf30800000000000000
+      internalID: 4588528133308612000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa1120b9ca63b650800000000000000
+      internalID: 6247454522568940276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_2
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbd09d6b25c4e8d0800000000000000
+      internalID: -2817910676514612236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_3
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21539316885c75510800000000000000
+      internalID: 1537914987307676946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_4
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac57f56972f9c880800000000000000
+      internalID: -8590068211016835932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_5
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8fd247a26808390800000000000000
+      internalID: -7818101436219262740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_6
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af82c23d14840820800000000000000
+      internalID: 2883574922364489636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_7
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3127f61b3cb149e0800000000000000
+      internalID: -1638821827411762881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4baf34a722d7a20800000000000000
+      internalID: 3061641230203663595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_9
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912cfc684d4f0d350800000000000000
+      internalID: 6039596293935841817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_10
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45a094501f6c1200800000000000000
+      internalID: 152118603352679756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_11
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3aca4934bf1294c0800000000000000
+      internalID: -4282325436760143302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_12
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bae006ccd2980d80800000000000000
+      internalID: -8284210037635618126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_13
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fbbd609b9b2c660800000000000000
+      internalID: 7404684941685669739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_14
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb69d89d8a60ffa0800000000000000
+      internalID: -5768993966274286620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_15
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c011704a352e6d100800000000000000
+      internalID: 132542087916097804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8238255f5a65c450800000000000000
+      internalID: 6108405427281080970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be5704eb44335ff0800000000000000
+      internalID: -48637670418063696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_18
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841eae79e531606b0800000000000000
+      internalID: -5330551811949797048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_19
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf859deeb238b590800000000000000
+      internalID: -7658315370732351547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_20
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5b9db96a9006ee0800000000000000
+      internalID: -1270004483734522458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_21
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8186db052209020800000000000000
+      internalID: 2346413136030472406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_22
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6084ba5a344b89d0800000000000000
+      internalID: -2771046128295837590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_23
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974c5d5fdd734bcf0800000000000000
+      internalID: -237503453892066183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_24
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7980285468d9820800000000000000
+      internalID: 2926642965953157035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2ca3c13761fbd40800000000000000
+      internalID: 5602221145122849484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_26
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338f881c3311a5ae0800000000000000
+      internalID: -1559915406942472141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_27
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70fad65d84082044db4f1309ed30a135
+      internalID: -2032588516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_28
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3931d6d6c17e374428eec26cbe043cbf
+      internalID: -201974174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_29
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9a44c3e0e1b804ca9fec15378ac7dd
+      internalID: -1617658774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_30
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe6b09e572c2e2643b6dcaaaba6d9a59
+      internalID: -1789626768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_31
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6c3ad324ae9bd4e8b82bee0718a842
+      internalID: 234901003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_32
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d35098891fb04543b875b958f8b73f2
+      internalID: 579131376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_33
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a20bb45c1450c74fa8b8fdce7c9a91b
+      internalID: -1972282132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_34
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7d42e8b18bcd06449762fbe9332cd96
+      internalID: 1862470302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_35
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 545a15b46c635ce46ada8d5a5bd4e0e2
+      internalID: 761225260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_36
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc61365d7434bf4d92b552b78e9007c
+      internalID: 177936515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_37
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0147636c58bca244e90599660ba868be
+      internalID: -2097673677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_38
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 250e27182c9e5ec46aa80082a0002d8c
+      internalID: 2121469340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_39
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4da98055f41f2045867bfabee33b6da
+      internalID: -1195489196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_40
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6de3c3d87b29a614bb7a4f8c5d192157
+      internalID: -1861488317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_41
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82405a938c63e9c488ed83b53da04427
+      internalID: -1695064965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_42
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 076cab8dedad13c49b33f9e69ac90801
+      internalID: 1097629770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_43
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 184ac89b7d0a9cb43ae878c90d4c7fee
+      internalID: -1052383571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_44
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f12a0b27a2bce14a9d0f0788703f98c
+      internalID: 245869839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_45
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f5b7f046b32b6b4b8b97b7508ed315a
+      internalID: -760271289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_46
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fd0bcc79c7d8e44f872f8afcf1ac390
+      internalID: -1424937122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_47
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e4a104a6aa14994a8b49ea2925e8afb
+      internalID: 1032979508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_48
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ace8e4e3211afd43b97829218c6052f
+      internalID: -320231547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_49
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb3c0a720f177bf4eba1780224973f68
+      internalID: -1505358053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_50
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b69985f0ae65b18468f00983ee36ff4b
+      internalID: -750241291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_51
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d5891e6c837a54db0bd4af1d1b7d59
+      internalID: 792296280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_52
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6de57bd18cca19a46abb73640a7cd918
+      internalID: -431531272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_53
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 279e6b405afbe1244bcaf0d329bb96b5
+      internalID: 2035109817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_54
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f8be354ea015de4d8c6fba2fb44ec61
+      internalID: -1430015239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_55
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52beb8261c33c2d40afafdf933fc3f3d
+      internalID: -514092621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_56
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 480d557ed3dd1104abae9adc73ee391d
+      internalID: -484327884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_57
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bf2ddb5d65723047b4da59e94df1b86
+      internalID: 350566860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_58
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a7061dd9137b5244828e997a6e53b4c
+      internalID: -159016564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_59
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d41cc7b40dffd6c4ebcc115600b56666
+      internalID: -1009290977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_60
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eea8c72c5a6db0e408c1e9e3815eb289
+      internalID: 1478680755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_61
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df3ece2752eaf074fb507ef9b5d6fc86
+      internalID: 991178124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_62
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c3efa322516734baa95bfb53759729
+      internalID: 1958094797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaultWarden_Animations_8x8_63
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c1de4039d2994341ae2d9d2760c8164
+      internalID: -359472414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e5ed43827edd86140bdf2be5bfced3c5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":156.0,"y":156.0},"gridSpriteOffset":{"x":3.0,"y":3.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      VaultWarden_Animations_8x8_0: 4588528133308612000
+      VaultWarden_Animations_8x8_1: 6247454522568940276
+      VaultWarden_Animations_8x8_10: 152118603352679756
+      VaultWarden_Animations_8x8_11: -4282325436760143302
+      VaultWarden_Animations_8x8_12: -8284210037635618126
+      VaultWarden_Animations_8x8_13: 7404684941685669739
+      VaultWarden_Animations_8x8_14: -5768993966274286620
+      VaultWarden_Animations_8x8_15: 132542087916097804
+      VaultWarden_Animations_8x8_16: 6108405427281080970
+      VaultWarden_Animations_8x8_17: -48637670418063696
+      VaultWarden_Animations_8x8_18: -5330551811949797048
+      VaultWarden_Animations_8x8_19: -7658315370732351547
+      VaultWarden_Animations_8x8_2: -2817910676514612236
+      VaultWarden_Animations_8x8_20: -1270004483734522458
+      VaultWarden_Animations_8x8_21: 2346413136030472406
+      VaultWarden_Animations_8x8_22: -2771046128295837590
+      VaultWarden_Animations_8x8_23: -237503453892066183
+      VaultWarden_Animations_8x8_24: 2926642965953157035
+      VaultWarden_Animations_8x8_25: 5602221145122849484
+      VaultWarden_Animations_8x8_26: -1559915406942472141
+      VaultWarden_Animations_8x8_27: -2032588516
+      VaultWarden_Animations_8x8_28: -201974174
+      VaultWarden_Animations_8x8_29: -1617658774
+      VaultWarden_Animations_8x8_3: 1537914987307676946
+      VaultWarden_Animations_8x8_30: -1789626768
+      VaultWarden_Animations_8x8_31: 234901003
+      VaultWarden_Animations_8x8_32: 579131376
+      VaultWarden_Animations_8x8_33: -1972282132
+      VaultWarden_Animations_8x8_34: 1862470302
+      VaultWarden_Animations_8x8_35: 761225260
+      VaultWarden_Animations_8x8_36: 177936515
+      VaultWarden_Animations_8x8_37: -2097673677
+      VaultWarden_Animations_8x8_38: 2121469340
+      VaultWarden_Animations_8x8_39: -1195489196
+      VaultWarden_Animations_8x8_4: -8590068211016835932
+      VaultWarden_Animations_8x8_40: -1861488317
+      VaultWarden_Animations_8x8_41: -1695064965
+      VaultWarden_Animations_8x8_42: 1097629770
+      VaultWarden_Animations_8x8_43: -1052383571
+      VaultWarden_Animations_8x8_44: 245869839
+      VaultWarden_Animations_8x8_45: -760271289
+      VaultWarden_Animations_8x8_46: -1424937122
+      VaultWarden_Animations_8x8_47: 1032979508
+      VaultWarden_Animations_8x8_48: -320231547
+      VaultWarden_Animations_8x8_49: -1505358053
+      VaultWarden_Animations_8x8_5: -7818101436219262740
+      VaultWarden_Animations_8x8_50: -750241291
+      VaultWarden_Animations_8x8_51: 792296280
+      VaultWarden_Animations_8x8_52: -431531272
+      VaultWarden_Animations_8x8_53: 2035109817
+      VaultWarden_Animations_8x8_54: -1430015239
+      VaultWarden_Animations_8x8_55: -514092621
+      VaultWarden_Animations_8x8_56: -484327884
+      VaultWarden_Animations_8x8_57: 350566860
+      VaultWarden_Animations_8x8_58: -159016564
+      VaultWarden_Animations_8x8_59: -1009290977
+      VaultWarden_Animations_8x8_6: 2883574922364489636
+      VaultWarden_Animations_8x8_60: 1478680755
+      VaultWarden_Animations_8x8_61: 991178124
+      VaultWarden_Animations_8x8_62: 1958094797
+      VaultWarden_Animations_8x8_63: -359472414
+      VaultWarden_Animations_8x8_7: -1638821827411762881
+      VaultWarden_Animations_8x8_8: 3061641230203663595
+      VaultWarden_Animations_8x8_9: 6039596293935841817
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

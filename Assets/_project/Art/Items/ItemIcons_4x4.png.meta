@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: c819eb5970c30224aacff19e0ec962f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7120745519568045048
+    second: ItemIcons_4x4_0
+  - first:
+      213: -5753031344711858466
+    second: ItemIcons_4x4_1
+  - first:
+      213: -2380772330847569961
+    second: ItemIcons_4x4_2
+  - first:
+      213: 745286922518725361
+    second: ItemIcons_4x4_3
+  - first:
+      213: 4856963771194348366
+    second: ItemIcons_4x4_4
+  - first:
+      213: -2279821130582003822
+    second: ItemIcons_4x4_5
+  - first:
+      213: 3119996163895493442
+    second: ItemIcons_4x4_6
+  - first:
+      213: -3446176884326509529
+    second: ItemIcons_4x4_7
+  - first:
+      213: 4588428972762643032
+    second: ItemIcons_4x4_8
+  - first:
+      213: -924056377740188081
+    second: ItemIcons_4x4_9
+  - first:
+      213: 8637897781904354309
+    second: ItemIcons_4x4_10
+  - first:
+      213: 5131222101890949511
+    second: ItemIcons_4x4_11
+  - first:
+      213: 3068107366215453766
+    second: ItemIcons_4x4_12
+  - first:
+      213: 4584781450456859902
+    second: ItemIcons_4x4_13
+  - first:
+      213: -6398936807656575920
+    second: ItemIcons_4x4_14
+  - first:
+      213: 4917112561894594318
+    second: ItemIcons_4x4_15
+  - first:
+      213: -5572504602335141114
+    second: ItemIcons_4x4_16
+  - first:
+      213: -4693897077596709087
+    second: ItemIcons_4x4_17
+  - first:
+      213: -6217967938753616516
+    second: ItemIcons_4x4_18
+  - first:
+      213: -8753539485588778781
+    second: ItemIcons_4x4_19
+  - first:
+      213: 2462040618400663242
+    second: ItemIcons_4x4_20
+  - first:
+      213: 1919732019683597729
+    second: ItemIcons_4x4_21
+  - first:
+      213: -799807336316829346
+    second: ItemIcons_4x4_22
+  - first:
+      213: -7132894304580308009
+    second: ItemIcons_4x4_23
+  - first:
+      213: -1769159170942855989
+    second: ItemIcons_4x4_24
+  - first:
+      213: -6711673102353904210
+    second: ItemIcons_4x4_25
+  - first:
+      213: -6532438562537291099
+    second: ItemIcons_4x4_26
+  - first:
+      213: 1939781269664579469
+    second: ItemIcons_4x4_27
+  - first:
+      213: 116293993329991138
+    second: ItemIcons_4x4_28
+  - first:
+      213: -1066514422529369419
+    second: ItemIcons_4x4_29
+  - first:
+      213: 6976494932365824645
+    second: ItemIcons_4x4_30
+  - first:
+      213: -4372797155315234059
+    second: ItemIcons_4x4_31
+  - first:
+      213: 1447327409519580077
+    second: ItemIcons_4x4_32
+  - first:
+      213: 3106246071670485528
+    second: ItemIcons_4x4_33
+  - first:
+      213: -8345335298798842078
+    second: ItemIcons_4x4_34
+  - first:
+      213: -1772901129498198206
+    second: ItemIcons_4x4_35
+  - first:
+      213: 3949151483995555368
+    second: ItemIcons_4x4_36
+  - first:
+      213: -1567514788781635591
+    second: ItemIcons_4x4_37
+  - first:
+      213: -8135421213240001164
+    second: ItemIcons_4x4_38
+  - first:
+      213: 5170897750845963931
+    second: ItemIcons_4x4_39
+  - first:
+      213: 945129419527476008
+    second: ItemIcons_4x4_40
+  - first:
+      213: -6923483480472013060
+    second: ItemIcons_4x4_41
+  - first:
+      213: 7928171156634386985
+    second: ItemIcons_4x4_42
+  - first:
+      213: -1033808149608439272
+    second: ItemIcons_4x4_43
+  - first:
+      213: 752636969231868019
+    second: ItemIcons_4x4_44
+  - first:
+      213: -323750089533730544
+    second: ItemIcons_4x4_45
+  - first:
+      213: 5530070635938632560
+    second: ItemIcons_4x4_46
+  - first:
+      213: -1699560409731427528
+    second: ItemIcons_4x4_47
+  - first:
+      213: 3618897340391357010
+    second: ItemIcons_4x4_48
+  - first:
+      213: 3990526122028879976
+    second: ItemIcons_4x4_49
+  - first:
+      213: -7851188365067302983
+    second: ItemIcons_4x4_50
+  - first:
+      213: -8229736607391197396
+    second: ItemIcons_4x4_51
+  - first:
+      213: -903294610318209394
+    second: ItemIcons_4x4_52
+  - first:
+      213: 1634729241372282496
+    second: ItemIcons_4x4_53
+  - first:
+      213: 381467934835048622
+    second: ItemIcons_4x4_54
+  - first:
+      213: -3717632700958976166
+    second: ItemIcons_4x4_55
+  - first:
+      213: -6085071853241855852
+    second: ItemIcons_4x4_56
+  - first:
+      213: -2178665664945369592
+    second: ItemIcons_4x4_57
+  - first:
+      213: -4915813551796595648
+    second: ItemIcons_4x4_58
+  - first:
+      213: -4915615276098359603
+    second: ItemIcons_4x4_59
+  - first:
+      213: -6765480807032163943
+    second: ItemIcons_4x4_60
+  - first:
+      213: -3562282667264503552
+    second: ItemIcons_4x4_61
+  - first:
+      213: -7823691836414775373
+    second: ItemIcons_4x4_62
+  - first:
+      213: -1438364006905919607
+    second: ItemIcons_4x4_63
+  - first:
+      213: -3562761324593697177
+    second: ItemIcons_4x4_64
+  - first:
+      213: 4797698767872312915
+    second: ItemIcons_4x4_65
+  - first:
+      213: 8057727461628996265
+    second: ItemIcons_4x4_66
+  - first:
+      213: -5605762080603182525
+    second: ItemIcons_4x4_67
+  - first:
+      213: -6652011432268148849
+    second: ItemIcons_4x4_68
+  - first:
+      213: -6485502494556555987
+    second: ItemIcons_4x4_69
+  - first:
+      213: -8659089386235403351
+    second: ItemIcons_4x4_70
+  - first:
+      213: 8887835173618461653
+    second: ItemIcons_4x4_71
+  - first:
+      213: -1826463188294470118
+    second: ItemIcons_4x4_72
+  - first:
+      213: -5591083250796665109
+    second: ItemIcons_4x4_73
+  - first:
+      213: 8315999505074931351
+    second: ItemIcons_4x4_74
+  - first:
+      213: -6821061203432906335
+    second: ItemIcons_4x4_75
+  - first:
+      213: 2928773984876059857
+    second: ItemIcons_4x4_76
+  - first:
+      213: -1164171005203741347
+    second: ItemIcons_4x4_77
+  - first:
+      213: 6895816938069414202
+    second: ItemIcons_4x4_78
+  - first:
+      213: -1082031836368893560
+    second: ItemIcons_4x4_79
+  - first:
+      213: 1219234561114029961
+    second: ItemIcons_4x4_80
+  - first:
+      213: -8759614314883587118
+    second: ItemIcons_4x4_81
+  - first:
+      213: -3833366159938945640
+    second: ItemIcons_4x4_82
+  - first:
+      213: 4640025046118362085
+    second: ItemIcons_4x4_83
+  - first:
+      213: 4566835461470925195
+    second: ItemIcons_4x4_84
+  - first:
+      213: 4326215378673570289
+    second: ItemIcons_4x4_85
+  - first:
+      213: 1660535806921171951
+    second: ItemIcons_4x4_86
+  - first:
+      213: 8924256130080327700
+    second: ItemIcons_4x4_87
+  - first:
+      213: 981604776373818382
+    second: ItemIcons_4x4_88
+  - first:
+      213: -8302029482345607761
+    second: ItemIcons_4x4_89
+  - first:
+      213: -4821186842276219768
+    second: ItemIcons_4x4_90
+  - first:
+      213: -2483445551652022471
+    second: ItemIcons_4x4_91
+  - first:
+      213: -6396535140101612999
+    second: ItemIcons_4x4_92
+  - first:
+      213: -1209979802917824204
+    second: ItemIcons_4x4_93
+  - first:
+      213: -8311385135143460524
+    second: ItemIcons_4x4_94
+  - first:
+      213: 3272763039936420978
+    second: ItemIcons_4x4_95
+  - first:
+      213: -8914592497844489523
+    second: ItemIcons_4x4_96
+  - first:
+      213: 8774071925178403046
+    second: ItemIcons_4x4_97
+  - first:
+      213: 2961428899729175900
+    second: ItemIcons_4x4_98
+  - first:
+      213: 5323628136761287869
+    second: ItemIcons_4x4_99
+  - first:
+      213: -8865768122040614156
+    second: ItemIcons_4x4_100
+  - first:
+      213: -3171466148922334149
+    second: ItemIcons_4x4_101
+  - first:
+      213: 6954707655567568497
+    second: ItemIcons_4x4_102
+  - first:
+      213: 6284044054286203828
+    second: ItemIcons_4x4_103
+  - first:
+      213: 1452076497125968509
+    second: ItemIcons_4x4_104
+  - first:
+      213: 7046110611243816678
+    second: ItemIcons_4x4_105
+  - first:
+      213: 1325516374402668066
+    second: ItemIcons_4x4_106
+  - first:
+      213: -3587678884451556876
+    second: ItemIcons_4x4_107
+  - first:
+      213: 4813319300063859746
+    second: ItemIcons_4x4_108
+  - first:
+      213: -236018136024882689
+    second: ItemIcons_4x4_109
+  - first:
+      213: -8272434454611749303
+    second: ItemIcons_4x4_110
+  - first:
+      213: -1704663565687464093
+    second: ItemIcons_4x4_111
+  - first:
+      213: 8329039565167138469
+    second: ItemIcons_4x4_112
+  - first:
+      213: 6448390055111769542
+    second: ItemIcons_4x4_113
+  - first:
+      213: 5757645024993911904
+    second: ItemIcons_4x4_114
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 313
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ItemIcons_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3cecd9258f1d260800000000000000
+      internalID: 7120745519568045048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed603cc09702920b0800000000000000
+      internalID: -5753031344711858466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d770c0dd2cc5fed0800000000000000
+      internalID: -2380772330847569961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f20970e18ac75a00800000000000000
+      internalID: 745286922518725361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e431bfc01d6676340800000000000000
+      internalID: 4856963771194348366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fea30c2c27c50e0800000000000000
+      internalID: -2279821130582003822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24382990bf37c4b20800000000000000
+      internalID: 3119996163895493442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7245e80e168bc20d0800000000000000
+      internalID: -3446176884326509529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ab0a617df5daf30800000000000000
+      internalID: 4588428972762643032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46ac5cce971d23f0800000000000000
+      internalID: -924056377740188081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c2b80644affd770800000000000000
+      internalID: 8637897781904354309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781e7d6b053c53740800000000000000
+      internalID: 5131222101890949511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c0800e46b149a20800000000000000
+      internalID: 3068107366215453766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4084f107a60af30800000000000000
+      internalID: 4584781450456859902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c257f50e86237a0800000000000000
+      internalID: -6398936807656575920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItemIcons_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e079654b2d71d3440800000000000000
+      internalID: 4917112561894594318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f67464ab5dbe9194ebe1003f20b2022a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ItemIcons_4x4_0: 7120745519568045048
+      ItemIcons_4x4_1: -5753031344711858466
+      ItemIcons_4x4_10: 8637897781904354309
+      ItemIcons_4x4_11: 5131222101890949511
+      ItemIcons_4x4_12: 3068107366215453766
+      ItemIcons_4x4_13: 4584781450456859902
+      ItemIcons_4x4_14: -6398936807656575920
+      ItemIcons_4x4_15: 4917112561894594318
+      ItemIcons_4x4_2: -2380772330847569961
+      ItemIcons_4x4_3: 745286922518725361
+      ItemIcons_4x4_4: 4856963771194348366
+      ItemIcons_4x4_5: -2279821130582003822
+      ItemIcons_4x4_6: 3119996163895493442
+      ItemIcons_4x4_7: -3446176884326509529
+      ItemIcons_4x4_8: 4588428972762643032
+      ItemIcons_4x4_9: -924056377740188081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

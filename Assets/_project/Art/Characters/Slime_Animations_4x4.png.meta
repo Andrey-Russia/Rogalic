@@ -1,0 +1,765 @@
+fileFormatVersion: 2
+guid: a485e86b43ac1fb43b0e19a78de26a59
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3641869510267690293
+    second: Slime_Animations_4x4_0
+  - first:
+      213: 2595309031507712330
+    second: Slime_Animations_4x4_1
+  - first:
+      213: -5371995200789413033
+    second: Slime_Animations_4x4_2
+  - first:
+      213: -6818025038043439972
+    second: Slime_Animations_4x4_3
+  - first:
+      213: 8359960129597133229
+    second: Slime_Animations_4x4_4
+  - first:
+      213: 4522919652595687250
+    second: Slime_Animations_4x4_5
+  - first:
+      213: 104624323920944827
+    second: Slime_Animations_4x4_6
+  - first:
+      213: -2002703723470225822
+    second: Slime_Animations_4x4_7
+  - first:
+      213: -1345144056812689649
+    second: Slime_Animations_4x4_8
+  - first:
+      213: -6371460411880207401
+    second: Slime_Animations_4x4_9
+  - first:
+      213: 3883371886506870785
+    second: Slime_Animations_4x4_10
+  - first:
+      213: 7233117423777168225
+    second: Slime_Animations_4x4_11
+  - first:
+      213: 8700834074057322593
+    second: Slime_Animations_4x4_12
+  - first:
+      213: -1095090163310365779
+    second: Slime_Animations_4x4_13
+  - first:
+      213: -7076052522880547156
+    second: Slime_Animations_4x4_14
+  - first:
+      213: 1184951225161551010
+    second: Slime_Animations_4x4_15
+  - first:
+      213: -6369583754184139789
+    second: Slime_Animations_4x4_16
+  - first:
+      213: -4966777782139234616
+    second: Slime_Animations_4x4_17
+  - first:
+      213: -4445917575203677408
+    second: Slime_Animations_4x4_18
+  - first:
+      213: -1382746637273663166
+    second: Slime_Animations_4x4_19
+  - first:
+      213: 2957141055405004917
+    second: Slime_Animations_4x4_20
+  - first:
+      213: -2417298006116527141
+    second: Slime_Animations_4x4_21
+  - first:
+      213: 3216100375922228256
+    second: Slime_Animations_4x4_22
+  - first:
+      213: -3896028785356663712
+    second: Slime_Animations_4x4_23
+  - first:
+      213: 2689548372264509063
+    second: Slime_Animations_4x4_24
+  - first:
+      213: -7862113028586394792
+    second: Slime_Animations_4x4_25
+  - first:
+      213: -610392368075842933
+    second: Slime_Animations_4x4_26
+  - first:
+      213: 6306242539989444940
+    second: Slime_Animations_4x4_27
+  - first:
+      213: -1200349660700926184
+    second: Slime_Animations_4x4_28
+  - first:
+      213: -4373302931616429198
+    second: Slime_Animations_4x4_29
+  - first:
+      213: 4429857207600944074
+    second: Slime_Animations_4x4_30
+  - first:
+      213: -5946152820246754485
+    second: Slime_Animations_4x4_31
+  - first:
+      213: -6779022704140016383
+    second: Slime_Animations_4x4_32
+  - first:
+      213: 7274497232216137688
+    second: Slime_Animations_4x4_33
+  - first:
+      213: -4603608696182824215
+    second: Slime_Animations_4x4_34
+  - first:
+      213: 124188727550444524
+    second: Slime_Animations_4x4_35
+  - first:
+      213: 8099496416291822121
+    second: Slime_Animations_4x4_36
+  - first:
+      213: 1778316033128538615
+    second: Slime_Animations_4x4_37
+  - first:
+      213: -2184973025966953543
+    second: Slime_Animations_4x4_38
+  - first:
+      213: -4880823378782019961
+    second: Slime_Animations_4x4_39
+  - first:
+      213: -5045027094679671437
+    second: Slime_Animations_4x4_40
+  - first:
+      213: -8641138373068091878
+    second: Slime_Animations_4x4_41
+  - first:
+      213: 831847670374656068
+    second: Slime_Animations_4x4_42
+  - first:
+      213: -7009563539537617507
+    second: Slime_Animations_4x4_43
+  - first:
+      213: 7083655619894160261
+    second: Slime_Animations_4x4_44
+  - first:
+      213: 4057788050586514358
+    second: Slime_Animations_4x4_45
+  - first:
+      213: -7357149107553563819
+    second: Slime_Animations_4x4_46
+  - first:
+      213: -1451716772341079680
+    second: Slime_Animations_4x4_47
+  - first:
+      213: -5080804928333461092
+    second: Slime_Animations_4x4_48
+  - first:
+      213: -1446557788823688338
+    second: Slime_Animations_4x4_49
+  - first:
+      213: -2230637762012055287
+    second: Slime_Animations_4x4_50
+  - first:
+      213: 2050821486486450176
+    second: Slime_Animations_4x4_51
+  - first:
+      213: -6536659469672037474
+    second: Slime_Animations_4x4_52
+  - first:
+      213: 2547429142798398717
+    second: Slime_Animations_4x4_53
+  - first:
+      213: -1262744798272056260
+    second: Slime_Animations_4x4_54
+  - first:
+      213: 5425567725706950922
+    second: Slime_Animations_4x4_55
+  - first:
+      213: -3794339915072258704
+    second: Slime_Animations_4x4_56
+  - first:
+      213: 3113687032103091951
+    second: Slime_Animations_4x4_57
+  - first:
+      213: -8343729254998248430
+    second: Slime_Animations_4x4_58
+  - first:
+      213: 6238484325552163061
+    second: Slime_Animations_4x4_59
+  - first:
+      213: 2055083958480252429
+    second: Slime_Animations_4x4_60
+  - first:
+      213: -2226156289705871582
+    second: Slime_Animations_4x4_61
+  - first:
+      213: 749140079559391949
+    second: Slime_Animations_4x4_62
+  - first:
+      213: 6493073439993388380
+    second: Slime_Animations_4x4_63
+  - first:
+      213: -515918323895213281
+    second: Slime_Animations_4x4_64
+  - first:
+      213: -4761859764695138290
+    second: Slime_Animations_4x4_65
+  - first:
+      213: -4123057166085524413
+    second: Slime_Animations_4x4_66
+  - first:
+      213: -5572581366506316241
+    second: Slime_Animations_4x4_67
+  - first:
+      213: 6089413329560015786
+    second: Slime_Animations_4x4_68
+  - first:
+      213: 4033422583263256521
+    second: Slime_Animations_4x4_69
+  - first:
+      213: -6732590775878060772
+    second: Slime_Animations_4x4_70
+  - first:
+      213: -5407167599825017467
+    second: Slime_Animations_4x4_71
+  - first:
+      213: -843653044635452438
+    second: Slime_Animations_4x4_72
+  - first:
+      213: -8521381636721228750
+    second: Slime_Animations_4x4_73
+  - first:
+      213: 1996006640188517370
+    second: Slime_Animations_4x4_74
+  - first:
+      213: -6987525128031790242
+    second: Slime_Animations_4x4_75
+  - first:
+      213: 8709248321043465934
+    second: Slime_Animations_4x4_76
+  - first:
+      213: 4930228879353969778
+    second: Slime_Animations_4x4_77
+  - first:
+      213: 8472016476838838694
+    second: Slime_Animations_4x4_78
+  - first:
+      213: 540827145895465026
+    second: Slime_Animations_4x4_79
+  - first:
+      213: -1139803062586037062
+    second: Slime_Animations_4x4_80
+  - first:
+      213: 6396323935892489282
+    second: Slime_Animations_4x4_81
+  - first:
+      213: -3742476748266948080
+    second: Slime_Animations_4x4_82
+  - first:
+      213: 4282185584016546115
+    second: Slime_Animations_4x4_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 313
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc22b22d9fa757dc0800000000000000
+      internalID: -3641869510267690293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49516940d3640420800000000000000
+      internalID: 2595309031507712330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75308d1b3d6d275b0800000000000000
+      internalID: -5371995200789413033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c93b1f9528161a0800000000000000
+      internalID: -6818025038043439972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1d015e17b840470800000000000000
+      internalID: 8359960129597133229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f5998e573a4ce30800000000000000
+      internalID: 4522919652595687250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe5c2ea443b37100800000000000000
+      internalID: 104624323920944827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e74340397f434e0800000000000000
+      internalID: -2002703723470225822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07a3f17b96155de0800000000000000
+      internalID: -1345144056812689649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db8a6943860497a0800000000000000
+      internalID: -6371460411880207401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1080bf1e72284e530800000000000000
+      internalID: 3883371886506870785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b3de669f1316460800000000000000
+      internalID: 7233117423777168225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1603dc9cd729fb870800000000000000
+      internalID: 8700834074057322593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da37cda6c457dc0f0800000000000000
+      internalID: -1095090163310365779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6c2b198bfcccd90800000000000000
+      internalID: -7076052522880547156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime_Animations_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac0be37cdac17010800000000000000
+      internalID: 1184951225161551010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3c578eca01ac52347bf04a6a8183b910
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Slime_Animations_4x4_0: -3641869510267690293
+      Slime_Animations_4x4_1: 2595309031507712330
+      Slime_Animations_4x4_10: 3883371886506870785
+      Slime_Animations_4x4_11: 7233117423777168225
+      Slime_Animations_4x4_12: 8700834074057322593
+      Slime_Animations_4x4_13: -1095090163310365779
+      Slime_Animations_4x4_14: -7076052522880547156
+      Slime_Animations_4x4_15: 1184951225161551010
+      Slime_Animations_4x4_2: -5371995200789413033
+      Slime_Animations_4x4_3: -6818025038043439972
+      Slime_Animations_4x4_4: 8359960129597133229
+      Slime_Animations_4x4_5: 4522919652595687250
+      Slime_Animations_4x4_6: 104624323920944827
+      Slime_Animations_4x4_7: -2002703723470225822
+      Slime_Animations_4x4_8: -1345144056812689649
+      Slime_Animations_4x4_9: -6371460411880207401
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

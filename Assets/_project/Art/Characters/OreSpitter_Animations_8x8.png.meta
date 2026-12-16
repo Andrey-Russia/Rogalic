@@ -1,0 +1,1749 @@
+fileFormatVersion: 2
+guid: e85b1a7d0d651024abb213baba6b95fa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3058978071312681251
+    second: OreSpitter_Animations_8x8_0
+  - first:
+      213: 4809883290932924931
+    second: OreSpitter_Animations_8x8_1
+  - first:
+      213: 3237015664167679566
+    second: OreSpitter_Animations_8x8_2
+  - first:
+      213: 5093648752252491262
+    second: OreSpitter_Animations_8x8_3
+  - first:
+      213: 1272262822442822473
+    second: OreSpitter_Animations_8x8_4
+  - first:
+      213: 5140774956191340086
+    second: OreSpitter_Animations_8x8_5
+  - first:
+      213: -450883936459010879
+    second: OreSpitter_Animations_8x8_6
+  - first:
+      213: -3707313352514715178
+    second: OreSpitter_Animations_8x8_7
+  - first:
+      213: -8971202504131625807
+    second: OreSpitter_Animations_8x8_8
+  - first:
+      213: 4697038555820010587
+    second: OreSpitter_Animations_8x8_9
+  - first:
+      213: -1380605334531780371
+    second: OreSpitter_Animations_8x8_10
+  - first:
+      213: 8526940376521614027
+    second: OreSpitter_Animations_8x8_11
+  - first:
+      213: 2619134144261484155
+    second: OreSpitter_Animations_8x8_12
+  - first:
+      213: -4275464314453819046
+    second: OreSpitter_Animations_8x8_13
+  - first:
+      213: -3709573908494959067
+    second: OreSpitter_Animations_8x8_14
+  - first:
+      213: 3546452202210038357
+    second: OreSpitter_Animations_8x8_15
+  - first:
+      213: 4979506380346912702
+    second: OreSpitter_Animations_8x8_16
+  - first:
+      213: 5430976645423277803
+    second: OreSpitter_Animations_8x8_17
+  - first:
+      213: -6986476258193708010
+    second: OreSpitter_Animations_8x8_18
+  - first:
+      213: -1647171737641413926
+    second: OreSpitter_Animations_8x8_19
+  - first:
+      213: -2946691883382128333
+    second: OreSpitter_Animations_8x8_20
+  - first:
+      213: 672876331149065764
+    second: OreSpitter_Animations_8x8_21
+  - first:
+      213: -1454639345596637715
+    second: OreSpitter_Animations_8x8_22
+  - first:
+      213: 4787612315181797698
+    second: OreSpitter_Animations_8x8_23
+  - first:
+      213: -5018125603606591007
+    second: OreSpitter_Animations_8x8_24
+  - first:
+      213: -3420964173090485335
+    second: OreSpitter_Animations_8x8_25
+  - first:
+      213: -298736611484296853
+    second: OreSpitter_Animations_8x8_26
+  - first:
+      213: -7920877288765162612
+    second: OreSpitter_Animations_8x8_27
+  - first:
+      213: 2397353246273633004
+    second: OreSpitter_Animations_8x8_28
+  - first:
+      213: -2920521877158256456
+    second: OreSpitter_Animations_8x8_29
+  - first:
+      213: 3574131673225285273
+    second: OreSpitter_Animations_8x8_30
+  - first:
+      213: -3444520549414047091
+    second: OreSpitter_Animations_8x8_31
+  - first:
+      213: 242697868400877150
+    second: OreSpitter_Animations_8x8_32
+  - first:
+      213: 5571637008459807250
+    second: OreSpitter_Animations_8x8_33
+  - first:
+      213: -5226014211898865040
+    second: OreSpitter_Animations_8x8_34
+  - first:
+      213: -414983293645007436
+    second: OreSpitter_Animations_8x8_35
+  - first:
+      213: 272003638634350168
+    second: OreSpitter_Animations_8x8_36
+  - first:
+      213: -186096021258826137
+    second: OreSpitter_Animations_8x8_37
+  - first:
+      213: -525607573740504307
+    second: OreSpitter_Animations_8x8_38
+  - first:
+      213: 362086579350029412
+    second: OreSpitter_Animations_8x8_39
+  - first:
+      213: 129036344785948045
+    second: OreSpitter_Animations_8x8_40
+  - first:
+      213: 2333010873856060573
+    second: OreSpitter_Animations_8x8_41
+  - first:
+      213: -7418136428491123273
+    second: OreSpitter_Animations_8x8_42
+  - first:
+      213: 5688800968110414112
+    second: OreSpitter_Animations_8x8_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 156
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3294d44495ca37a20800000000000000
+      internalID: 3058978071312681251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302d4278e5320c240800000000000000
+      internalID: 4809883290932924931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_2
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46f61b98903cec20800000000000000
+      internalID: 3237015664167679566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_3
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef51f988d8640b640800000000000000
+      internalID: 5093648752252491262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_4
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94be3a8db4cf7a110800000000000000
+      internalID: 1272262822442822473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_5
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636520ee593b75740800000000000000
+      internalID: 5140774956191340086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_6
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc4e6cd2732eb9f0800000000000000
+      internalID: -450883936459010879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_7
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d14c48e52afc8cc0800000000000000
+      internalID: -3707313352514715178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcb32d9ad2ef7380800000000000000
+      internalID: -8971202504131625807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_9
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c27f73eab3f2140800000000000000
+      internalID: 4697038555820010587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_10
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0593453ca17dce0800000000000000
+      internalID: -1380605334531780371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_11
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2a1834817c55670800000000000000
+      internalID: 8526940376521614027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_12
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e6dcf90a8095420800000000000000
+      internalID: 2619134144261484155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_13
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a510f1fbbdf7aa4c0800000000000000
+      internalID: -4275464314453819046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_14
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52eb9143f22f48cc0800000000000000
+      internalID: -3709573908494959067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_15
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55291adec77873130800000000000000
+      internalID: 3546452202210038357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf6e5d9ba2ca1540800000000000000
+      internalID: 4979506380346912702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6a5e50c74be5b40800000000000000
+      internalID: 5430976645423277803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_18
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ce9aeebdc0b0f90800000000000000
+      internalID: -6986476258193708010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_19
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad212dd18021429e0800000000000000
+      internalID: -1647171737641413926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_20
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3314b74285f3b17d0800000000000000
+      internalID: -2946691883382128333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_21
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e78e74579865900800000000000000
+      internalID: 672876331149065764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_22
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dedd761e83510dbe0800000000000000
+      internalID: -1454639345596637715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_23
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24152b8e804017240800000000000000
+      internalID: 4787612315181797698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_24
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e98cb6c9590c5ab0800000000000000
+      internalID: -5018125603606591007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab8a99a53b4680d0800000000000000
+      internalID: -3420964173090485335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_26
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69131772acaadbf0800000000000000
+      internalID: -298736611484296853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_27
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b71bd8214631290800000000000000
+      internalID: -7920877288765162612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_28
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaf445631c154120800000000000000
+      internalID: 2397353246273633004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_29
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0a93983d83877d0800000000000000
+      internalID: -2920521877158256456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_30
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ec01bf1ddd99130800000000000000
+      internalID: 3574131673225285273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_31
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8274a66fca9230d0800000000000000
+      internalID: -3444520549414047091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_32
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e57c9ec6c3e5300800000000000000
+      internalID: 242697868400877150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_33
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21abaa2e65e625d40800000000000000
+      internalID: 5571637008459807250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_34
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a00ac43c77977b0800000000000000
+      internalID: -5226014211898865040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_35
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b55192a4eead3af0800000000000000
+      internalID: -414983293645007436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_36
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8560a624ed956c300800000000000000
+      internalID: 272003638634350168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_37
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e01c697aada6df0800000000000000
+      internalID: -186096021258826137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_38
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b31fb42baa4b8f0800000000000000
+      internalID: -525607573740504307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_39
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464481453d3660500800000000000000
+      internalID: 362086579350029412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_40
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8dc4163fdd6ac100800000000000000
+      internalID: 129036344785948045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_41
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c60596705806020800000000000000
+      internalID: 2333010873856060573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_42
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5d664a83c7d0990800000000000000
+      internalID: -7418136428491123273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_43
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0299e16075ea2fe40800000000000000
+      internalID: 5688800968110414112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_44
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe75877f1564f9a458455805ab757b7c
+      internalID: -1231811399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_45
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026a69fbb4c6f664e943ff7a1e8625dc
+      internalID: 1775855708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_46
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd3abaefbd8cc644a18f53e2538ab82
+      internalID: -2003986165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_47
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb2a6bb8ecda2e74f90bb8de4562f8a3
+      internalID: -201647809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_48
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c41f4645fc945e14a9fc7662ecb95098
+      internalID: 1273593159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_49
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97973aa3b3e0de042b2b9de4949a6d91
+      internalID: 902288749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_50
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f580cddf3a775204fb4de90b12f9b6a5
+      internalID: 347655906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_51
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f87c96b6a9837f74ca466629eea9f653
+      internalID: -1404090629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_52
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90c5284b0f1a1f4ca16456376c5a597
+      internalID: -151348407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_53
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204eedefbd0725f4b9f90e711ceed3c8
+      internalID: -1662607841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_54
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1894f7945e196124983cd9c0494de8d1
+      internalID: 777769049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_55
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6caec1356d769a74a966b8b355129eec
+      internalID: -1119953745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_56
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba6ea681dc848db4caecf15525872207
+      internalID: -393009524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_57
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff08cd9e69d81ef4e979b7e422d08598
+      internalID: 1251973905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_58
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23dc0b7f8ef88f4c99cd5da7e0764a7
+      internalID: 266552455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_59
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81439007aea52a24492dde249bca6759
+      internalID: -382936417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_60
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8edad226a93b2af4a9423ac689e8261f
+      internalID: -1247501208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_61
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ed8cd505b907784c960fe009c9311bf
+      internalID: 837647601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_62
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bdaf6d60e5d1da45bb70c24833ae666
+      internalID: 496001269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OreSpitter_Animations_8x8_63
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cf759a2053cdf747aff74ee74899480
+      internalID: 376715317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bde8f715ddfe9664db31f1edfd063c08
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":156.0,"y":156.0},"gridSpriteOffset":{"x":3.0,"y":3.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      OreSpitter_Animations_8x8_0: 3058978071312681251
+      OreSpitter_Animations_8x8_1: 4809883290932924931
+      OreSpitter_Animations_8x8_10: -1380605334531780371
+      OreSpitter_Animations_8x8_11: 8526940376521614027
+      OreSpitter_Animations_8x8_12: 2619134144261484155
+      OreSpitter_Animations_8x8_13: -4275464314453819046
+      OreSpitter_Animations_8x8_14: -3709573908494959067
+      OreSpitter_Animations_8x8_15: 3546452202210038357
+      OreSpitter_Animations_8x8_16: 4979506380346912702
+      OreSpitter_Animations_8x8_17: 5430976645423277803
+      OreSpitter_Animations_8x8_18: -6986476258193708010
+      OreSpitter_Animations_8x8_19: -1647171737641413926
+      OreSpitter_Animations_8x8_2: 3237015664167679566
+      OreSpitter_Animations_8x8_20: -2946691883382128333
+      OreSpitter_Animations_8x8_21: 672876331149065764
+      OreSpitter_Animations_8x8_22: -1454639345596637715
+      OreSpitter_Animations_8x8_23: 4787612315181797698
+      OreSpitter_Animations_8x8_24: -5018125603606591007
+      OreSpitter_Animations_8x8_25: -3420964173090485335
+      OreSpitter_Animations_8x8_26: -298736611484296853
+      OreSpitter_Animations_8x8_27: -7920877288765162612
+      OreSpitter_Animations_8x8_28: 2397353246273633004
+      OreSpitter_Animations_8x8_29: -2920521877158256456
+      OreSpitter_Animations_8x8_3: 5093648752252491262
+      OreSpitter_Animations_8x8_30: 3574131673225285273
+      OreSpitter_Animations_8x8_31: -3444520549414047091
+      OreSpitter_Animations_8x8_32: 242697868400877150
+      OreSpitter_Animations_8x8_33: 5571637008459807250
+      OreSpitter_Animations_8x8_34: -5226014211898865040
+      OreSpitter_Animations_8x8_35: -414983293645007436
+      OreSpitter_Animations_8x8_36: 272003638634350168
+      OreSpitter_Animations_8x8_37: -186096021258826137
+      OreSpitter_Animations_8x8_38: -525607573740504307
+      OreSpitter_Animations_8x8_39: 362086579350029412
+      OreSpitter_Animations_8x8_4: 1272262822442822473
+      OreSpitter_Animations_8x8_40: 129036344785948045
+      OreSpitter_Animations_8x8_41: 2333010873856060573
+      OreSpitter_Animations_8x8_42: -7418136428491123273
+      OreSpitter_Animations_8x8_43: 5688800968110414112
+      OreSpitter_Animations_8x8_44: -1231811399
+      OreSpitter_Animations_8x8_45: 1775855708
+      OreSpitter_Animations_8x8_46: -2003986165
+      OreSpitter_Animations_8x8_47: -201647809
+      OreSpitter_Animations_8x8_48: 1273593159
+      OreSpitter_Animations_8x8_49: 902288749
+      OreSpitter_Animations_8x8_5: 5140774956191340086
+      OreSpitter_Animations_8x8_50: 347655906
+      OreSpitter_Animations_8x8_51: -1404090629
+      OreSpitter_Animations_8x8_52: -151348407
+      OreSpitter_Animations_8x8_53: -1662607841
+      OreSpitter_Animations_8x8_54: 777769049
+      OreSpitter_Animations_8x8_55: -1119953745
+      OreSpitter_Animations_8x8_56: -393009524
+      OreSpitter_Animations_8x8_57: 1251973905
+      OreSpitter_Animations_8x8_58: 266552455
+      OreSpitter_Animations_8x8_59: -382936417
+      OreSpitter_Animations_8x8_6: -450883936459010879
+      OreSpitter_Animations_8x8_60: -1247501208
+      OreSpitter_Animations_8x8_61: 837647601
+      OreSpitter_Animations_8x8_62: 496001269
+      OreSpitter_Animations_8x8_63: 376715317
+      OreSpitter_Animations_8x8_7: -3707313352514715178
+      OreSpitter_Animations_8x8_8: -8971202504131625807
+      OreSpitter_Animations_8x8_9: 4697038555820010587
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

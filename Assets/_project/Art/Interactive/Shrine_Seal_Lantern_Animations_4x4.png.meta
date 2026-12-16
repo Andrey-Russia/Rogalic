@@ -1,0 +1,900 @@
+fileFormatVersion: 2
+guid: f6bd82d1f9aa0bd4eb939af479394242
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5078685318456536714
+    second: Shrine_Seal_Lantern_Animations_4x4_0
+  - first:
+      213: -7262224720532932641
+    second: Shrine_Seal_Lantern_Animations_4x4_1
+  - first:
+      213: 5577990741544770631
+    second: Shrine_Seal_Lantern_Animations_4x4_2
+  - first:
+      213: 2543548944097130596
+    second: Shrine_Seal_Lantern_Animations_4x4_3
+  - first:
+      213: 8580753068531444707
+    second: Shrine_Seal_Lantern_Animations_4x4_4
+  - first:
+      213: 2175942507536182494
+    second: Shrine_Seal_Lantern_Animations_4x4_5
+  - first:
+      213: -2271178237332922746
+    second: Shrine_Seal_Lantern_Animations_4x4_6
+  - first:
+      213: -2565012649228745006
+    second: Shrine_Seal_Lantern_Animations_4x4_7
+  - first:
+      213: 6351008614825410674
+    second: Shrine_Seal_Lantern_Animations_4x4_8
+  - first:
+      213: 8753943032954268075
+    second: Shrine_Seal_Lantern_Animations_4x4_9
+  - first:
+      213: -473455589194756901
+    second: Shrine_Seal_Lantern_Animations_4x4_10
+  - first:
+      213: 3665424331147189945
+    second: Shrine_Seal_Lantern_Animations_4x4_11
+  - first:
+      213: -1044610704474642061
+    second: Shrine_Seal_Lantern_Animations_4x4_12
+  - first:
+      213: -501786975116328145
+    second: Shrine_Seal_Lantern_Animations_4x4_13
+  - first:
+      213: 1164834203950699906
+    second: Shrine_Seal_Lantern_Animations_4x4_14
+  - first:
+      213: -5245790867605278662
+    second: Shrine_Seal_Lantern_Animations_4x4_15
+  - first:
+      213: -357315459713437313
+    second: Shrine_Seal_Lantern_Animations_4x4_16
+  - first:
+      213: -292388884024602860
+    second: Shrine_Seal_Lantern_Animations_4x4_17
+  - first:
+      213: 6011407415057202768
+    second: Shrine_Seal_Lantern_Animations_4x4_18
+  - first:
+      213: -8890329162889304402
+    second: Shrine_Seal_Lantern_Animations_4x4_19
+  - first:
+      213: -3414368044441938709
+    second: Shrine_Seal_Lantern_Animations_4x4_20
+  - first:
+      213: 3611025091214665932
+    second: Shrine_Seal_Lantern_Animations_4x4_21
+  - first:
+      213: 7913750156626487139
+    second: Shrine_Seal_Lantern_Animations_4x4_22
+  - first:
+      213: 8853214016365281275
+    second: Shrine_Seal_Lantern_Animations_4x4_23
+  - first:
+      213: -4852935145927732834
+    second: Shrine_Seal_Lantern_Animations_4x4_24
+  - first:
+      213: -7040052235794721725
+    second: Shrine_Seal_Lantern_Animations_4x4_25
+  - first:
+      213: -6962776659911027605
+    second: Shrine_Seal_Lantern_Animations_4x4_26
+  - first:
+      213: -7852416361559205740
+    second: Shrine_Seal_Lantern_Animations_4x4_27
+  - first:
+      213: -4939306670042585653
+    second: Shrine_Seal_Lantern_Animations_4x4_28
+  - first:
+      213: 4090521187162389308
+    second: Shrine_Seal_Lantern_Animations_4x4_29
+  - first:
+      213: -2000186108594008756
+    second: Shrine_Seal_Lantern_Animations_4x4_30
+  - first:
+      213: -4501008853419344695
+    second: Shrine_Seal_Lantern_Animations_4x4_31
+  - first:
+      213: -220895248487592477
+    second: Shrine_Seal_Lantern_Animations_4x4_32
+  - first:
+      213: -7986506327101011943
+    second: Shrine_Seal_Lantern_Animations_4x4_33
+  - first:
+      213: 5037996390547836133
+    second: Shrine_Seal_Lantern_Animations_4x4_34
+  - first:
+      213: 5624111757880312608
+    second: Shrine_Seal_Lantern_Animations_4x4_35
+  - first:
+      213: 3911332465573220698
+    second: Shrine_Seal_Lantern_Animations_4x4_36
+  - first:
+      213: -995064892788186149
+    second: Shrine_Seal_Lantern_Animations_4x4_37
+  - first:
+      213: 6890527282028225498
+    second: Shrine_Seal_Lantern_Animations_4x4_38
+  - first:
+      213: -2057525121390553197
+    second: Shrine_Seal_Lantern_Animations_4x4_39
+  - first:
+      213: -690970835698413242
+    second: Shrine_Seal_Lantern_Animations_4x4_40
+  - first:
+      213: -6656896673700555904
+    second: Shrine_Seal_Lantern_Animations_4x4_41
+  - first:
+      213: -4421804711707681375
+    second: Shrine_Seal_Lantern_Animations_4x4_42
+  - first:
+      213: 7721085873990718691
+    second: Shrine_Seal_Lantern_Animations_4x4_43
+  - first:
+      213: 5594010113325411911
+    second: Shrine_Seal_Lantern_Animations_4x4_44
+  - first:
+      213: -3764197047986910032
+    second: Shrine_Seal_Lantern_Animations_4x4_45
+  - first:
+      213: 3186837944524507652
+    second: Shrine_Seal_Lantern_Animations_4x4_46
+  - first:
+      213: -315562373316094424
+    second: Shrine_Seal_Lantern_Animations_4x4_47
+  - first:
+      213: 7355904799065770172
+    second: Shrine_Seal_Lantern_Animations_4x4_48
+  - first:
+      213: 6584976058704187144
+    second: Shrine_Seal_Lantern_Animations_4x4_49
+  - first:
+      213: -1899409575445521537
+    second: Shrine_Seal_Lantern_Animations_4x4_50
+  - first:
+      213: -8813855364028334710
+    second: Shrine_Seal_Lantern_Animations_4x4_51
+  - first:
+      213: -3696814913661691263
+    second: Shrine_Seal_Lantern_Animations_4x4_52
+  - first:
+      213: -3431805986687307879
+    second: Shrine_Seal_Lantern_Animations_4x4_53
+  - first:
+      213: -8319862188556041914
+    second: Shrine_Seal_Lantern_Animations_4x4_54
+  - first:
+      213: 1180923041433748711
+    second: Shrine_Seal_Lantern_Animations_4x4_55
+  - first:
+      213: 710730492824209961
+    second: Shrine_Seal_Lantern_Animations_4x4_56
+  - first:
+      213: 2155398921257668459
+    second: Shrine_Seal_Lantern_Animations_4x4_57
+  - first:
+      213: 1636346905405872712
+    second: Shrine_Seal_Lantern_Animations_4x4_58
+  - first:
+      213: 4673473635566974707
+    second: Shrine_Seal_Lantern_Animations_4x4_59
+  - first:
+      213: 1755896532154036276
+    second: Shrine_Seal_Lantern_Animations_4x4_60
+  - first:
+      213: 4610232083466764288
+    second: Shrine_Seal_Lantern_Animations_4x4_61
+  - first:
+      213: 3930652661527564353
+    second: Shrine_Seal_Lantern_Animations_4x4_62
+  - first:
+      213: -5400817841234638098
+    second: Shrine_Seal_Lantern_Animations_4x4_63
+  - first:
+      213: -1963270659122192372
+    second: Shrine_Seal_Lantern_Animations_4x4_64
+  - first:
+      213: -7024610423983500328
+    second: Shrine_Seal_Lantern_Animations_4x4_65
+  - first:
+      213: 1702581876256554219
+    second: Shrine_Seal_Lantern_Animations_4x4_66
+  - first:
+      213: 1448596843360940931
+    second: Shrine_Seal_Lantern_Animations_4x4_67
+  - first:
+      213: -832520789103592666
+    second: Shrine_Seal_Lantern_Animations_4x4_68
+  - first:
+      213: 3076484241909650598
+    second: Shrine_Seal_Lantern_Animations_4x4_69
+  - first:
+      213: -6811162166876356747
+    second: Shrine_Seal_Lantern_Animations_4x4_70
+  - first:
+      213: -5904741626112683673
+    second: Shrine_Seal_Lantern_Animations_4x4_71
+  - first:
+      213: -1913973362836678121
+    second: Shrine_Seal_Lantern_Animations_4x4_72
+  - first:
+      213: 1655967579438180184
+    second: Shrine_Seal_Lantern_Animations_4x4_73
+  - first:
+      213: 3528413604443237602
+    second: Shrine_Seal_Lantern_Animations_4x4_74
+  - first:
+      213: 3158568412369773350
+    second: Shrine_Seal_Lantern_Animations_4x4_75
+  - first:
+      213: -4775671852630102849
+    second: Shrine_Seal_Lantern_Animations_4x4_76
+  - first:
+      213: -3954208998323764286
+    second: Shrine_Seal_Lantern_Animations_4x4_77
+  - first:
+      213: -2727024417398618243
+    second: Shrine_Seal_Lantern_Animations_4x4_78
+  - first:
+      213: -942186135860543928
+    second: Shrine_Seal_Lantern_Animations_4x4_79
+  - first:
+      213: -5162687261953787551
+    second: Shrine_Seal_Lantern_Animations_4x4_80
+  - first:
+      213: -4869312897315456104
+    second: Shrine_Seal_Lantern_Animations_4x4_81
+  - first:
+      213: -1376310816697039642
+    second: Shrine_Seal_Lantern_Animations_4x4_82
+  - first:
+      213: -1644535842056647308
+    second: Shrine_Seal_Lantern_Animations_4x4_83
+  - first:
+      213: -3002784847322269871
+    second: Shrine_Seal_Lantern_Animations_4x4_84
+  - first:
+      213: 5895358422198372089
+    second: Shrine_Seal_Lantern_Animations_4x4_85
+  - first:
+      213: 3168085530887357997
+    second: Shrine_Seal_Lantern_Animations_4x4_86
+  - first:
+      213: -1073078417543422401
+    second: Shrine_Seal_Lantern_Animations_4x4_87
+  - first:
+      213: -2205199034959560996
+    second: Shrine_Seal_Lantern_Animations_4x4_88
+  - first:
+      213: -2885183330776902946
+    second: Shrine_Seal_Lantern_Animations_4x4_89
+  - first:
+      213: 645250697426077372
+    second: Shrine_Seal_Lantern_Animations_4x4_90
+  - first:
+      213: -1384741822381086535
+    second: Shrine_Seal_Lantern_Animations_4x4_91
+  - first:
+      213: 8415161642694999692
+    second: Shrine_Seal_Lantern_Animations_4x4_92
+  - first:
+      213: 6466516135020954627
+    second: Shrine_Seal_Lantern_Animations_4x4_93
+  - first:
+      213: 5696727208355694760
+    second: Shrine_Seal_Lantern_Animations_4x4_94
+  - first:
+      213: 5419027009552526839
+    second: Shrine_Seal_Lantern_Animations_4x4_95
+  - first:
+      213: -2856146386562338492
+    second: Shrine_Seal_Lantern_Animations_4x4_96
+  - first:
+      213: 5069702375891838580
+    second: Shrine_Seal_Lantern_Animations_4x4_97
+  - first:
+      213: 3595963045219201654
+    second: Shrine_Seal_Lantern_Animations_4x4_98
+  - first:
+      213: -638521053653124615
+    second: Shrine_Seal_Lantern_Animations_4x4_99
+  - first:
+      213: 3645902056563370185
+    second: Shrine_Seal_Lantern_Animations_4x4_100
+  - first:
+      213: 5532522601078375657
+    second: Shrine_Seal_Lantern_Animations_4x4_101
+  - first:
+      213: 8674791042073060176
+    second: Shrine_Seal_Lantern_Animations_4x4_102
+  - first:
+      213: -8671133394396567931
+    second: Shrine_Seal_Lantern_Animations_4x4_103
+  - first:
+      213: -3086201944220899221
+    second: Shrine_Seal_Lantern_Animations_4x4_104
+  - first:
+      213: -5844470873358191052
+    second: Shrine_Seal_Lantern_Animations_4x4_105
+  - first:
+      213: -8362291042375123181
+    second: Shrine_Seal_Lantern_Animations_4x4_106
+  - first:
+      213: 1325752750084169759
+    second: Shrine_Seal_Lantern_Animations_4x4_107
+  - first:
+      213: 1657108184268376213
+    second: Shrine_Seal_Lantern_Animations_4x4_108
+  - first:
+      213: -5432329668131216628
+    second: Shrine_Seal_Lantern_Animations_4x4_109
+  - first:
+      213: 8557948614155822772
+    second: Shrine_Seal_Lantern_Animations_4x4_110
+  - first:
+      213: 802579648648636142
+    second: Shrine_Seal_Lantern_Animations_4x4_111
+  - first:
+      213: 3645221380449876978
+    second: Shrine_Seal_Lantern_Animations_4x4_112
+  - first:
+      213: -8979355087077670622
+    second: Shrine_Seal_Lantern_Animations_4x4_113
+  - first:
+      213: -4203706957660465811
+    second: Shrine_Seal_Lantern_Animations_4x4_114
+  - first:
+      213: -3740449731230845528
+    second: Shrine_Seal_Lantern_Animations_4x4_115
+  - first:
+      213: 5079303982680956832
+    second: Shrine_Seal_Lantern_Animations_4x4_116
+  - first:
+      213: 3221191726457962962
+    second: Shrine_Seal_Lantern_Animations_4x4_117
+  - first:
+      213: 5337063730662585166
+    second: Shrine_Seal_Lantern_Animations_4x4_118
+  - first:
+      213: -1791338343967068504
+    second: Shrine_Seal_Lantern_Animations_4x4_119
+  - first:
+      213: -8948358689203472941
+    second: Shrine_Seal_Lantern_Animations_4x4_120
+  - first:
+      213: -1434676333627852654
+    second: Shrine_Seal_Lantern_Animations_4x4_121
+  - first:
+      213: 8867694987221556732
+    second: Shrine_Seal_Lantern_Animations_4x4_122
+  - first:
+      213: 8762401394206548244
+    second: Shrine_Seal_Lantern_Animations_4x4_123
+  - first:
+      213: -5783929648643298889
+    second: Shrine_Seal_Lantern_Animations_4x4_124
+  - first:
+      213: -2916502973128451588
+    second: Shrine_Seal_Lantern_Animations_4x4_125
+  - first:
+      213: -7201107885858806980
+    second: Shrine_Seal_Lantern_Animations_4x4_126
+  - first:
+      213: 8589250508406905163
+    second: Shrine_Seal_Lantern_Animations_4x4_127
+  - first:
+      213: 5647715893572686477
+    second: Shrine_Seal_Lantern_Animations_4x4_128
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 313
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67118636c92e489b0800000000000000
+      internalID: -5078685318456536714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7f295f715673b90800000000000000
+      internalID: -7262224720532932641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c9136a601096d40800000000000000
+      internalID: 5577990741544770631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 940
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468bab1d9408c4320800000000000000
+      internalID: 2543548944097130596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebe82bf375f41770800000000000000
+      internalID: 8580753068531444707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edced559e20823e10800000000000000
+      internalID: 2175942507536182494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e5c262d672b70e0800000000000000
+      internalID: -2271178237332922746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d64656e59e376cd0800000000000000
+      internalID: -2565012649228745006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2704d14afa0532850800000000000000
+      internalID: 6351008614825410674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9ae3fdec04c7970800000000000000
+      internalID: 8753943032954268075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc8f1d66a2fd69f0800000000000000
+      internalID: -473455589194756901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be1a1942043ed230800000000000000
+      internalID: 3665424331147189945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379e73f491cc081f0800000000000000
+      internalID: -1044610704474642061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23064b976b4909f0800000000000000
+      internalID: -501786975116328145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285d4b479825a2010800000000000000
+      internalID: 1164834203950699906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shrine_Seal_Lantern_Animations_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a303662dff43337b0800000000000000
+      internalID: -5245790867605278662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dcc673814c1b2a74c97d86715937eb35
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Shrine_Seal_Lantern_Animations_4x4_0: -5078685318456536714
+      Shrine_Seal_Lantern_Animations_4x4_1: -7262224720532932641
+      Shrine_Seal_Lantern_Animations_4x4_10: -473455589194756901
+      Shrine_Seal_Lantern_Animations_4x4_11: 3665424331147189945
+      Shrine_Seal_Lantern_Animations_4x4_12: -1044610704474642061
+      Shrine_Seal_Lantern_Animations_4x4_13: -501786975116328145
+      Shrine_Seal_Lantern_Animations_4x4_14: 1164834203950699906
+      Shrine_Seal_Lantern_Animations_4x4_15: -5245790867605278662
+      Shrine_Seal_Lantern_Animations_4x4_2: 5577990741544770631
+      Shrine_Seal_Lantern_Animations_4x4_3: 2543548944097130596
+      Shrine_Seal_Lantern_Animations_4x4_4: 8580753068531444707
+      Shrine_Seal_Lantern_Animations_4x4_5: 2175942507536182494
+      Shrine_Seal_Lantern_Animations_4x4_6: -2271178237332922746
+      Shrine_Seal_Lantern_Animations_4x4_7: -2565012649228745006
+      Shrine_Seal_Lantern_Animations_4x4_8: 6351008614825410674
+      Shrine_Seal_Lantern_Animations_4x4_9: 8753943032954268075
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,91 @@
+using System;
+using Rogalik;
+
+public static class RulesTests
+{
+    private static int s_assertions;
+
+    public static int Main()
+    {
+        try
+        {
+            var luck = new LuckCounter();
+            Assert(luck.MaximumOpeningsLeft == 10 && luck.Marks == 0, "initial state");
+            for (int index = 0; index < 8; index++)
+            {
+                Assert(!luck.GuaranteesNext, "no early guarantee");
+                luck.RecordReward(false);
+            }
+            Assert(!luck.GuaranteesNext && luck.MaximumOpeningsLeft == 2, "after eight failures");
+            luck.RecordReward(false);
+            Assert(luck.GuaranteesNext && luck.MaximumOpeningsLeft == 1, "tenth chest is forced");
+            luck.RecordReward(true);
+            Assert(luck.Marks == 0 && !luck.GuaranteesNext, "legendary resets");
+            for (int index = 0; index < 6; index++) luck.RecordReward(false);
+            Assert(luck.TrySpend(3) && luck.Marks == 3 && luck.MaximumOpeningsLeft == 7, "spending delays guarantee");
+            Assert(!luck.TrySpend(4) && luck.Marks == 3, "insufficient funds are atomic");
+            Assert(!luck.TrySpend(0) && !luck.TrySpend(-1) && luck.Marks == 3, "invalid spending is atomic");
+            luck.GuaranteeEnabled = false;
+            for (int index = 0; index < 100; index++) luck.RecordReward(false);
+            Assert(luck.Marks == 9 && !luck.GuaranteesNext, "disabled guarantee does not force reward");
+            luck.GuaranteeEnabled = true;
+            Assert(luck.GuaranteesNext, "re-enabling preserves marks");
+            luck.RecordReward(true);
+            Assert(luck.Marks == 0, "natural legendary resets too");
+            bool invalidCapacity = false;
+            try { new LuckCounter(0); } catch (ArgumentOutOfRangeException) { invalidCapacity = true; }
+            Assert(invalidCapacity, "zero capacity rejected");
+
+            float[] weights = { 60f, 30f, 9f, 1f };
+            Assert(WeightedChoice.Select(weights, 0d) == 0, "zero roll");
+            Assert(WeightedChoice.Select(weights, 0.6d) == 1, "common boundary");
+            Assert(WeightedChoice.Select(weights, 0.9d) == 2, "rare boundary");
+            Assert(WeightedChoice.Select(weights, 0.99d) == 3, "epic boundary");
+            Assert(WeightedChoice.Select(weights, 1d) == 3, "Unity inclusive max roll");
+            float[] secondary = { 60f, 30f, 9f, 0f };
+            Assert(WeightedChoice.Select(secondary, 1d) == 2, "zero legendary excluded at inclusive max");
+            var random = new Random(170119);
+            int[] counts = new int[4];
+            for (int index = 0; index < 100000; index++)
+            {
+                counts[WeightedChoice.Select(weights, random.NextDouble())]++;
+                Assert(WeightedChoice.Select(secondary, random.NextDouble()) != 3, "secondary cannot be legendary");
+            }
+            for (int index = 0; index < counts.Length; index++)
+                Assert(Math.Abs(counts[index] / 100000d - weights[index] / 100d) < 0.01d, "distribution within one percentage point");
+
+            int maximumWait = 0;
+            for (int player = 0; player < 10000; player++)
+            {
+                var counter = new LuckCounter();
+                int opened = 0;
+                bool legendary;
+                do
+                {
+                    legendary = counter.GuaranteesNext || WeightedChoice.Select(weights, random.NextDouble()) == 3;
+                    counter.RecordReward(legendary);
+                    opened++;
+                } while (!legendary && opened < 11);
+                Assert(legendary && opened <= 10, "guaranteed wait bounded");
+                maximumWait = Math.Max(maximumWait, opened);
+            }
+
+            Console.WriteLine("PASS: " + s_assertions + " assertions.");
+            Console.WriteLine("100000 weighted samples: " + string.Join(", ", counts));
+            Console.WriteLine("10000 simulated players: maximum wait " + maximumWait + " chests.");
+            return 0;
+        }
+        catch (Exception exception)
+        {
+            Console.Error.WriteLine(exception);
+            return 1;
+        }
+    }
+
+    private static void Assert(bool condition, string message)
+    {
+        s_assertions++;
+        if (!condition) throw new Exception("FAILED: " + message);
+    }
+}
+

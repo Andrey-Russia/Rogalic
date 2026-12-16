@@ -1,0 +1,1767 @@
+fileFormatVersion: 2
+guid: cdd710decb3b4814db9157c83c85c7f4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -130088445708928315
+    second: CombatEffects_8x8_0
+  - first:
+      213: 2101779198811715012
+    second: CombatEffects_8x8_1
+  - first:
+      213: -917534916086525511
+    second: CombatEffects_8x8_2
+  - first:
+      213: -1349090363609935004
+    second: CombatEffects_8x8_3
+  - first:
+      213: 1652518823189416901
+    second: CombatEffects_8x8_4
+  - first:
+      213: 7227586769694531505
+    second: CombatEffects_8x8_5
+  - first:
+      213: 8233942073669149799
+    second: CombatEffects_8x8_6
+  - first:
+      213: 3759295870643915043
+    second: CombatEffects_8x8_7
+  - first:
+      213: -5492514023797592546
+    second: CombatEffects_8x8_8
+  - first:
+      213: -1251545632990061271
+    second: CombatEffects_8x8_9
+  - first:
+      213: -4169583894732876043
+    second: CombatEffects_8x8_10
+  - first:
+      213: -4400826629656634504
+    second: CombatEffects_8x8_11
+  - first:
+      213: -4977848327535935349
+    second: CombatEffects_8x8_12
+  - first:
+      213: -4585510176042810690
+    second: CombatEffects_8x8_13
+  - first:
+      213: 5163542605382439081
+    second: CombatEffects_8x8_14
+  - first:
+      213: 5487526479696993060
+    second: CombatEffects_8x8_15
+  - first:
+      213: -2947571277138018240
+    second: CombatEffects_8x8_16
+  - first:
+      213: 290397207168701197
+    second: CombatEffects_8x8_17
+  - first:
+      213: 2382688074204515361
+    second: CombatEffects_8x8_18
+  - first:
+      213: 1212331898586398846
+    second: CombatEffects_8x8_19
+  - first:
+      213: -7750830565060979542
+    second: CombatEffects_8x8_20
+  - first:
+      213: 8990918485746328850
+    second: CombatEffects_8x8_21
+  - first:
+      213: -1246726392555177934
+    second: CombatEffects_8x8_22
+  - first:
+      213: -7358433199214080665
+    second: CombatEffects_8x8_23
+  - first:
+      213: 2198745423377163291
+    second: CombatEffects_8x8_24
+  - first:
+      213: -5472483035492029699
+    second: CombatEffects_8x8_25
+  - first:
+      213: -476074210039759765
+    second: CombatEffects_8x8_26
+  - first:
+      213: 4914097216609917864
+    second: CombatEffects_8x8_27
+  - first:
+      213: 8055960593088799486
+    second: CombatEffects_8x8_28
+  - first:
+      213: 5602495230529819701
+    second: CombatEffects_8x8_29
+  - first:
+      213: -6483358617734264141
+    second: CombatEffects_8x8_30
+  - first:
+      213: 2303213494740403137
+    second: CombatEffects_8x8_31
+  - first:
+      213: -7910722658501212302
+    second: CombatEffects_8x8_32
+  - first:
+      213: 1942722798550688050
+    second: CombatEffects_8x8_33
+  - first:
+      213: 3779980520069406829
+    second: CombatEffects_8x8_34
+  - first:
+      213: -5546983997611860789
+    second: CombatEffects_8x8_35
+  - first:
+      213: 1551233548823431662
+    second: CombatEffects_8x8_36
+  - first:
+      213: -7019435829900267167
+    second: CombatEffects_8x8_37
+  - first:
+      213: -2217947971089413068
+    second: CombatEffects_8x8_38
+  - first:
+      213: -237482006375592711
+    second: CombatEffects_8x8_39
+  - first:
+      213: 5936390633449063694
+    second: CombatEffects_8x8_40
+  - first:
+      213: 6033419819418005289
+    second: CombatEffects_8x8_41
+  - first:
+      213: 3999185973699233925
+    second: CombatEffects_8x8_42
+  - first:
+      213: -3270805978673150843
+    second: CombatEffects_8x8_43
+  - first:
+      213: -5531870036187011477
+    second: CombatEffects_8x8_44
+  - first:
+      213: -3767834055698122175
+    second: CombatEffects_8x8_45
+  - first:
+      213: -5621902942255924357
+    second: CombatEffects_8x8_46
+  - first:
+      213: -4094052681267638021
+    second: CombatEffects_8x8_47
+  - first:
+      213: -7719352063295403578
+    second: CombatEffects_8x8_48
+  - first:
+      213: 8173492848918795361
+    second: CombatEffects_8x8_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 156
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CombatEffects_8x8_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5caf2247f35d13ef0800000000000000
+      internalID: -130088445708928315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c53a7dab050b2d10800000000000000
+      internalID: 2101779198811715012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_2
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b115a9ead24443f0800000000000000
+      internalID: -917534916086525511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_3
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463902b4671174de0800000000000000
+      internalID: -1349090363609935004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_4
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb0ad04d1deee610800000000000000
+      internalID: 1652518823189416901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_5
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf94f6afdb8d4460800000000000000
+      internalID: 7227586769694531505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_6
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7646132d0b6d44270800000000000000
+      internalID: 8233942073669149799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_7
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329c25f3da3bb2430800000000000000
+      internalID: 3759295870643915043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e61bf889ba6c3b0800000000000000
+      internalID: -5492514023797592546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_9
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d9f65b0ed91aee0800000000000000
+      internalID: -1251545632990061271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_10
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6d1450a89a226c0800000000000000
+      internalID: -4169583894732876043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_11
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b9c353f7f1de2c0800000000000000
+      internalID: -4400826629656634504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_12
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80c273e1512beab0800000000000000
+      internalID: -4977848327535935349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_13
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2870b3acefc50c0800000000000000
+      internalID: -4585510176042810690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_14
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a05a6854a698a740800000000000000
+      internalID: 5163542605382439081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_15
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b93e5524c972c40800000000000000
+      internalID: 5487526479696993060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0404b045a8f1817d0800000000000000
+      internalID: -2947571277138018240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d035e09a8b2b70400800000000000000
+      internalID: 290397207168701197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_18
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c0581fd22011120800000000000000
+      internalID: 2382688074204515361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_19
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e700e15407113d010800000000000000
+      internalID: 1212331898586398846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_20
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4dc4faaa48f6490800000000000000
+      internalID: -7750830565060979542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_21
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21527631ab826cc70800000000000000
+      internalID: 8990918485746328850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_22
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238f4af83fcb2bee0800000000000000
+      internalID: -1246726392555177934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_23
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d4761fdf791e990800000000000000
+      internalID: -7358433199214080665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_24
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1469e72053838e10800000000000000
+      internalID: 2198745423377163291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa65267ca5dd04b0800000000000000
+      internalID: -5472483035492029699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_26
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cfadf3705a469f0800000000000000
+      internalID: -476074210039759765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_27
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab15cbe161623440800000000000000
+      internalID: 4914097216609917864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_28
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef26a932a758ccf60800000000000000
+      internalID: 8055960593088799486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_29
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534dc879abf00cd40800000000000000
+      internalID: 5602495230529819701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_30
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba4b7effab7606a0800000000000000
+      internalID: -6483358617734264141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_31
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c343e37878a6ff10800000000000000
+      internalID: 2303213494740403137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_32
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277c667a7a7773290800000000000000
+      internalID: -7910722658501212302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_33
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231aaa0a710f5fa10800000000000000
+      internalID: 1942722798550688050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_34
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6022ac7140357430800000000000000
+      internalID: 3779980520069406829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_35
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc919f71772503b0800000000000000
+      internalID: -5546983997611860789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_36
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee90a41a1b6178510800000000000000
+      internalID: 1551233548823431662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_37
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1613523ad44f59e90800000000000000
+      internalID: -7019435829900267167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_38
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ccaec42144831e0800000000000000
+      internalID: -2217947971089413068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_39
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc8f699f5b44bcf0800000000000000
+      internalID: -237482006375592711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_40
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0500ba24db426250800000000000000
+      internalID: 5936390633449063694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_41
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f263dfb530bb350800000000000000
+      internalID: 6033419819418005289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_42
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58841195476ff7730800000000000000
+      internalID: 3999185973699233925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_43
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58486f7ba43cb92d0800000000000000
+      internalID: -3270805978673150843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_44
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66227dd289da33b0800000000000000
+      internalID: -5531870036187011477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_45
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a7e71a3e6f5bbc0800000000000000
+      internalID: -3767834055698122175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_46
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bbc156f0dfaf1b0800000000000000
+      internalID: -5621902942255924357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_47
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf09e4117c00f27c0800000000000000
+      internalID: -4094052681267638021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_48
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c94913823a5fd490800000000000000
+      internalID: -7719352063295403578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_49
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164100ae0741e6170800000000000000
+      internalID: 8173492848918795361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_50
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05f22e6b5a6646f4a9c1e14189a95ac6
+      internalID: -1510132425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_51
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d4b9d58a383ab2489884308ade09850
+      internalID: 785970971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_52
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b02facb1d5b80a42901334f1fd2baef
+      internalID: 1159320635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_53
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d55345152a0134bbc73b12c0c1c39b
+      internalID: -370142635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_54
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 356283241ebf9344d8b1b36017cabc83
+      internalID: 1202609222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_55
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c74a1c208f67ee4c9f5a0f37edaec99
+      internalID: -1419644010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_56
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d27ddd114d5ed40bcd4bec31dcbf08
+      internalID: 966733251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_57
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4651cc66d4beb324ca9bf0c07443938b
+      internalID: 1517798994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_58
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 502a99d889d55b54a8113a3c917e9b48
+      internalID: -836501542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_59
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64c0f58b15797dc4fbd9046569cef2d9
+      internalID: 1417414890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_60
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6517c165324acb34ab3afee97cd6fe7f
+      internalID: 1385896000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_61
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20ba95888a5206459e6b3e15f077d05
+      internalID: 1453555134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_62
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 124ff484d8580194c8b6b852edd59700
+      internalID: -1403903390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CombatEffects_8x8_63
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79054b16a4a5bf245a749214da52aefa
+      internalID: -1250503035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a9499821be7f9044e914dd20ede0ad84
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":156.0,"y":156.0},"gridSpriteOffset":{"x":3.0,"y":3.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      CombatEffects_8x8_0: -130088445708928315
+      CombatEffects_8x8_1: 2101779198811715012
+      CombatEffects_8x8_10: -4169583894732876043
+      CombatEffects_8x8_11: -4400826629656634504
+      CombatEffects_8x8_12: -4977848327535935349
+      CombatEffects_8x8_13: -4585510176042810690
+      CombatEffects_8x8_14: 5163542605382439081
+      CombatEffects_8x8_15: 5487526479696993060
+      CombatEffects_8x8_16: -2947571277138018240
+      CombatEffects_8x8_17: 290397207168701197
+      CombatEffects_8x8_18: 2382688074204515361
+      CombatEffects_8x8_19: 1212331898586398846
+      CombatEffects_8x8_2: -917534916086525511
+      CombatEffects_8x8_20: -7750830565060979542
+      CombatEffects_8x8_21: 8990918485746328850
+      CombatEffects_8x8_22: -1246726392555177934
+      CombatEffects_8x8_23: -7358433199214080665
+      CombatEffects_8x8_24: 2198745423377163291
+      CombatEffects_8x8_25: -5472483035492029699
+      CombatEffects_8x8_26: -476074210039759765
+      CombatEffects_8x8_27: 4914097216609917864
+      CombatEffects_8x8_28: 8055960593088799486
+      CombatEffects_8x8_29: 5602495230529819701
+      CombatEffects_8x8_3: -1349090363609935004
+      CombatEffects_8x8_30: -6483358617734264141
+      CombatEffects_8x8_31: 2303213494740403137
+      CombatEffects_8x8_32: -7910722658501212302
+      CombatEffects_8x8_33: 1942722798550688050
+      CombatEffects_8x8_34: 3779980520069406829
+      CombatEffects_8x8_35: -5546983997611860789
+      CombatEffects_8x8_36: 1551233548823431662
+      CombatEffects_8x8_37: -7019435829900267167
+      CombatEffects_8x8_38: -2217947971089413068
+      CombatEffects_8x8_39: -237482006375592711
+      CombatEffects_8x8_4: 1652518823189416901
+      CombatEffects_8x8_40: 5936390633449063694
+      CombatEffects_8x8_41: 6033419819418005289
+      CombatEffects_8x8_42: 3999185973699233925
+      CombatEffects_8x8_43: -3270805978673150843
+      CombatEffects_8x8_44: -5531870036187011477
+      CombatEffects_8x8_45: -3767834055698122175
+      CombatEffects_8x8_46: -5621902942255924357
+      CombatEffects_8x8_47: -4094052681267638021
+      CombatEffects_8x8_48: -7719352063295403578
+      CombatEffects_8x8_49: 8173492848918795361
+      CombatEffects_8x8_5: 7227586769694531505
+      CombatEffects_8x8_50: -1510132425
+      CombatEffects_8x8_51: 785970971
+      CombatEffects_8x8_52: 1159320635
+      CombatEffects_8x8_53: -370142635
+      CombatEffects_8x8_54: 1202609222
+      CombatEffects_8x8_55: -1419644010
+      CombatEffects_8x8_56: 966733251
+      CombatEffects_8x8_57: 1517798994
+      CombatEffects_8x8_58: -836501542
+      CombatEffects_8x8_59: 1417414890
+      CombatEffects_8x8_6: 8233942073669149799
+      CombatEffects_8x8_60: 1385896000
+      CombatEffects_8x8_61: 1453555134
+      CombatEffects_8x8_62: -1403903390
+      CombatEffects_8x8_63: -1250503035
+      CombatEffects_8x8_7: 3759295870643915043
+      CombatEffects_8x8_8: -5492514023797592546
+      CombatEffects_8x8_9: -1251545632990061271
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

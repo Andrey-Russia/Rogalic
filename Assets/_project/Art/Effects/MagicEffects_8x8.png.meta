@@ -1,0 +1,2085 @@
+fileFormatVersion: 2
+guid: f4b28144d0a39634eb4913bb97b020ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6769776473182697168
+    second: MagicEffects_8x8_0
+  - first:
+      213: 5843505159535013036
+    second: MagicEffects_8x8_1
+  - first:
+      213: 7302021589706813429
+    second: MagicEffects_8x8_2
+  - first:
+      213: 3994347530685742299
+    second: MagicEffects_8x8_3
+  - first:
+      213: -5683820919900838362
+    second: MagicEffects_8x8_4
+  - first:
+      213: 2984949790782446652
+    second: MagicEffects_8x8_5
+  - first:
+      213: -2056864081835889238
+    second: MagicEffects_8x8_6
+  - first:
+      213: 2158246734933429034
+    second: MagicEffects_8x8_7
+  - first:
+      213: 776867719901227013
+    second: MagicEffects_8x8_8
+  - first:
+      213: 4728102413111173623
+    second: MagicEffects_8x8_9
+  - first:
+      213: 2842755231524153206
+    second: MagicEffects_8x8_10
+  - first:
+      213: -5540417862414765458
+    second: MagicEffects_8x8_11
+  - first:
+      213: 3189357800907687885
+    second: MagicEffects_8x8_12
+  - first:
+      213: 1860463540018932141
+    second: MagicEffects_8x8_13
+  - first:
+      213: -6650983265303592183
+    second: MagicEffects_8x8_14
+  - first:
+      213: -509802417411255504
+    second: MagicEffects_8x8_15
+  - first:
+      213: -2258921346748030097
+    second: MagicEffects_8x8_16
+  - first:
+      213: 2083758088580479858
+    second: MagicEffects_8x8_17
+  - first:
+      213: 20819666208011299
+    second: MagicEffects_8x8_18
+  - first:
+      213: 7578193484272057585
+    second: MagicEffects_8x8_19
+  - first:
+      213: -2059941439242641106
+    second: MagicEffects_8x8_20
+  - first:
+      213: 32601266262375113
+    second: MagicEffects_8x8_21
+  - first:
+      213: 8224619429231568571
+    second: MagicEffects_8x8_22
+  - first:
+      213: 3621338682898919157
+    second: MagicEffects_8x8_23
+  - first:
+      213: -3083617952134481744
+    second: MagicEffects_8x8_24
+  - first:
+      213: -465287279150035371
+    second: MagicEffects_8x8_25
+  - first:
+      213: 4602568650830380812
+    second: MagicEffects_8x8_26
+  - first:
+      213: -5946447056883190746
+    second: MagicEffects_8x8_27
+  - first:
+      213: -4520042304638014947
+    second: MagicEffects_8x8_28
+  - first:
+      213: -8825551342912973991
+    second: MagicEffects_8x8_29
+  - first:
+      213: 4979145031870290795
+    second: MagicEffects_8x8_30
+  - first:
+      213: -3157781703962166427
+    second: MagicEffects_8x8_31
+  - first:
+      213: 8899313766897776721
+    second: MagicEffects_8x8_32
+  - first:
+      213: -2088248465739463277
+    second: MagicEffects_8x8_33
+  - first:
+      213: -308424792578227017
+    second: MagicEffects_8x8_34
+  - first:
+      213: -8135530683170150708
+    second: MagicEffects_8x8_35
+  - first:
+      213: -2736792190476029574
+    second: MagicEffects_8x8_36
+  - first:
+      213: -4006028912999688479
+    second: MagicEffects_8x8_37
+  - first:
+      213: -4241877357676077274
+    second: MagicEffects_8x8_38
+  - first:
+      213: 7543541551257592617
+    second: MagicEffects_8x8_39
+  - first:
+      213: 7486518937595804970
+    second: MagicEffects_8x8_40
+  - first:
+      213: 2619400309960066721
+    second: MagicEffects_8x8_41
+  - first:
+      213: -2470294235338496237
+    second: MagicEffects_8x8_42
+  - first:
+      213: 1053801382345768624
+    second: MagicEffects_8x8_43
+  - first:
+      213: 6503974553606158876
+    second: MagicEffects_8x8_44
+  - first:
+      213: 3095235434571162016
+    second: MagicEffects_8x8_45
+  - first:
+      213: -4122927679852701800
+    second: MagicEffects_8x8_46
+  - first:
+      213: 1602824645176310373
+    second: MagicEffects_8x8_47
+  - first:
+      213: 6439236775285211668
+    second: MagicEffects_8x8_48
+  - first:
+      213: 911802873168856379
+    second: MagicEffects_8x8_49
+  - first:
+      213: 4875244248419355514
+    second: MagicEffects_8x8_50
+  - first:
+      213: -4796859010049155702
+    second: MagicEffects_8x8_51
+  - first:
+      213: -4444382788605790329
+    second: MagicEffects_8x8_52
+  - first:
+      213: -2393749228720521516
+    second: MagicEffects_8x8_53
+  - first:
+      213: 721688487942105731
+    second: MagicEffects_8x8_54
+  - first:
+      213: -5759964275937364623
+    second: MagicEffects_8x8_55
+  - first:
+      213: -26883054446219331
+    second: MagicEffects_8x8_56
+  - first:
+      213: 5469786443816984948
+    second: MagicEffects_8x8_57
+  - first:
+      213: 8032543701404428735
+    second: MagicEffects_8x8_58
+  - first:
+      213: 8746954658267104479
+    second: MagicEffects_8x8_59
+  - first:
+      213: -8644939032355231331
+    second: MagicEffects_8x8_60
+  - first:
+      213: 2564455425478946017
+    second: MagicEffects_8x8_61
+  - first:
+      213: 3286037535000828959
+    second: MagicEffects_8x8_62
+  - first:
+      213: 3918725903696706290
+    second: MagicEffects_8x8_63
+  - first:
+      213: -6056986779133856535
+    second: MagicEffects_8x8_64
+  - first:
+      213: 4416330733321870873
+    second: MagicEffects_8x8_65
+  - first:
+      213: 2279213609888432745
+    second: MagicEffects_8x8_66
+  - first:
+      213: -2780607759354435773
+    second: MagicEffects_8x8_67
+  - first:
+      213: -5978364667825036450
+    second: MagicEffects_8x8_68
+  - first:
+      213: -196432492641079715
+    second: MagicEffects_8x8_69
+  - first:
+      213: 1707651676078694415
+    second: MagicEffects_8x8_70
+  - first:
+      213: 3947065309699437274
+    second: MagicEffects_8x8_71
+  - first:
+      213: -3150321251513193499
+    second: MagicEffects_8x8_72
+  - first:
+      213: 3641765302204571800
+    second: MagicEffects_8x8_73
+  - first:
+      213: 3776753157761373810
+    second: MagicEffects_8x8_74
+  - first:
+      213: -8881398223015638964
+    second: MagicEffects_8x8_75
+  - first:
+      213: -3242572819774920910
+    second: MagicEffects_8x8_76
+  - first:
+      213: -1743350429185557418
+    second: MagicEffects_8x8_77
+  - first:
+      213: -9221036955847991076
+    second: MagicEffects_8x8_78
+  - first:
+      213: -5628767169315350151
+    second: MagicEffects_8x8_79
+  - first:
+      213: 799284212467197043
+    second: MagicEffects_8x8_80
+  - first:
+      213: 7776585506049505964
+    second: MagicEffects_8x8_81
+  - first:
+      213: -434411010965001268
+    second: MagicEffects_8x8_82
+  - first:
+      213: 8718523444279016647
+    second: MagicEffects_8x8_83
+  - first:
+      213: -8019550434734362058
+    second: MagicEffects_8x8_84
+  - first:
+      213: 602901599189889302
+    second: MagicEffects_8x8_85
+  - first:
+      213: 8519376606906147059
+    second: MagicEffects_8x8_86
+  - first:
+      213: -5464565059980280660
+    second: MagicEffects_8x8_87
+  - first:
+      213: -2053778105587429288
+    second: MagicEffects_8x8_88
+  - first:
+      213: 1429742497272748014
+    second: MagicEffects_8x8_89
+  - first:
+      213: -8186281659872329369
+    second: MagicEffects_8x8_90
+  - first:
+      213: 8552516461937091831
+    second: MagicEffects_8x8_91
+  - first:
+      213: -4802795093494783871
+    second: MagicEffects_8x8_92
+  - first:
+      213: -5582684752502795943
+    second: MagicEffects_8x8_93
+  - first:
+      213: 4667495968512201791
+    second: MagicEffects_8x8_94
+  - first:
+      213: 6112309010087509545
+    second: MagicEffects_8x8_95
+  - first:
+      213: -979629790400795548
+    second: MagicEffects_8x8_96
+  - first:
+      213: -6466361197233736370
+    second: MagicEffects_8x8_97
+  - first:
+      213: -4315976482842222271
+    second: MagicEffects_8x8_98
+  - first:
+      213: -2539775830421070018
+    second: MagicEffects_8x8_99
+  - first:
+      213: 6849813172041053226
+    second: MagicEffects_8x8_100
+  - first:
+      213: -1772123062357175202
+    second: MagicEffects_8x8_101
+  - first:
+      213: -4738346904878114206
+    second: MagicEffects_8x8_102
+  - first:
+      213: -6630928326428732372
+    second: MagicEffects_8x8_103
+  - first:
+      213: 5529927842217010656
+    second: MagicEffects_8x8_104
+  - first:
+      213: 1633854953168265376
+    second: MagicEffects_8x8_105
+  - first:
+      213: 1527232676084601217
+    second: MagicEffects_8x8_106
+  - first:
+      213: -7740708285565225176
+    second: MagicEffects_8x8_107
+  - first:
+      213: 2551544134498016863
+    second: MagicEffects_8x8_108
+  - first:
+      213: 3911165123493901218
+    second: MagicEffects_8x8_109
+  - first:
+      213: -7495237372456780833
+    second: MagicEffects_8x8_110
+  - first:
+      213: -1891081738225901890
+    second: MagicEffects_8x8_111
+  - first:
+      213: -7334765458242008318
+    second: MagicEffects_8x8_112
+  - first:
+      213: 2489594050945883194
+    second: MagicEffects_8x8_113
+  - first:
+      213: -650708248157145389
+    second: MagicEffects_8x8_114
+  - first:
+      213: -243578072316434491
+    second: MagicEffects_8x8_115
+  - first:
+      213: -2734316537739993935
+    second: MagicEffects_8x8_116
+  - first:
+      213: -3522334850514914760
+    second: MagicEffects_8x8_117
+  - first:
+      213: -8625258953487210199
+    second: MagicEffects_8x8_118
+  - first:
+      213: -7126285185595553422
+    second: MagicEffects_8x8_119
+  - first:
+      213: -3149828015555980231
+    second: MagicEffects_8x8_120
+  - first:
+      213: 6923215558424776150
+    second: MagicEffects_8x8_121
+  - first:
+      213: 1336316262203624353
+    second: MagicEffects_8x8_122
+  - first:
+      213: -3392688327498421191
+    second: MagicEffects_8x8_123
+  - first:
+      213: 4279130443918816964
+    second: MagicEffects_8x8_124
+  - first:
+      213: -5142199584913425239
+    second: MagicEffects_8x8_125
+  - first:
+      213: 1936182176041684611
+    second: MagicEffects_8x8_126
+  - first:
+      213: 4494412724953532619
+    second: MagicEffects_8x8_127
+  - first:
+      213: -6886609944399782148
+    second: MagicEffects_8x8_128
+  - first:
+      213: -5200466763080553923
+    second: MagicEffects_8x8_129
+  - first:
+      213: 9075907517060285709
+    second: MagicEffects_8x8_130
+  - first:
+      213: -998750262272674852
+    second: MagicEffects_8x8_131
+  - first:
+      213: -8570876821032377086
+    second: MagicEffects_8x8_132
+  - first:
+      213: 3318184324104131287
+    second: MagicEffects_8x8_133
+  - first:
+      213: 6160794856777250056
+    second: MagicEffects_8x8_134
+  - first:
+      213: -5604934728658892152
+    second: MagicEffects_8x8_135
+  - first:
+      213: -6708206983493885582
+    second: MagicEffects_8x8_136
+  - first:
+      213: -8123647829521520073
+    second: MagicEffects_8x8_137
+  - first:
+      213: 3074496843241620755
+    second: MagicEffects_8x8_138
+  - first:
+      213: -163145621226261274
+    second: MagicEffects_8x8_139
+  - first:
+      213: 2681013732522792068
+    second: MagicEffects_8x8_140
+  - first:
+      213: 6416324374798268087
+    second: MagicEffects_8x8_141
+  - first:
+      213: -9161402352254900721
+    second: MagicEffects_8x8_142
+  - first:
+      213: 636201751983366592
+    second: MagicEffects_8x8_143
+  - first:
+      213: -5505337523373627112
+    second: MagicEffects_8x8_144
+  - first:
+      213: -7321208771759981241
+    second: MagicEffects_8x8_145
+  - first:
+      213: 9355038398315741
+    second: MagicEffects_8x8_146
+  - first:
+      213: 43967194288710749
+    second: MagicEffects_8x8_147
+  - first:
+      213: 4650497125434414637
+    second: MagicEffects_8x8_148
+  - first:
+      213: -2249757226542904877
+    second: MagicEffects_8x8_149
+  - first:
+      213: 7166933129363767720
+    second: MagicEffects_8x8_150
+  - first:
+      213: -902021909317670658
+    second: MagicEffects_8x8_151
+  - first:
+      213: 5710740438949760465
+    second: MagicEffects_8x8_152
+  - first:
+      213: -6012966419245657618
+    second: MagicEffects_8x8_153
+  - first:
+      213: 8078128935615076805
+    second: MagicEffects_8x8_154
+  - first:
+      213: 4381054537230125684
+    second: MagicEffects_8x8_155
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 156
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MagicEffects_8x8_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6f9d4a5d313fd50800000000000000
+      internalID: 6769776473182697168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac2f3d7bfc481150800000000000000
+      internalID: 5843505159535013036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_2
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff25b4b2fdf55560800000000000000
+      internalID: 7302021589706813429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_3
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc7bfb8ae5ce6730800000000000000
+      internalID: 3994347530685742299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_4
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626606eccf20f11b0800000000000000
+      internalID: -5683820919900838362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_5
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cd6ff050cac6920800000000000000
+      internalID: 2984949790782446652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_6
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad69eae30d8473e0800000000000000
+      internalID: -2056864081835889238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_7
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1095
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b8a5578f1a3fd10800000000000000
+      internalID: 2158246734933429034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5082e22431df7ca00800000000000000
+      internalID: 776867719901227013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_9
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1a82b18189d9140800000000000000
+      internalID: 4728102413111173623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_10
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677616e42de737720800000000000000
+      internalID: 2842755231524153206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_11
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62f98bfe4b7c13b0800000000000000
+      internalID: -5540417862414765458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_12
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc749b0a500e24c20800000000000000
+      internalID: 3189357800907687885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_13
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9e4648bb1b1d910800000000000000
+      internalID: 1860463540018932141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_14
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903038865f5f2b3a0800000000000000
+      internalID: -6650983265303592183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_15
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 939
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03311940761dce8f0800000000000000
+      internalID: -509802417411255504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63698fd003b6a0e0800000000000000
+      internalID: -2258921346748030097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bbfabf0fefaec10800000000000000
+      internalID: 2083758088580479858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_18
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324bba84067f94000800000000000000
+      internalID: 20819666208011299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_19
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc373da2d62b2960800000000000000
+      internalID: 7578193484272057585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_20
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21e5dfcc2e9963e0800000000000000
+      internalID: -2059941439242641106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_21
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cafbcecda2d37000800000000000000
+      internalID: 32601266262375113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_22
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6af148bc7b32270800000000000000
+      internalID: 8224619429231568571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_23
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 783
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe229d6854914230800000000000000
+      internalID: 3621338682898919157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_24
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8b10c6fc9c435d0800000000000000
+      internalID: -3083617952134481744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e01cf4fa7fa89f0800000000000000
+      internalID: -465287279150035371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_26
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ff71f6dcb9fdf30800000000000000
+      internalID: 4602568650830380812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_27
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6247fca48e9f97da0800000000000000
+      internalID: -5946447056883190746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_28
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a205ed8759541c0800000000000000
+      internalID: -4520042304638014947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_29
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95353ba30d7558580800000000000000
+      internalID: -8825551342912973991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_30
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b97cd960a791540800000000000000
+      internalID: 4979145031870290795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_31
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 627
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b7b19554e4d24d0800000000000000
+      internalID: -3157781703962166427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_32
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1587fac68b6b08b70800000000000000
+      internalID: 8899313766897776721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_33
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39548dc951d0503e0800000000000000
+      internalID: -2088248465739463277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_34
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b48376094148bbf0800000000000000
+      internalID: -308424792578227017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_35
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc62a5292f9c81f80800000000000000
+      internalID: -8135530683170150708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_36
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71fc9eb006f40ad0800000000000000
+      internalID: -2736792190476029574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_37
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e695b0bde9b768c0800000000000000
+      internalID: -4006028912999688479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_38
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fd1f28403d125c0800000000000000
+      internalID: -4241877357676077274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_39
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 471
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923ab1fc21b00b860800000000000000
+      internalID: 7543541551257592617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_40
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2df1a7fe4575e760800000000000000
+      internalID: 7486518937595804970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_41
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6c7b724baf95420800000000000000
+      internalID: 2619400309960066721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_42
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31724fb2b70c7bdd0800000000000000
+      internalID: -2470294235338496237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_43
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bef88226cadf9e00800000000000000
+      internalID: 1053801382345768624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_44
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1affdf9562c24a50800000000000000
+      internalID: 6503974553606158876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_45
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1e0dd7a3c74fa20800000000000000
+      internalID: 3095235434571162016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_46
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89711cf8e1b68c6c0800000000000000
+      internalID: -4122927679852701800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_47
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 315
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ab9fcc5806e3610800000000000000
+      internalID: 1602824645176310373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_48
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412c1870bb3cc5950800000000000000
+      internalID: 6439236775285211668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_49
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b350968d1ef57ac00800000000000000
+      internalID: 911802873168856379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_50
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b4d4450d858a340800000000000000
+      internalID: 4875244248419355514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_51
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d536c25222e6db0800000000000000
+      internalID: -4796859010049155702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_52
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787ba4fa6616252c0800000000000000
+      internalID: -4444382788605790329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_53
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de7fb452c1b7ced0800000000000000
+      internalID: -2393749228720521516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_54
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a274a2bd3f30a00800000000000000
+      internalID: 721688487942105731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_55
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 159
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17530d5320f7010b0800000000000000
+      internalID: -5759964275937364623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_56
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf6141210e70aff0800000000000000
+      internalID: -26883054446219331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_57
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47165fc5ac598eb40800000000000000
+      internalID: 5469786443816984948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_58
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9230d20f3597f60800000000000000
+      internalID: 8032543701404428735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_59
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd485781bec636970800000000000000
+      internalID: 8746954658267104479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_60
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99ae8fb0c1070880800000000000000
+      internalID: -8644939032355231331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_61
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eceef55f96c69320800000000000000
+      internalID: 2564455425478946017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_62
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c13585ab95a9d20800000000000000
+      internalID: 3286037535000828959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicEffects_8x8_63
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 3
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fab6f5727c126630800000000000000
+      internalID: 3918725903696706290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 16abcb7fe90aa484c962d65a6946a447
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":156.0,"y":156.0},"gridSpriteOffset":{"x":3.0,"y":3.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MagicEffects_8x8_0: 6769776473182697168
+      MagicEffects_8x8_1: 5843505159535013036
+      MagicEffects_8x8_10: 2842755231524153206
+      MagicEffects_8x8_11: -5540417862414765458
+      MagicEffects_8x8_12: 3189357800907687885
+      MagicEffects_8x8_13: 1860463540018932141
+      MagicEffects_8x8_14: -6650983265303592183
+      MagicEffects_8x8_15: -509802417411255504
+      MagicEffects_8x8_16: -2258921346748030097
+      MagicEffects_8x8_17: 2083758088580479858
+      MagicEffects_8x8_18: 20819666208011299
+      MagicEffects_8x8_19: 7578193484272057585
+      MagicEffects_8x8_2: 7302021589706813429
+      MagicEffects_8x8_20: -2059941439242641106
+      MagicEffects_8x8_21: 32601266262375113
+      MagicEffects_8x8_22: 8224619429231568571
+      MagicEffects_8x8_23: 3621338682898919157
+      MagicEffects_8x8_24: -3083617952134481744
+      MagicEffects_8x8_25: -465287279150035371
+      MagicEffects_8x8_26: 4602568650830380812
+      MagicEffects_8x8_27: -5946447056883190746
+      MagicEffects_8x8_28: -4520042304638014947
+      MagicEffects_8x8_29: -8825551342912973991
+      MagicEffects_8x8_3: 3994347530685742299
+      MagicEffects_8x8_30: 4979145031870290795
+      MagicEffects_8x8_31: -3157781703962166427
+      MagicEffects_8x8_32: 8899313766897776721
+      MagicEffects_8x8_33: -2088248465739463277
+      MagicEffects_8x8_34: -308424792578227017
+      MagicEffects_8x8_35: -8135530683170150708
+      MagicEffects_8x8_36: -2736792190476029574
+      MagicEffects_8x8_37: -4006028912999688479
+      MagicEffects_8x8_38: -4241877357676077274
+      MagicEffects_8x8_39: 7543541551257592617
+      MagicEffects_8x8_4: -5683820919900838362
+      MagicEffects_8x8_40: 7486518937595804970
+      MagicEffects_8x8_41: 2619400309960066721
+      MagicEffects_8x8_42: -2470294235338496237
+      MagicEffects_8x8_43: 1053801382345768624
+      MagicEffects_8x8_44: 6503974553606158876
+      MagicEffects_8x8_45: 3095235434571162016
+      MagicEffects_8x8_46: -4122927679852701800
+      MagicEffects_8x8_47: 1602824645176310373
+      MagicEffects_8x8_48: 6439236775285211668
+      MagicEffects_8x8_49: 911802873168856379
+      MagicEffects_8x8_5: 2984949790782446652
+      MagicEffects_8x8_50: 4875244248419355514
+      MagicEffects_8x8_51: -4796859010049155702
+      MagicEffects_8x8_52: -4444382788605790329
+      MagicEffects_8x8_53: -2393749228720521516
+      MagicEffects_8x8_54: 721688487942105731
+      MagicEffects_8x8_55: -5759964275937364623
+      MagicEffects_8x8_56: -26883054446219331
+      MagicEffects_8x8_57: 5469786443816984948
+      MagicEffects_8x8_58: 8032543701404428735
+      MagicEffects_8x8_59: 8746954658267104479
+      MagicEffects_8x8_6: -2056864081835889238
+      MagicEffects_8x8_60: -8644939032355231331
+      MagicEffects_8x8_61: 2564455425478946017
+      MagicEffects_8x8_62: 3286037535000828959
+      MagicEffects_8x8_63: 3918725903696706290
+      MagicEffects_8x8_7: 2158246734933429034
+      MagicEffects_8x8_8: 776867719901227013
+      MagicEffects_8x8_9: 4728102413111173623
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

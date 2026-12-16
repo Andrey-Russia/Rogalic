@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79c324d7ab8da6b41ae57bbe19cb6146, type: 3}
+  m_Name: DefaultLootTable
+  m_EditorClassIdentifier: Assembly-CSharp::Rogalik.LootTable
+  _pools:
+  - Rarity: 0
+    Weight: 60
+    Items:
+    - {fileID: 11400000, guid: d7c7e3a03728a834cb6b7e39e92cd782, type: 2}
+    - {fileID: 11400000, guid: e0f2ed6b9816651489220d7186342314, type: 2}
+    - {fileID: 11400000, guid: 1122d6ac3b4453c468f3603373376c39, type: 2}
+    - {fileID: 11400000, guid: 54b91233b115a3b4d96c39a224f92a2b, type: 2}
+    - {fileID: 11400000, guid: 8499620a3473b024fbcaa85775deb872, type: 2}
+  - Rarity: 1
+    Weight: 30
+    Items:
+    - {fileID: 11400000, guid: 034d709b142b9464c865611656e704ac, type: 2}
+    - {fileID: 11400000, guid: fd82b64b9f4c9de4ab884037b585a239, type: 2}
+    - {fileID: 11400000, guid: c5e22e64d6e417e4cabd79a033fab484, type: 2}
+    - {fileID: 11400000, guid: 0fb37094c01b02f459a4143f8816c631, type: 2}
+  - Rarity: 2
+    Weight: 9
+    Items:
+    - {fileID: 11400000, guid: 62026e6605f1b884ab2974715a7e217a, type: 2}
+    - {fileID: 11400000, guid: 65ee66b2b97c75f4c9a09e87059c5fd0, type: 2}
+    - {fileID: 11400000, guid: 4ed44f280f4c0424a89c4b7fa7c231bf, type: 2}
+    - {fileID: 11400000, guid: 51218421457870c41955215af01ca6da, type: 2}
+  - Rarity: 3
+    Weight: 1
+    Items:
+    - {fileID: 11400000, guid: 208f598dbabda674bb6a061c4ecaa8b3, type: 2}
+    - {fileID: 11400000, guid: 172f41dd68aa8084bb518c687fbbf919, type: 2}
