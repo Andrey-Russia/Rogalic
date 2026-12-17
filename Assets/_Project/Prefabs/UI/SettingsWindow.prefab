@@ -617,6 +617,7 @@ GameObject:
   - component: {fileID: 4015542048542734776}
   - component: {fileID: 4821125673011109070}
   - component: {fileID: 8222253477696630139}
+  - component: {fileID: 2960446334647088055}
   m_Layer: 5
   m_Name: LanguageDropdown
   m_TagString: Untagged
@@ -765,6 +766,19 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+--- !u!114 &2960446334647088055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2800316679098311946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1c7521de8aa388469d03425b501d6f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSuprise.UI.LanguageDropdownView
+  _dropdown: {fileID: 4821125673011109070}
 --- !u!1 &2847062704770888697
 GameObject:
   m_ObjectHideFlags: 0
