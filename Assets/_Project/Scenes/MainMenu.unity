@@ -186,6 +186,7 @@ GameObject:
   - component: {fileID: 519420031}
   - component: {fileID: 519420029}
   - component: {fileID: 519420030}
+  - component: {fileID: 519420033}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -224,7 +225,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
+  m_RenderPostProcessing: 1
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0
@@ -311,6 +312,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &519420033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7c8d5b4bfa6d3b4b8d6637b803496c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSuprise.Rendering.BrightnessEffect
+  _settings: {fileID: 7374091594099146107}
+  _volume: {fileID: 2052217197}
 --- !u!224 &559120429 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2926581643969572592, guid: 951e10429b4cf554fb98b1acd94b6408, type: 3}
@@ -956,9 +971,9 @@ Canvas:
   m_GameObject: {fileID: 1369098817}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
-  m_Camera: {fileID: 0}
-  m_PlaneDistance: 100
+  m_RenderMode: 1
+  m_Camera: {fileID: 519420031}
+  m_PlaneDistance: 1
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
   m_OverrideSorting: 0
@@ -1513,6 +1528,55 @@ MonoBehaviour:
   references:
     version: 2
     RefIds: []
+--- !u!1 &2052217196
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2052217198}
+  - component: {fileID: 2052217197}
+  m_Layer: 0
+  m_Name: BrightnessVolume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2052217197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2052217196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+  m_IsGlobal: 1
+  priority: 500
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 11400000, guid: bcf5662e96220b740b0985ec3c0ec7c3, type: 2}
+--- !u!4 &2052217198
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2052217196}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.01799298, y: -1.6025918, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2103954499 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7373673898797869501, guid: 0f928689e36130b4792d43f9f719fbe1, type: 3}
@@ -1523,6 +1587,74 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 7618237633237002215, guid: 0f928689e36130b4792d43f9f719fbe1, type: 3}
   m_PrefabInstance: {fileID: 8587709764178599230}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7374091594099146106
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359496792743371579, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5563135417186377904, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+      propertyPath: m_Name
+      value: BrightnessSettings
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+--- !u!114 &7374091594099146107 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3343302648342013207, guid: b4573c9308822a7418ed6556526cf009, type: 3}
+  m_PrefabInstance: {fileID: 7374091594099146106}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b864747538bbb11499a8c2d744d21576, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSuprise.Settings.BrightnessSettings
 --- !u!1001 &7948604695688286974
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1831,6 +1963,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -340
       objectReference: {fileID: 0}
+    - target: {fileID: 3079007956874488242, guid: 0f928689e36130b4792d43f9f719fbe1, type: 3}
+      propertyPath: _settings
+      value: 
+      objectReference: {fileID: 7374091594099146107}
     - target: {fileID: 3538146895441546673, guid: 0f928689e36130b4792d43f9f719fbe1, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -2303,3 +2439,5 @@ SceneRoots:
   - {fileID: 1369098821}
   - {fileID: 1522832284}
   - {fileID: 8713686644190467728}
+  - {fileID: 7374091594099146106}
+  - {fileID: 2052217198}

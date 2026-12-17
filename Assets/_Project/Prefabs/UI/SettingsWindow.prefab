@@ -1643,6 +1643,7 @@ GameObject:
   - component: {fileID: 3863134124986299257}
   - component: {fileID: 3472639917822858962}
   - component: {fileID: 7998834665996276637}
+  - component: {fileID: 3079007956874488242}
   m_Layer: 5
   m_Name: BrightnessSlider
   m_TagString: Untagged
@@ -1743,6 +1744,20 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+--- !u!114 &3079007956874488242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5365400718017933511}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43cc8ffae6178fd48b02fdf4d8f856a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSuprise.UI.BrightnessSliderView
+  _settings: {fileID: 0}
+  _slider: {fileID: 3472639917822858962}
 --- !u!1 &6683105752377651058
 GameObject:
   m_ObjectHideFlags: 0
