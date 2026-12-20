@@ -1,0 +1,1196 @@
+fileFormatVersion: 2
+guid: 9bff5a9c8513e77488fb868c8b7c5acf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1824500847768542922
+    second: Boss_fighter_0
+  - first:
+      213: 2949584281531264800
+    second: Boss_fighter_1
+  - first:
+      213: -7497413248801710276
+    second: Boss_fighter_2
+  - first:
+      213: -923677476335656219
+    second: Boss_fighter_3
+  - first:
+      213: 2458182037654524885
+    second: Boss_fighter_4
+  - first:
+      213: 5690167161025168430
+    second: Boss_fighter_5
+  - first:
+      213: 2937622905436062665
+    second: Boss_fighter_6
+  - first:
+      213: 2657475321229192187
+    second: Boss_fighter_7
+  - first:
+      213: 3568433336225530235
+    second: Boss_fighter_8
+  - first:
+      213: 5556729078262216902
+    second: Boss_fighter_9
+  - first:
+      213: 1880201962156691854
+    second: Boss_fighter_10
+  - first:
+      213: 264372085950271731
+    second: Boss_fighter_11
+  - first:
+      213: 4989972282815679871
+    second: Boss_fighter_12
+  - first:
+      213: 6244625015994243172
+    second: Boss_fighter_13
+  - first:
+      213: 7384988360245365584
+    second: Boss_fighter_14
+  - first:
+      213: 4831084967098549632
+    second: Boss_fighter_15
+  - first:
+      213: -8138817569130685862
+    second: Boss_fighter_16
+  - first:
+      213: 5853390742668098727
+    second: Boss_fighter_17
+  - first:
+      213: 7164720333047169314
+    second: Boss_fighter_18
+  - first:
+      213: 6885171471750125883
+    second: Boss_fighter_19
+  - first:
+      213: -2048819847247706127
+    second: Boss_fighter_20
+  - first:
+      213: 8086706453450000682
+    second: Boss_fighter_21
+  - first:
+      213: -2493657454245105187
+    second: Boss_fighter_22
+  - first:
+      213: -8780369622530458147
+    second: Boss_fighter_23
+  - first:
+      213: 5434144556668152270
+    second: Boss_fighter_24
+  - first:
+      213: -5753027437911570515
+    second: Boss_fighter_25
+  - first:
+      213: -1155336791500746751
+    second: Boss_fighter_26
+  - first:
+      213: 7138988920532453595
+    second: Boss_fighter_27
+  - first:
+      213: -3482864376102996993
+    second: Boss_fighter_28
+  - first:
+      213: -2578883626452717510
+    second: Boss_fighter_29
+  - first:
+      213: 8030475687561094883
+    second: Boss_fighter_30
+  - first:
+      213: -4970139403544116001
+    second: Boss_fighter_31
+  - first:
+      213: -2923299966180458877
+    second: Boss_fighter_32
+  - first:
+      213: -5399578886328457692
+    second: Boss_fighter_33
+  - first:
+      213: -4770670392258381728
+    second: Boss_fighter_34
+  - first:
+      213: -4742415911959151281
+    second: Boss_fighter_35
+  - first:
+      213: 6272734302212007289
+    second: Boss_fighter_36
+  - first:
+      213: -117491729736356352
+    second: Boss_fighter_37
+  - first:
+      213: -3530321501079285002
+    second: Boss_fighter_38
+  - first:
+      213: -5119472344633329910
+    second: Boss_fighter_39
+  - first:
+      213: 4504895408590152429
+    second: Boss_fighter_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_fighter_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 639
+        width: 137
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace94abbadde15910800000000000000
+      internalID: 1824500847768542922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_1
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 639
+        width: 137
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f2fb7c6470fe820800000000000000
+      internalID: 2949584281531264800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_2
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 639
+        width: 137
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fddda8f56d3f790800000000000000
+      internalID: -7497413248801710276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_3
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 639
+        width: 127
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2ebf7aa307e23f0800000000000000
+      internalID: -923677476335656219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_4
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 639
+        width: 137
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3d4ab0a873d1220800000000000000
+      internalID: 2458182037654524885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_5
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 639
+        width: 137
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e248f7992e887fe40800000000000000
+      internalID: 5690167161025168430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_6
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 479
+        width: 137
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c34192e77884c820800000000000000
+      internalID: 2937622905436062665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_7
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 479
+        width: 137
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbab3989bf31e420800000000000000
+      internalID: 2657475321229192187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_8
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 479
+        width: 127
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b718262863f958130800000000000000
+      internalID: 3568433336225530235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_9
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 479
+        width: 132
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c837e6e7a77d1d40800000000000000
+      internalID: 5556729078262216902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_10
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 479
+        width: 127
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81975c09b1d71a10800000000000000
+      internalID: 1880201962156691854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_11
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 479
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0589fe20d3ba300800000000000000
+      internalID: 264372085950271731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_12
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 319
+        width: 137
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d064c6a51ff3540800000000000000
+      internalID: 4989972282815679871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 319
+        width: 137
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468dad9dd5d59a650800000000000000
+      internalID: 6244625015994243172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_14
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 319
+        width: 137
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05bc1da49cfbc7660800000000000000
+      internalID: 7384988360245365584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_15
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 159
+        width: 137
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08583af6e267b0340800000000000000
+      internalID: 4831084967098549632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_16
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 159
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ad14cca8c1d0f80800000000000000
+      internalID: -8138817569130685862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_17
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 159
+        width: 137
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acba4c2edb6b3150800000000000000
+      internalID: 5853390742668098727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_18
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 159
+        width: 127
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2218b4ebe233e6360800000000000000
+      internalID: 7164720333047169314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_19
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 159
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39d15f69fa0d8f50800000000000000
+      internalID: 6885171471750125883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_20
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 159
+        width: 132
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7c70c34312193e0800000000000000
+      internalID: -2048819847247706127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_21
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 159
+        width: 127
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a290fb89ca0c93070800000000000000
+      internalID: 8086706453450000682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_22
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 159
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd13730e1cfb46dd0800000000000000
+      internalID: -2493657454245105187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_23
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 159
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddf074495cd52680800000000000000
+      internalID: -8780369622530458147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 137
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9e356dea5f96b40800000000000000
+      internalID: 5434144556668152270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_25
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 0
+        width: 137
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7843ca6042920b0800000000000000
+      internalID: -5753027437911570515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_26
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 0
+        width: 137
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10098a23f4b67ffe0800000000000000
+      internalID: -1155336791500746751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_27
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 0
+        width: 137
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd849c76998c21360800000000000000
+      internalID: 7138988920532453595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_28
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 0
+        width: 137
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3b48d8d416aafc0800000000000000
+      internalID: -3482864376102996993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_29
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 0
+        width: 102
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30f6385107f53cd0800000000000000
+      internalID: -2578883626452717510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_30
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 74
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e66d7e271bf17f60800000000000000
+      internalID: 8030475687561094883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_31
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 39
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4c49f9b84860bb0800000000000000
+      internalID: -4970139403544116001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_32
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 49
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ef6e74b2a5e67d0800000000000000
+      internalID: -2923299966180458877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_33
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 0
+        width: 57
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42661bf6c97d015b0800000000000000
+      internalID: -5399578886328457692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_34
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 0
+        width: 57
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06837f8ed8c2bcdb0800000000000000
+      internalID: -4770670392258381728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_35
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 0
+        width: 72
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4db38ebadd8f2eb0800000000000000
+      internalID: -4742415911959151281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_36
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 0
+        width: 52
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97521cd0d9a3d0750800000000000000
+      internalID: 6272734302212007289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_37
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 0
+        width: 77
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ea401f4e59e5ef0800000000000000
+      internalID: -117491729736356352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_38
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 0
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2de399c47c10fc0800000000000000
+      internalID: -3530321501079285002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_39
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 72
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07b1b4d60bf3f8b0800000000000000
+      internalID: -5119472344633329910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_fighter_40
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 0
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2ed43918a948e30800000000000000
+      internalID: 4504895408590152429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_fighter_0: 1824500847768542922
+      Boss_fighter_1: 2949584281531264800
+      Boss_fighter_10: 1880201962156691854
+      Boss_fighter_11: 264372085950271731
+      Boss_fighter_12: 4989972282815679871
+      Boss_fighter_13: 6244625015994243172
+      Boss_fighter_14: 7384988360245365584
+      Boss_fighter_15: 4831084967098549632
+      Boss_fighter_16: -8138817569130685862
+      Boss_fighter_17: 5853390742668098727
+      Boss_fighter_18: 7164720333047169314
+      Boss_fighter_19: 6885171471750125883
+      Boss_fighter_2: -7497413248801710276
+      Boss_fighter_20: -2048819847247706127
+      Boss_fighter_21: 8086706453450000682
+      Boss_fighter_22: -2493657454245105187
+      Boss_fighter_23: -8780369622530458147
+      Boss_fighter_24: 5434144556668152270
+      Boss_fighter_25: -5753027437911570515
+      Boss_fighter_26: -1155336791500746751
+      Boss_fighter_27: 7138988920532453595
+      Boss_fighter_28: -3482864376102996993
+      Boss_fighter_29: -2578883626452717510
+      Boss_fighter_3: -923677476335656219
+      Boss_fighter_30: 8030475687561094883
+      Boss_fighter_31: -4970139403544116001
+      Boss_fighter_32: -2923299966180458877
+      Boss_fighter_33: -5399578886328457692
+      Boss_fighter_34: -4770670392258381728
+      Boss_fighter_35: -4742415911959151281
+      Boss_fighter_36: 6272734302212007289
+      Boss_fighter_37: -117491729736356352
+      Boss_fighter_38: -3530321501079285002
+      Boss_fighter_39: -5119472344633329910
+      Boss_fighter_4: 2458182037654524885
+      Boss_fighter_40: 4504895408590152429
+      Boss_fighter_5: 5690167161025168430
+      Boss_fighter_6: 2937622905436062665
+      Boss_fighter_7: 2657475321229192187
+      Boss_fighter_8: 3568433336225530235
+      Boss_fighter_9: 5556729078262216902
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
