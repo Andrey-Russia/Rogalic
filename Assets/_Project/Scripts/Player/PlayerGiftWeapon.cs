@@ -2,12 +2,13 @@ using System.Collections.Generic;
 using GunSurprise.Weapons;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System;
 
 namespace GunSurprise.Player
 {
     public sealed class PlayerGiftWeapon : MonoBehaviour
     {
-        private const int Capacity = 5;
+        public const int Capacity = 5;
 
         [SerializeField] private Weapon _weapon;
 
@@ -20,6 +21,8 @@ namespace GunSurprise.Player
         private readonly Queue<float> _giftCharges = new Queue<float>(Capacity);
 
         public bool HasSpace => _giftCharges.Count < Capacity;
+        public event Action QueueChanged;
+        public int GiftCount => _giftCharges.Count;
 
         public void ReceiveGift(float charge)
         {
@@ -29,7 +32,7 @@ namespace GunSurprise.Player
             }
 
             _giftCharges.Enqueue(charge);
-
+            QueueChanged?.Invoke();
 #if UNITY_EDITOR
             Debug.Log($"Получено оружие. В очереди: {_giftCharges.Count}/{Capacity}", this);
 #endif
@@ -73,12 +76,18 @@ namespace GunSurprise.Player
             }
 
             float charge = _giftCharges.Dequeue();
+            QueueChanged?.Invoke();
 
             _weapon.Fire(origin, direction.normalized);
 
 #if UNITY_EDITOR
             Debug.Log($"Оружие применено. Заряд подарка: {charge}. " + $"Осталось: {_giftCharges.Count}", this);
 #endif
+        }
+
+        public void CopyGiftCharges(float[] destination)
+        {
+            _giftCharges.CopyTo(destination, 0);
         }
     }
 }
