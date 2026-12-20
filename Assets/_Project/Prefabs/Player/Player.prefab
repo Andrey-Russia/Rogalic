@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2632745695795121957}
   - component: {fileID: 2285459971119858123}
   - component: {fileID: 8159850873113248647}
+  - component: {fileID: 8376386553668279688}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -183,3 +184,31 @@ MonoBehaviour:
   _rigidbody: {fileID: 2632745695795121957}
   _moveAction: {fileID: 7366456909011705961, guid: 875a6e7d800ca5e408de872efd7241a1, type: 3}
   _moveSpeed: 4
+--- !u!114 &8376386553668279688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7995718976858794875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94ea1d71092c3fe4aaac8b4ec1f528d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Combat.Health
+  _maxHealth: 20
+  _onDied:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8376386553668279688}
+        m_TargetAssemblyTypeName: GunSurprise.Combat.Health, Assembly-CSharp
+        m_MethodName: TakeDamage
+        m_Mode: 4
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
