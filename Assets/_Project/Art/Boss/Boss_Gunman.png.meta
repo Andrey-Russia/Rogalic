@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: ac591516f96fee541824d6eafb52339a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2589855234429124056
+    second: Boss_Gunman_0
+  - first:
+      213: 8279043063640846570
+    second: Boss_Gunman_1
+  - first:
+      213: -7430924394969634529
+    second: Boss_Gunman_2
+  - first:
+      213: 552753943511087636
+    second: Boss_Gunman_3
+  - first:
+      213: -3037381884269866463
+    second: Boss_Gunman_4
+  - first:
+      213: -596382204754759969
+    second: Boss_Gunman_5
+  - first:
+      213: -4281971731584027554
+    second: Boss_Gunman_6
+  - first:
+      213: 1315008380312879745
+    second: Boss_Gunman_7
+  - first:
+      213: -2164855613511149442
+    second: Boss_Gunman_8
+  - first:
+      213: -3787056930592368409
+    second: Boss_Gunman_9
+  - first:
+      213: 4379871677869115000
+    second: Boss_Gunman_10
+  - first:
+      213: 7003781485961300150
+    second: Boss_Gunman_11
+  - first:
+      213: -9112703409994446536
+    second: Boss_Gunman_12
+  - first:
+      213: 6621184598436405181
+    second: Boss_Gunman_13
+  - first:
+      213: 9071234532407470192
+    second: Boss_Gunman_14
+  - first:
+      213: 5667165672360529437
+    second: Boss_Gunman_15
+  - first:
+      213: -1631719711705486367
+    second: Boss_Gunman_16
+  - first:
+      213: 2227219399487993052
+    second: Boss_Gunman_17
+  - first:
+      213: 6188737845240328304
+    second: Boss_Gunman_18
+  - first:
+      213: 8785473251309920605
+    second: Boss_Gunman_19
+  - first:
+      213: -996092763435576419
+    second: Boss_Gunman_20
+  - first:
+      213: -8666471038183759805
+    second: Boss_Gunman_21
+  - first:
+      213: 1845128237348307824
+    second: Boss_Gunman_22
+  - first:
+      213: 383078377066398464
+    second: Boss_Gunman_23
+  - first:
+      213: -6364686846695178864
+    second: Boss_Gunman_24
+  - first:
+      213: -5494064244140083776
+    second: Boss_Gunman_25
+  - first:
+      213: 2603649238533489650
+    second: Boss_Gunman_26
+  - first:
+      213: 1574017428441513713
+    second: Boss_Gunman_27
+  - first:
+      213: -2902493258017016934
+    second: Boss_Gunman_28
+  - first:
+      213: -3179468460607420221
+    second: Boss_Gunman_29
+  - first:
+      213: 8173379122650948024
+    second: Boss_Gunman_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Gunman_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 479
+        width: 87
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8228a2cc26cfe0cd0800000000000000
+      internalID: -2589855234429124056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_1
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 479
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae079785dc115e270800000000000000
+      internalID: 8279043063640846570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_2
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 479
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19ec0d22ad00e890800000000000000
+      internalID: -7430924394969634529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_3
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 479
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41abc2378c6cba700800000000000000
+      internalID: 552753943511087636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_4
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 479
+        width: 92
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12253ecd44d09d5d0800000000000000
+      internalID: -3037381884269866463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_5
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 479
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde6a376b8939b7f0800000000000000
+      internalID: -596382204754759969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_6
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 479
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e547ba0a5616394c0800000000000000
+      internalID: -4281971731584027554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_7
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 479
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18206399729df3210800000000000000
+      internalID: 1315008380312879745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_8
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 319
+        width: 87
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7858a61a43e4f1e0800000000000000
+      internalID: -2164855613511149442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_9
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 319
+        width: 82
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e85cdb49cba17bc0800000000000000
+      internalID: -3787056930592368409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_10
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 319
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876ce21e51e68cc30800000000000000
+      internalID: 4379871677869115000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_11
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 319
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b84e23672e623160800000000000000
+      internalID: 7003781485961300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_12
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 319
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8394acf978c298180800000000000000
+      internalID: -9112703409994446536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_13
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 319
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfd61ecf4c23eb50800000000000000
+      internalID: 6621184598436405181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_14
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 319
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078676aeebf73ed70800000000000000
+      internalID: 9071234532407470192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_15
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 159
+        width: 87
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e46503721d5ae40800000000000000
+      internalID: 5667165672360529437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_16
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 159
+        width: 87
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebaac24197fa59e0800000000000000
+      internalID: -1631719711705486367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_17
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 159
+        width: 87
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd437575e3ca8ee10800000000000000
+      internalID: 2227219399487993052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_18
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 0
+        width: 87
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070f099e740d2e550800000000000000
+      internalID: 6188737845240328304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_19
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 87
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d512608ef554ce970800000000000000
+      internalID: 8785473251309920605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_20
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 0
+        width: 87
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93d510c8ea2d22f0800000000000000
+      internalID: -996092763435576419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_21
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 0
+        width: 87
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340a8d8f1828ab780800000000000000
+      internalID: -8666471038183759805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_22
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 0
+        width: 87
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07340302b563b9910800000000000000
+      internalID: 1845128237348307824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_23
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 0
+        width: 77
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0030d2a11c7f05500800000000000000
+      internalID: 383078377066398464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_24
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 0
+        width: 72
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09df124d8071ca7a0800000000000000
+      internalID: -6364686846695178864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_25
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 84
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5fad2cda921c3b0800000000000000
+      internalID: -5494064244140083776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_26
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 69
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3418e0035022420800000000000000
+      internalID: 2603649238533489650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_27
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 69
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1feb78cf28808d510800000000000000
+      internalID: 1574017428441513713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_28
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 0
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93fde882c548b7d0800000000000000
+      internalID: -2902493258017016934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_29
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 0
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8cfe6d74240e3d0800000000000000
+      internalID: -3179468460607420221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Gunman_30
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 0
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b12434f10dad6170800000000000000
+      internalID: 8173379122650948024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Gunman_0: -2589855234429124056
+      Boss_Gunman_1: 8279043063640846570
+      Boss_Gunman_10: 4379871677869115000
+      Boss_Gunman_11: 7003781485961300150
+      Boss_Gunman_12: -9112703409994446536
+      Boss_Gunman_13: 6621184598436405181
+      Boss_Gunman_14: 9071234532407470192
+      Boss_Gunman_15: 5667165672360529437
+      Boss_Gunman_16: -1631719711705486367
+      Boss_Gunman_17: 2227219399487993052
+      Boss_Gunman_18: 6188737845240328304
+      Boss_Gunman_19: 8785473251309920605
+      Boss_Gunman_2: -7430924394969634529
+      Boss_Gunman_20: -996092763435576419
+      Boss_Gunman_21: -8666471038183759805
+      Boss_Gunman_22: 1845128237348307824
+      Boss_Gunman_23: 383078377066398464
+      Boss_Gunman_24: -6364686846695178864
+      Boss_Gunman_25: -5494064244140083776
+      Boss_Gunman_26: 2603649238533489650
+      Boss_Gunman_27: 1574017428441513713
+      Boss_Gunman_28: -2902493258017016934
+      Boss_Gunman_29: -3179468460607420221
+      Boss_Gunman_3: 552753943511087636
+      Boss_Gunman_30: 8173379122650948024
+      Boss_Gunman_4: -3037381884269866463
+      Boss_Gunman_5: -596382204754759969
+      Boss_Gunman_6: -4281971731584027554
+      Boss_Gunman_7: 1315008380312879745
+      Boss_Gunman_8: -2164855613511149442
+      Boss_Gunman_9: -3787056930592368409
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

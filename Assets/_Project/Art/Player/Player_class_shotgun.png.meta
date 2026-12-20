@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: ffe4c65098b265c4ba569ceb1ef7f83d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 733317688688481885
+    second: Player_class_shotgun_0
+  - first:
+      213: 2077685546290070289
+    second: Player_class_shotgun_1
+  - first:
+      213: 5872970855062687453
+    second: Player_class_shotgun_2
+  - first:
+      213: 2310204261098083517
+    second: Player_class_shotgun_3
+  - first:
+      213: -5903806795610269724
+    second: Player_class_shotgun_4
+  - first:
+      213: 4595060542131716704
+    second: Player_class_shotgun_5
+  - first:
+      213: 6529511463516882958
+    second: Player_class_shotgun_6
+  - first:
+      213: 4910493192174380063
+    second: Player_class_shotgun_7
+  - first:
+      213: -7429001522642038634
+    second: Player_class_shotgun_8
+  - first:
+      213: 3015479658101435166
+    second: Player_class_shotgun_9
+  - first:
+      213: -7401873375116955018
+    second: Player_class_shotgun_10
+  - first:
+      213: -5544677867287274029
+    second: Player_class_shotgun_11
+  - first:
+      213: 5341446105679513042
+    second: Player_class_shotgun_12
+  - first:
+      213: -8491143027387526621
+    second: Player_class_shotgun_13
+  - first:
+      213: 1761660433233479749
+    second: Player_class_shotgun_14
+  - first:
+      213: -9058507113580689422
+    second: Player_class_shotgun_15
+  - first:
+      213: -6967803023532679387
+    second: Player_class_shotgun_16
+  - first:
+      213: -8911993785343316126
+    second: Player_class_shotgun_17
+  - first:
+      213: -7726604937013856751
+    second: Player_class_shotgun_18
+  - first:
+      213: 4850269333981420220
+    second: Player_class_shotgun_19
+  - first:
+      213: 4273115392602542587
+    second: Player_class_shotgun_20
+  - first:
+      213: -558838018947412933
+    second: Player_class_shotgun_21
+  - first:
+      213: 978113321662788506
+    second: Player_class_shotgun_22
+  - first:
+      213: 7968161793539238418
+    second: Player_class_shotgun_23
+  - first:
+      213: 1652712683357287744
+    second: Player_class_shotgun_24
+  - first:
+      213: 3946799590778450354
+    second: Player_class_shotgun_25
+  - first:
+      213: 2910327917071516852
+    second: Player_class_shotgun_26
+  - first:
+      213: 7494898709420440095
+    second: Player_class_shotgun_27
+  - first:
+      213: 7337213363547665200
+    second: Player_class_shotgun_28
+  - first:
+      213: 5274705167231367117
+    second: Player_class_shotgun_29
+  - first:
+      213: 6709273405931369252
+    second: Player_class_shotgun_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_class_shotgun_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 239
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5699c57d844d2a00800000000000000
+      internalID: 733317688688481885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_1
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 239
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113459d0ffb65dc10800000000000000
+      internalID: 2077685546290070289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_2
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 239
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddecb3850ebf08150800000000000000
+      internalID: 5872970855062687453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_3
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 239
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db45855198e7f0020800000000000000
+      internalID: 2310204261098083517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_4
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 239
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7dc15cff6711ea0800000000000000
+      internalID: -5903806795610269724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_5
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 239
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062cc27a73fe4cf30800000000000000
+      internalID: 4595060542131716704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_6
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 159
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08c3cbc41c7d9a50800000000000000
+      internalID: 6529511463516882958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_7
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 159
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1427879a83952440800000000000000
+      internalID: 4910493192174380063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_8
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 159
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690d517c972e6e890800000000000000
+      internalID: -7429001522642038634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_9
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 159
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b6d88b5c229d920800000000000000
+      internalID: 3015479658101435166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_10
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 159
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6727bb3d163474990800000000000000
+      internalID: -7401873375116955018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_11
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 159
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd1f5e4bd85d03b0800000000000000
+      internalID: -5544677867287274029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_12
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 159
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5cbe3dee0a02a40800000000000000
+      internalID: 5341446105679513042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_13
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 159
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32218839766692a80800000000000000
+      internalID: -8491143027387526621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_14
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 79
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5480eb194dca27810800000000000000
+      internalID: 1761660433233479749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_15
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 79
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f78ca336c7b94280800000000000000
+      internalID: -9058507113580689422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_16
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 79
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f117d21146d4f90800000000000000
+      internalID: -6967803023532679387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_17
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 79
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f6f18bedc325480800000000000000
+      internalID: -8911993785343316126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 67
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11672814fb595c490800000000000000
+      internalID: -7726604937013856751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_19
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbadeece24e9f4340800000000000000
+      internalID: 4850269333981420220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_20
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 0
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf114544fc72d4b30800000000000000
+      internalID: 4273115392602542587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_21
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c08a958cb9e38f0800000000000000
+      internalID: -558838018947412933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_22
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93b9cf32e4f29d00800000000000000
+      internalID: 978113321662788506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_23
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 0
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21aeeb02fe8949e60800000000000000
+      internalID: 7968161793539238418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_24
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 0
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0453b47dd6d9fe610800000000000000
+      internalID: 1652712683357287744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_25
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 9
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1b1081159d5c630800000000000000
+      internalID: 3946799590778450354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_26
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 24
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b443fc22df836820800000000000000
+      internalID: 2910327917071516852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_27
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 39
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1af982aaaa330860800000000000000
+      internalID: 7494898709420440095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_28
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 54
+        width: 57
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033f18f0ea403d560800000000000000
+      internalID: 7337213363547665200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_29
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 64
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc73ebb2764833940800000000000000
+      internalID: 5274705167231367117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_class_shotgun_30
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 64
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423b38d8d902c1d50800000000000000
+      internalID: 6709273405931369252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_class_shotgun_0: 733317688688481885
+      Player_class_shotgun_1: 2077685546290070289
+      Player_class_shotgun_10: -7401873375116955018
+      Player_class_shotgun_11: -5544677867287274029
+      Player_class_shotgun_12: 5341446105679513042
+      Player_class_shotgun_13: -8491143027387526621
+      Player_class_shotgun_14: 1761660433233479749
+      Player_class_shotgun_15: -9058507113580689422
+      Player_class_shotgun_16: -6967803023532679387
+      Player_class_shotgun_17: -8911993785343316126
+      Player_class_shotgun_18: -7726604937013856751
+      Player_class_shotgun_19: 4850269333981420220
+      Player_class_shotgun_2: 5872970855062687453
+      Player_class_shotgun_20: 4273115392602542587
+      Player_class_shotgun_21: -558838018947412933
+      Player_class_shotgun_22: 978113321662788506
+      Player_class_shotgun_23: 7968161793539238418
+      Player_class_shotgun_24: 1652712683357287744
+      Player_class_shotgun_25: 3946799590778450354
+      Player_class_shotgun_26: 2910327917071516852
+      Player_class_shotgun_27: 7494898709420440095
+      Player_class_shotgun_28: 7337213363547665200
+      Player_class_shotgun_29: 5274705167231367117
+      Player_class_shotgun_3: 2310204261098083517
+      Player_class_shotgun_30: 6709273405931369252
+      Player_class_shotgun_4: -5903806795610269724
+      Player_class_shotgun_5: 4595060542131716704
+      Player_class_shotgun_6: 6529511463516882958
+      Player_class_shotgun_7: 4910493192174380063
+      Player_class_shotgun_8: -7429001522642038634
+      Player_class_shotgun_9: 3015479658101435166
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
