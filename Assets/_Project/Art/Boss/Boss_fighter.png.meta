@@ -236,12 +236,12 @@ TextureImporter:
       name: Boss_fighter_0
       rect:
         serializedVersion: 2
-        x: 9
-        y: 639
-        width: 137
-        height: 132
+        x: 0
+        y: 640
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -258,12 +258,12 @@ TextureImporter:
       name: Boss_fighter_1
       rect:
         serializedVersion: 2
-        x: 169
-        y: 639
-        width: 137
-        height: 127
+        x: 160
+        y: 640
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -280,12 +280,12 @@ TextureImporter:
       name: Boss_fighter_2
       rect:
         serializedVersion: 2
-        x: 334
-        y: 639
-        width: 137
-        height: 122
+        x: 320
+        y: 640
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -302,12 +302,12 @@ TextureImporter:
       name: Boss_fighter_3
       rect:
         serializedVersion: 2
-        x: 499
-        y: 639
-        width: 127
-        height: 122
+        x: 480
+        y: 640
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -324,12 +324,12 @@ TextureImporter:
       name: Boss_fighter_4
       rect:
         serializedVersion: 2
-        x: 654
-        y: 639
-        width: 137
-        height: 122
+        x: 640
+        y: 640
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -346,12 +346,12 @@ TextureImporter:
       name: Boss_fighter_5
       rect:
         serializedVersion: 2
-        x: 809
-        y: 639
-        width: 137
-        height: 127
+        x: 800
+        y: 640
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -368,12 +368,12 @@ TextureImporter:
       name: Boss_fighter_6
       rect:
         serializedVersion: 2
-        x: 9
-        y: 479
-        width: 137
-        height: 132
+        x: 0
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -390,12 +390,12 @@ TextureImporter:
       name: Boss_fighter_7
       rect:
         serializedVersion: 2
-        x: 164
-        y: 479
-        width: 137
-        height: 132
+        x: 160
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -412,12 +412,12 @@ TextureImporter:
       name: Boss_fighter_8
       rect:
         serializedVersion: 2
-        x: 324
-        y: 479
-        width: 127
-        height: 132
+        x: 320
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -434,12 +434,12 @@ TextureImporter:
       name: Boss_fighter_9
       rect:
         serializedVersion: 2
-        x: 479
-        y: 479
-        width: 132
-        height: 127
+        x: 480
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -456,12 +456,12 @@ TextureImporter:
       name: Boss_fighter_10
       rect:
         serializedVersion: 2
-        x: 639
-        y: 479
-        width: 127
-        height: 127
+        x: 640
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -478,12 +478,12 @@ TextureImporter:
       name: Boss_fighter_11
       rect:
         serializedVersion: 2
-        x: 799
-        y: 479
-        width: 132
-        height: 132
+        x: 800
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -500,12 +500,12 @@ TextureImporter:
       name: Boss_fighter_12
       rect:
         serializedVersion: 2
-        x: 9
-        y: 319
-        width: 137
-        height: 132
+        x: 0
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -522,12 +522,12 @@ TextureImporter:
       name: Boss_fighter_13
       rect:
         serializedVersion: 2
-        x: 169
-        y: 319
-        width: 137
-        height: 132
+        x: 160
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -544,12 +544,12 @@ TextureImporter:
       name: Boss_fighter_14
       rect:
         serializedVersion: 2
-        x: 329
-        y: 319
-        width: 137
-        height: 132
+        x: 320
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -566,12 +566,12 @@ TextureImporter:
       name: Boss_fighter_15
       rect:
         serializedVersion: 2
-        x: 9
-        y: 159
-        width: 137
-        height: 132
+        x: 0
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -588,12 +588,12 @@ TextureImporter:
       name: Boss_fighter_16
       rect:
         serializedVersion: 2
-        x: 164
-        y: 159
-        width: 132
-        height: 132
+        x: 160
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -610,12 +610,12 @@ TextureImporter:
       name: Boss_fighter_17
       rect:
         serializedVersion: 2
-        x: 319
-        y: 159
-        width: 137
-        height: 127
+        x: 320
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -632,12 +632,12 @@ TextureImporter:
       name: Boss_fighter_18
       rect:
         serializedVersion: 2
-        x: 479
-        y: 159
-        width: 127
-        height: 122
+        x: 480
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -654,12 +654,12 @@ TextureImporter:
       name: Boss_fighter_19
       rect:
         serializedVersion: 2
-        x: 639
-        y: 159
-        width: 122
-        height: 122
+        x: 640
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -676,12 +676,12 @@ TextureImporter:
       name: Boss_fighter_20
       rect:
         serializedVersion: 2
-        x: 799
-        y: 159
-        width: 132
-        height: 127
+        x: 800
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -698,12 +698,12 @@ TextureImporter:
       name: Boss_fighter_21
       rect:
         serializedVersion: 2
-        x: 959
-        y: 159
-        width: 127
-        height: 127
+        x: 960
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -720,12 +720,12 @@ TextureImporter:
       name: Boss_fighter_22
       rect:
         serializedVersion: 2
-        x: 1124
-        y: 159
-        width: 132
-        height: 132
+        x: 1120
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -742,12 +742,12 @@ TextureImporter:
       name: Boss_fighter_23
       rect:
         serializedVersion: 2
-        x: 1284
-        y: 159
-        width: 132
-        height: 132
+        x: 1280
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -764,12 +764,12 @@ TextureImporter:
       name: Boss_fighter_24
       rect:
         serializedVersion: 2
-        x: 9
+        x: 0
         y: 0
-        width: 137
-        height: 131
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -786,12 +786,12 @@ TextureImporter:
       name: Boss_fighter_25
       rect:
         serializedVersion: 2
-        x: 169
+        x: 160
         y: 0
-        width: 137
-        height: 131
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -808,12 +808,12 @@ TextureImporter:
       name: Boss_fighter_26
       rect:
         serializedVersion: 2
-        x: 319
+        x: 320
         y: 0
-        width: 137
-        height: 131
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -830,12 +830,12 @@ TextureImporter:
       name: Boss_fighter_27
       rect:
         serializedVersion: 2
-        x: 479
+        x: 480
         y: 0
-        width: 137
-        height: 131
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -852,12 +852,12 @@ TextureImporter:
       name: Boss_fighter_28
       rect:
         serializedVersion: 2
-        x: 639
+        x: 640
         y: 0
-        width: 137
-        height: 131
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -874,12 +874,12 @@ TextureImporter:
       name: Boss_fighter_29
       rect:
         serializedVersion: 2
-        x: 834
+        x: 800
         y: 0
-        width: 102
-        height: 131
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -896,12 +896,12 @@ TextureImporter:
       name: Boss_fighter_30
       rect:
         serializedVersion: 2
-        x: 994
-        y: 74
-        width: 57
-        height: 57
+        x: 960
+        y: 0
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -918,12 +918,12 @@ TextureImporter:
       name: Boss_fighter_31
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 39
-        width: 42
-        height: 47
+        x: 1120
+        y: 0
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -940,12 +940,12 @@ TextureImporter:
       name: Boss_fighter_32
       rect:
         serializedVersion: 2
-        x: 1154
-        y: 49
-        width: 57
-        height: 57
+        x: 1280
+        y: 0
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -962,12 +962,12 @@ TextureImporter:
       name: Boss_fighter_33
       rect:
         serializedVersion: 2
-        x: 804
+        x: 1440
         y: 0
-        width: 57
-        height: 66
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -984,152 +984,20 @@ TextureImporter:
       name: Boss_fighter_34
       rect:
         serializedVersion: 2
-        x: 964
-        y: 0
-        width: 57
-        height: 51
+        x: 1440
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 06837f8ed8c2bcdb0800000000000000
-      internalID: -4770670392258381728
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boss_fighter_35
-      rect:
-        serializedVersion: 2
-        x: 1029
-        y: 0
-        width: 72
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f4db38ebadd8f2eb0800000000000000
-      internalID: -4742415911959151281
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boss_fighter_36
-      rect:
-        serializedVersion: 2
-        x: 1134
-        y: 0
-        width: 52
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 97521cd0d9a3d0750800000000000000
-      internalID: 6272734302212007289
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boss_fighter_37
-      rect:
-        serializedVersion: 2
-        x: 1184
-        y: 0
-        width: 77
-        height: 61
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 00ea401f4e59e5ef0800000000000000
-      internalID: -117491729736356352
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boss_fighter_38
-      rect:
-        serializedVersion: 2
-        x: 1294
-        y: 0
-        width: 77
-        height: 71
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6f2de399c47c10fc0800000000000000
-      internalID: -3530321501079285002
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boss_fighter_39
-      rect:
-        serializedVersion: 2
-        x: 1344
-        y: 0
-        width: 72
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a07b1b4d60bf3f8b0800000000000000
-      internalID: -5119472344633329910
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boss_fighter_40
-      rect:
-        serializedVersion: 2
-        x: 1484
-        y: 0
-        width: 52
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: de2ed43918a948e30800000000000000
-      internalID: 4504895408590152429
+      spriteID: eed3efe3bd047754bb1b54c37eca6ff4
+      internalID: -1872963123
       vertices: []
       indices: 
       edges: []
@@ -1138,7 +1006,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 84adfca22cf9b5f4cb3b0cf549b78450
     internalID: 0
     vertices: []
     indices: 
@@ -1146,7 +1014,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":160.0,"y":160.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Boss_fighter_0: 1824500847768542922
       Boss_fighter_1: 2949584281531264800
@@ -1176,14 +1046,8 @@ TextureImporter:
       Boss_fighter_31: -4970139403544116001
       Boss_fighter_32: -2923299966180458877
       Boss_fighter_33: -5399578886328457692
-      Boss_fighter_34: -4770670392258381728
-      Boss_fighter_35: -4742415911959151281
-      Boss_fighter_36: 6272734302212007289
-      Boss_fighter_37: -117491729736356352
-      Boss_fighter_38: -3530321501079285002
-      Boss_fighter_39: -5119472344633329910
+      Boss_fighter_34: -1872963123
       Boss_fighter_4: 2458182037654524885
-      Boss_fighter_40: 4504895408590152429
       Boss_fighter_5: 5690167161025168430
       Boss_fighter_6: 2937622905436062665
       Boss_fighter_7: 2657475321229192187

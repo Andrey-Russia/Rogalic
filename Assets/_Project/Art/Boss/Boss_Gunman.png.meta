@@ -206,12 +206,12 @@ TextureImporter:
       name: Boss_Gunman_0
       rect:
         serializedVersion: 2
-        x: 39
-        y: 479
-        width: 87
-        height: 152
+        x: 0
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,12 +228,12 @@ TextureImporter:
       name: Boss_Gunman_1
       rect:
         serializedVersion: 2
-        x: 204
-        y: 479
-        width: 87
-        height: 147
+        x: 160
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,12 +250,12 @@ TextureImporter:
       name: Boss_Gunman_2
       rect:
         serializedVersion: 2
-        x: 374
-        y: 479
-        width: 87
-        height: 147
+        x: 320
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -272,12 +272,12 @@ TextureImporter:
       name: Boss_Gunman_3
       rect:
         serializedVersion: 2
-        x: 534
-        y: 479
-        width: 87
-        height: 147
+        x: 480
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -294,12 +294,12 @@ TextureImporter:
       name: Boss_Gunman_4
       rect:
         serializedVersion: 2
-        x: 694
-        y: 479
-        width: 92
-        height: 147
+        x: 640
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -316,12 +316,12 @@ TextureImporter:
       name: Boss_Gunman_5
       rect:
         serializedVersion: 2
-        x: 859
-        y: 479
-        width: 87
-        height: 147
+        x: 800
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -338,12 +338,12 @@ TextureImporter:
       name: Boss_Gunman_6
       rect:
         serializedVersion: 2
-        x: 1014
-        y: 479
-        width: 87
-        height: 147
+        x: 960
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -360,12 +360,12 @@ TextureImporter:
       name: Boss_Gunman_7
       rect:
         serializedVersion: 2
-        x: 1174
-        y: 479
-        width: 87
-        height: 147
+        x: 1120
+        y: 480
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -382,12 +382,12 @@ TextureImporter:
       name: Boss_Gunman_8
       rect:
         serializedVersion: 2
-        x: 39
-        y: 319
-        width: 87
-        height: 152
+        x: 0
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -404,12 +404,12 @@ TextureImporter:
       name: Boss_Gunman_9
       rect:
         serializedVersion: 2
-        x: 209
-        y: 319
-        width: 82
-        height: 147
+        x: 160
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -426,12 +426,12 @@ TextureImporter:
       name: Boss_Gunman_10
       rect:
         serializedVersion: 2
-        x: 374
-        y: 319
-        width: 87
-        height: 147
+        x: 320
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -448,12 +448,12 @@ TextureImporter:
       name: Boss_Gunman_11
       rect:
         serializedVersion: 2
-        x: 534
-        y: 319
-        width: 87
-        height: 147
+        x: 480
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -470,12 +470,12 @@ TextureImporter:
       name: Boss_Gunman_12
       rect:
         serializedVersion: 2
-        x: 694
-        y: 319
-        width: 87
-        height: 147
+        x: 640
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -492,12 +492,12 @@ TextureImporter:
       name: Boss_Gunman_13
       rect:
         serializedVersion: 2
-        x: 854
-        y: 319
-        width: 87
-        height: 147
+        x: 800
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -514,12 +514,12 @@ TextureImporter:
       name: Boss_Gunman_14
       rect:
         serializedVersion: 2
-        x: 1014
-        y: 319
-        width: 87
-        height: 147
+        x: 960
+        y: 320
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -536,12 +536,12 @@ TextureImporter:
       name: Boss_Gunman_15
       rect:
         serializedVersion: 2
-        x: 39
-        y: 159
-        width: 87
-        height: 152
+        x: 0
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -558,12 +558,12 @@ TextureImporter:
       name: Boss_Gunman_16
       rect:
         serializedVersion: 2
-        x: 199
-        y: 159
-        width: 87
-        height: 152
+        x: 160
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -580,12 +580,12 @@ TextureImporter:
       name: Boss_Gunman_17
       rect:
         serializedVersion: 2
-        x: 359
-        y: 159
-        width: 87
-        height: 152
+        x: 320
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -602,12 +602,12 @@ TextureImporter:
       name: Boss_Gunman_18
       rect:
         serializedVersion: 2
-        x: 39
+        x: 0
         y: 0
-        width: 87
-        height: 151
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -624,12 +624,12 @@ TextureImporter:
       name: Boss_Gunman_19
       rect:
         serializedVersion: 2
-        x: 199
+        x: 160
         y: 0
-        width: 87
-        height: 151
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -646,12 +646,12 @@ TextureImporter:
       name: Boss_Gunman_20
       rect:
         serializedVersion: 2
-        x: 359
+        x: 320
         y: 0
-        width: 87
-        height: 151
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -668,12 +668,12 @@ TextureImporter:
       name: Boss_Gunman_21
       rect:
         serializedVersion: 2
-        x: 519
+        x: 480
         y: 0
-        width: 87
-        height: 151
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -690,12 +690,12 @@ TextureImporter:
       name: Boss_Gunman_22
       rect:
         serializedVersion: 2
-        x: 679
+        x: 640
         y: 0
-        width: 87
-        height: 151
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -712,12 +712,12 @@ TextureImporter:
       name: Boss_Gunman_23
       rect:
         serializedVersion: 2
-        x: 839
+        x: 800
         y: 0
-        width: 77
-        height: 151
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -734,12 +734,12 @@ TextureImporter:
       name: Boss_Gunman_24
       rect:
         serializedVersion: 2
-        x: 1004
+        x: 960
         y: 0
-        width: 72
-        height: 141
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -756,12 +756,12 @@ TextureImporter:
       name: Boss_Gunman_25
       rect:
         serializedVersion: 2
-        x: 1154
-        y: 84
-        width: 62
-        height: 47
+        x: 1120
+        y: 0
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -778,12 +778,12 @@ TextureImporter:
       name: Boss_Gunman_26
       rect:
         serializedVersion: 2
-        x: 1344
-        y: 69
-        width: 47
-        height: 47
+        x: 1280
+        y: 0
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -800,12 +800,12 @@ TextureImporter:
       name: Boss_Gunman_27
       rect:
         serializedVersion: 2
-        x: 1504
-        y: 69
-        width: 32
-        height: 17
+        x: 1440
+        y: 0
+        width: 160
+        height: 160
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -822,64 +822,20 @@ TextureImporter:
       name: Boss_Gunman_28
       rect:
         serializedVersion: 2
-        x: 1169
-        y: 0
-        width: 67
-        height: 76
+        x: 1440
+        y: 160
+        width: 160
+        height: 160
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a93fde882c548b7d0800000000000000
-      internalID: -2902493258017016934
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boss_Gunman_29
-      rect:
-        serializedVersion: 2
-        x: 1329
-        y: 0
-        width: 47
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3c8cfe6d74240e3d0800000000000000
-      internalID: -3179468460607420221
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boss_Gunman_30
-      rect:
-        serializedVersion: 2
-        x: 1499
-        y: 0
-        width: 27
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8b12434f10dad6170800000000000000
-      internalID: 8173379122650948024
+      spriteID: 2f7f501b46bea8541a39160d86060fd3
+      internalID: -710532509
       vertices: []
       indices: 
       edges: []
@@ -888,7 +844,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b2a9110e4971030408acd4ea87c5001b
     internalID: 0
     vertices: []
     indices: 
@@ -896,7 +852,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":160.0,"y":160.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Boss_Gunman_0: -2589855234429124056
       Boss_Gunman_1: 8279043063640846570
@@ -919,10 +877,8 @@ TextureImporter:
       Boss_Gunman_25: -5494064244140083776
       Boss_Gunman_26: 2603649238533489650
       Boss_Gunman_27: 1574017428441513713
-      Boss_Gunman_28: -2902493258017016934
-      Boss_Gunman_29: -3179468460607420221
+      Boss_Gunman_28: -710532509
       Boss_Gunman_3: 552753943511087636
-      Boss_Gunman_30: 8173379122650948024
       Boss_Gunman_4: -3037381884269866463
       Boss_Gunman_5: -596382204754759969
       Boss_Gunman_6: -4281971731584027554
