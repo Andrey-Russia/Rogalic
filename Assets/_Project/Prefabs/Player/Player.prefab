@@ -241,6 +241,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1263669518908915933}
+        m_TargetAssemblyTypeName: GunSurprise.Player.PlayerGiftWeapon, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &6866872483338129865
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -332,7 +344,10 @@ MonoBehaviour:
   _camera: {fileID: 0}
   _aimAction: {fileID: 8773865985191333290, guid: 875a6e7d800ca5e408de872efd7241a1, type: 3}
   _fireAction: {fileID: -5619233949658101064, guid: 875a6e7d800ca5e408de872efd7241a1, type: 3}
-  _availableWeapons: []
+  _availableWeapons:
+  - {fileID: 11400000, guid: 32b413409f32d0e4eb1396b3c135df9f, type: 2}
+  _burstWeapon: {fileID: 0}
+  _shotgunWeapon: {fileID: 0}
 --- !u!1001 &299658375521588219
 PrefabInstance:
   m_ObjectHideFlags: 0

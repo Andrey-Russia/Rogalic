@@ -12,6 +12,7 @@ namespace GunSurprise.Weapons
         private float _nextShotTime;
 
         public override bool IsBusy => _remainingShots > 0;
+        public override int RemainingShots => _remainingShots;
 
         public override void Fire(Vector2 origin, Vector2 direction, WeaponData data)
         {
@@ -36,12 +37,14 @@ namespace GunSurprise.Weapons
 
             _remainingShots--;
             _nextShotTime = Time.time + _data.BurstInterval;
+            NotifyShotsChanged();
         }
 
         public override void CancelFire()
         {
             _remainingShots = 0;
             _shot.CancelFire();
+            NotifyShotsChanged();
         }
 
         private void OnDisable()

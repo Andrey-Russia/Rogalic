@@ -1,5 +1,6 @@
 using GunSurprise.Combat;
 using UnityEngine;
+using System.Collections.Generic;
 
 namespace GunSurprise.Weapons
 {
@@ -15,9 +16,12 @@ namespace GunSurprise.Weapons
         private float _hideLinesTime;
         private bool _linesVisible;
 
+        private readonly HashSet<Collider2D> _pushedTargets = new HashSet<Collider2D>(12);
+
         public override bool IsBusy =>Time.time < _nextShotTime;
 
         public override bool HasRemainingShots => _remainingShots > 0;
+        public override int RemainingShots => _remainingShots;
 
         public override void Fire(Vector2 origin, Vector2 direction, WeaponData data)
         {
@@ -30,6 +34,7 @@ namespace GunSurprise.Weapons
         public override void FireNext(Vector2 origin, Vector2 direction)
         {
             HideLines();
+            _pushedTargets.Clear();
 
             for (int i = 0; i < _data.PelletCount; i++)
             {
@@ -46,6 +51,13 @@ namespace GunSurprise.Weapons
                 if (hit.collider != null)
                 {
                     end = hit.point;
+
+                    if (_data.KnockbackSpeed > 0f && _pushedTargets.Add(hit.collider) && hit.collider.TryGetComponent(out KnockbackReceiver knockback))
+                    {
+                        Vector2 pushDirection = ((Vector2)hit.collider.transform.position - origin).normalized;
+
+                        knockback.Apply(pushDirection * _data.KnockbackSpeed);
+                    }
 
                     if (hit.collider.TryGetComponent(out Health health))
                     {
@@ -67,6 +79,7 @@ namespace GunSurprise.Weapons
 
             _linesVisible = true;
             _hideLinesTime = Time.time + 0.08f;
+            NotifyShotsChanged();
         }
 
         private void Update()
@@ -92,6 +105,7 @@ namespace GunSurprise.Weapons
             _remainingShots = 0;
             _nextShotTime = 0f;
             HideLines();
+            NotifyShotsChanged();
         }
 
         private void OnEnable()

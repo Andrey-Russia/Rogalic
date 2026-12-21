@@ -14,6 +14,8 @@ namespace GunSurprise.Enemies
         [SerializeField] private float _damage = 1f;
 
         [SerializeField] private float _attackInterval = 1f;
+        
+        [SerializeField] private KnockbackReceiver _knockback;
 
         private bool _isTouchingTarget;
         private float _nextAttackTime;
@@ -26,11 +28,11 @@ namespace GunSurprise.Enemies
                 return;
             }
 
-            Vector2 direction =
-                (Vector2)_target.transform.position - _rigidbody.position;
+            Vector2 direction = (Vector2)_target.transform.position - _rigidbody.position;
 
-            _rigidbody.linearVelocity =
-                direction.normalized * _moveSpeed;
+            _rigidbody.linearVelocity = direction.normalized * _moveSpeed + _knockback.Velocity;
+
+            _knockback.Decay(Time.fixedDeltaTime);
 
             if (_isTouchingTarget && Time.time >= _nextAttackTime)
             {

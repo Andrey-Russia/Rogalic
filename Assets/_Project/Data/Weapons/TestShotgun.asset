@@ -22,3 +22,4 @@ MonoBehaviour:
   _pelletCount: 8
   _spreadAngle: 100
   _shotgunInterval: 0.6
+  _knockbackSpeed: 8

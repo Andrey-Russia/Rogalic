@@ -261,6 +261,7 @@ RectTransform:
   m_Children:
   - {fileID: 1547598171}
   - {fileID: 1406078839}
+  - {fileID: 1929026500}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -4125,6 +4126,10 @@ PrefabInstance:
       propertyPath: _target
       value: 
       objectReference: {fileID: 9049450020844802862}
+    - target: {fileID: 5184760998567679688, guid: 01cfacaace5aeaa4ab4cc7a2b41be357, type: 3}
+      propertyPath: _knockback
+      value: 
+      objectReference: {fileID: 1872824158}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4191,6 +4196,10 @@ PrefabInstance:
       propertyPath: _target
       value: 
       objectReference: {fileID: 9049450020844802862}
+    - target: {fileID: 5184760998567679688, guid: 01cfacaace5aeaa4ab4cc7a2b41be357, type: 3}
+      propertyPath: _knockback
+      value: 
+      objectReference: {fileID: 790870453}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4201,6 +4210,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1651061790745813976, guid: 01cfacaace5aeaa4ab4cc7a2b41be357, type: 3}
   m_PrefabInstance: {fileID: 790870446}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &790870453 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6268157552607365386, guid: 01cfacaace5aeaa4ab4cc7a2b41be357, type: 3}
+  m_PrefabInstance: {fileID: 790870446}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b34865f7552e54419fb57e231114de0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Combat.KnockbackReceiver
 --- !u!1 &905764091
 GameObject:
   m_ObjectHideFlags: 0
@@ -4252,6 +4272,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3517261318764120822, guid: 367fd78bc0d35224e899cdc9f5617396, type: 3}
   m_PrefabInstance: {fileID: 3463432858941025793}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1044310835 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6786057533678697459, guid: 367fd78bc0d35224e899cdc9f5617396, type: 3}
+  m_PrefabInstance: {fileID: 3463432858941025793}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b73c0fe80e72e40b81b3c2d113a416, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Weapons.ShotgunWeapon
 --- !u!1001 &1073834292
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4620,6 +4651,17 @@ Transform:
   - {fileID: 695402710}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1872824158 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6268157552607365386, guid: 01cfacaace5aeaa4ab4cc7a2b41be357, type: 3}
+  m_PrefabInstance: {fileID: 695402709}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b34865f7552e54419fb57e231114de0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Combat.KnockbackReceiver
 --- !u!1 &1916263794
 GameObject:
   m_ObjectHideFlags: 0
@@ -4695,11 +4737,128 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1916263794}
   m_CullTransparentMesh: 1
+--- !u!224 &1929026500 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+  m_PrefabInstance: {fileID: 486781370855013587}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2051778611 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1651061790745813976, guid: 01cfacaace5aeaa4ab4cc7a2b41be357, type: 3}
   m_PrefabInstance: {fileID: 4704867668526536123}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2051778617 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6268157552607365386, guid: 01cfacaace5aeaa4ab4cc7a2b41be357, type: 3}
+  m_PrefabInstance: {fileID: 4704867668526536123}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b34865f7552e54419fb57e231114de0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Combat.KnockbackReceiver
+--- !u!1001 &486781370855013587
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 101795439}
+    m_Modifications:
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_Pivot.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 160
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -32
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 160
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629065702134232972, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493539282236667817, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: m_Name
+      value: ActiveWeaponPanel
+      objectReference: {fileID: 0}
+    - target: {fileID: 8528258070333747615, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
+      propertyPath: _source
+      value: 
+      objectReference: {fileID: 9049450020844802863}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a0bac2197070cdd4799c12dae7a68018, type: 3}
 --- !u!1001 &3463432858941025793
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4813,6 +4972,10 @@ PrefabInstance:
       propertyPath: _target
       value: 
       objectReference: {fileID: 9049450020844802862}
+    - target: {fileID: 5184760998567679688, guid: 01cfacaace5aeaa4ab4cc7a2b41be357, type: 3}
+      propertyPath: _knockback
+      value: 
+      objectReference: {fileID: 2051778617}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5145,21 +5308,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 905764093}
     - target: {fileID: 1263669518908915933, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: _availableWeapons.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 1263669518908915933, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: '_availableWeapons.Array.data[0]'
+      propertyPath: _shotgunWeapon
       value: 
-      objectReference: {fileID: 11400000, guid: cb3b72309c37ef348a86fbbc6c848925, type: 2}
-    - target: {fileID: 1263669518908915933, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: '_availableWeapons.Array.data[1]'
-      value: 
-      objectReference: {fileID: 11400000, guid: 4e38f5181d8b22641ac7f55ac196823c, type: 2}
-    - target: {fileID: 1263669518908915933, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: '_availableWeapons.Array.data[2]'
-      value: 
-      objectReference: {fileID: 11400000, guid: 75b786b3f0acb904883225dbf8c0b84c, type: 2}
+      objectReference: {fileID: 1044310835}
     - target: {fileID: 1587837730765855127, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -5219,34 +5370,6 @@ PrefabInstance:
     - target: {fileID: 7995718976858794875, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
       propertyPath: m_Name
       value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 8376386553668279688, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: _onDied.m_PersistentCalls.m_Calls.Array.size
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 8376386553668279688, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: _onDied.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 8376386553668279688, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: _onDied.m_PersistentCalls.m_Calls.Array.data[3].m_Target
-      value: 
-      objectReference: {fileID: 9049450020844802863}
-    - target: {fileID: 8376386553668279688, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: _onDied.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8376386553668279688, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: _onDied.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
-      value: set_enabled
-      objectReference: {fileID: 0}
-    - target: {fileID: 8376386553668279688, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: _onDied.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
-      value: GunSurprise.Player.PlayerGiftWeapon, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 8376386553668279688, guid: c031afa4e849b6147a0d39bf3fb354bc, type: 3}
-      propertyPath: _onDied.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

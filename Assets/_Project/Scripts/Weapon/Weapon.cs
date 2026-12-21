@@ -1,4 +1,5 @@
 using UnityEngine;
+using System;
 
 namespace GunSurprise.Weapons
 {
@@ -6,6 +7,8 @@ namespace GunSurprise.Weapons
     {
         public virtual bool IsBusy => false;
         public virtual bool HasRemainingShots => false;
+        public event Action ShotsChanged;
+        public virtual int RemainingShots => 0;
 
         public abstract void Fire(Vector2 origin, Vector2 direction, WeaponData data);
 
@@ -13,9 +16,15 @@ namespace GunSurprise.Weapons
         {
 
         }
+
         public virtual void FireNext(Vector2 origin, Vector2 direction)
         {
 
+        }
+
+        protected void NotifyShotsChanged()
+        {
+            ShotsChanged?.Invoke();
         }
     }
 }

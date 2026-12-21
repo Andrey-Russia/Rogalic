@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 8437380075000191659}
   - component: {fileID: 5184760998567679688}
   - component: {fileID: 6981040863358888914}
+  - component: {fileID: 6268157552607365386}
   m_Layer: 3
   m_Name: EnemyWarrior
   m_TagString: Untagged
@@ -186,6 +187,7 @@ MonoBehaviour:
   _moveSpeed: 2
   _damage: 1
   _attackInterval: 1
+  _knockback: {fileID: 0}
 --- !u!114 &6981040863358888914
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -214,3 +216,16 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &6268157552607365386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 618701573381042331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b34865f7552e54419fb57e231114de0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Combat.KnockbackReceiver
+  _deceleration: 20

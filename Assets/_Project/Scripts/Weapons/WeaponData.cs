@@ -16,7 +16,7 @@ namespace GunSurprise.Weapons
         [SerializeField] private int _pelletCount = 8;
         [SerializeField] private float _spreadAngle = 100f;
         [SerializeField] private float _shotgunInterval = 0.6f;
-
+        [SerializeField] private float _knockbackSpeed;
 
         public float Damage => _damage;
         public float Range => _range;
@@ -28,5 +28,6 @@ namespace GunSurprise.Weapons
         public int PelletCount => _pelletCount;
         public float SpreadAngle => _spreadAngle;
         public float ShotgunInterval => _shotgunInterval;
+        public float KnockbackSpeed => _knockbackSpeed;
     }
 }

@@ -28,8 +28,10 @@ namespace GunSurprise.Player
 
         public bool HasSpace => _gifts.Count < Capacity;
         public event Action QueueChanged;
+        public event Action ActiveWeaponChanged;
         public int GiftCount => _gifts.Count;
-
+        public Weapon ActiveWeapon => _activeWeapon;
+        public WeaponData ActiveWeaponData { get; private set; }
         public void ReceiveGift(float charge)
         {
             if (!HasSpace)
@@ -79,8 +81,7 @@ namespace GunSurprise.Player
                 return;
             }
 
-            Vector2 mousePosition =
-                _aimAction.action.ReadValue<Vector2>();
+            Vector2 mousePosition = _aimAction.action.ReadValue<Vector2>();
 
             Vector3 screenPoint = new Vector3(mousePosition.x, mousePosition.y, -_camera.transform.position.z);
 
@@ -118,9 +119,13 @@ namespace GunSurprise.Player
                     break;
             }
 
+            ActiveWeaponData = gift.Data;
+
             QueueChanged?.Invoke();
 
             _activeWeapon.Fire(origin, direction, gift.Data);
+
+            ActiveWeaponChanged?.Invoke();
         }
 
         public void CopyGifts(WeaponGift[] destination)
