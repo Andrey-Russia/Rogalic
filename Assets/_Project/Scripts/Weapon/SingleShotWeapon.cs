@@ -6,12 +6,7 @@ namespace GunSurprise.Weapons
     public sealed class SingleShotWeapon : Weapon
     {
         [SerializeField] private LineRenderer _shotLine;
-
         [SerializeField] private LayerMask _hitLayers;
-
-        [SerializeField] private float _damage = 10f;
-
-        [SerializeField] private float _range = 20f;
 
         private float _hideLineTime;
 
@@ -20,11 +15,11 @@ namespace GunSurprise.Weapons
             _shotLine.enabled = false;
         }
 
-        public override void Fire(Vector2 origin, Vector2 direction)
+        public override void Fire(Vector2 origin, Vector2 direction, WeaponData data)
         {
-            RaycastHit2D hit = Physics2D.Raycast(origin, direction, _range, _hitLayers);
+            RaycastHit2D hit = Physics2D.Raycast(origin, direction, data.Range, _hitLayers);
 
-            Vector2 end = origin + direction * _range;
+            Vector2 end = origin + direction * data.Range;
 
             if (hit.collider != null)
             {
@@ -32,7 +27,7 @@ namespace GunSurprise.Weapons
 
                 if (hit.collider.TryGetComponent(out Health health))
                 {
-                    health.TakeDamage(_damage);
+                    health.TakeDamage(data.Damage);
                 }
             }
 
@@ -52,6 +47,11 @@ namespace GunSurprise.Weapons
         }
 
         private void OnDisable()
+        {
+            CancelFire();
+        }
+
+        public override void CancelFire()
         {
             _shotLine.enabled = false;
         }

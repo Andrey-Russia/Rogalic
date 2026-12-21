@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66afb9a09c706db40ace6584076c7ca0, type: 3}
+  m_Name: TestBurst
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Weapons.WeaponData
+  _damage: 10
+  _range: 20
+  _icon: {fileID: -6248741079362886434, guid: 5eb9ea3265d7c174e93dd446b51c70d6, type: 3}
+  _weapon: {fileID: 11400000}
+  _burstsCount: 5
+  _burstsInterval: 0.2
+  _type: 1

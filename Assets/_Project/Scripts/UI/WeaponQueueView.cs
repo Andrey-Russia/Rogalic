@@ -1,4 +1,5 @@
 using GunSurprise.Player;
+using GunSurprise.Weapons;
 using TMPro;
 using UnityEngine;
 
@@ -12,7 +13,7 @@ namespace GunSurprise.UI
 
         [SerializeField] private TMP_Text _countText;
 
-        private readonly float[] _charges = new float[PlayerGiftWeapon.Capacity];
+        private readonly WeaponGift[] _gifts = new WeaponGift[PlayerGiftWeapon.Capacity];
 
         private void OnEnable()
         {
@@ -28,13 +29,13 @@ namespace GunSurprise.UI
         private void Refresh()
         {
             int count = _source.GiftCount;
-            _source.CopyGiftCharges(_charges);
+            _source.CopyGifts(_gifts);
 
             for (int i = 0; i < _slots.Length; i++)
             {
                 bool occupied = i < count;
 
-                _slots[i].SetState(occupied, occupied ? _charges[i] : 0f, occupied && i == 0);
+                _slots[i].SetState(occupied, _gifts[i], occupied && i == 0);
             }
 
             _countText.SetText("{0}/{1}", count, PlayerGiftWeapon.Capacity);

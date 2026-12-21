@@ -304,6 +304,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.UI.WeaponSlotView
   _content: {fileID: 5248795210412482139}
   _chargeText: {fileID: 7438945679822025651}
+  _icon: {fileID: 3475330252791856020}
   _nextMarker: {fileID: 640200855830069962}
 --- !u!1 &5248795210412482139
 GameObject:

@@ -18,11 +18,17 @@ namespace GunSurprise.Player
 
         [SerializeField] private InputActionReference _fireAction;
 
-        private readonly Queue<float> _giftCharges = new Queue<float>(Capacity);
+        [SerializeField] private WeaponData[] _availableWeapons;
+        [SerializeField] private Weapon _burstWeapon;
+        [SerializeField] private Weapon _shotgunWeapon;
 
-        public bool HasSpace => _giftCharges.Count < Capacity;
+        private readonly Queue<WeaponGift> _gifts = new Queue<WeaponGift>(Capacity);
+
+        private Weapon _activeWeapon;
+
+        public bool HasSpace => _gifts.Count < Capacity;
         public event Action QueueChanged;
-        public int GiftCount => _giftCharges.Count;
+        public int GiftCount => _gifts.Count;
 
         public void ReceiveGift(float charge)
         {
@@ -31,11 +37,11 @@ namespace GunSurprise.Player
                 return;
             }
 
-            _giftCharges.Enqueue(charge);
+            int index = UnityEngine.Random.Range(0, _availableWeapons.Length);
+            WeaponData data = _availableWeapons[index];
+
+            _gifts.Enqueue(new WeaponGift(data, charge));
             QueueChanged?.Invoke();
-#if UNITY_EDITOR
-            Debug.Log($"Получено оружие. В очереди: {_giftCharges.Count}/{Capacity}", this);
-#endif
         }
 
         private void OnEnable()
@@ -52,17 +58,29 @@ namespace GunSurprise.Player
             _aimAction.action.Disable();
 
             _fireAction.action.performed -= OnFirePerformed;
+
+            if (_activeWeapon != null)
+            {
+                _activeWeapon.CancelFire();
+            }
         }
 
-        private void OnFirePerformed(
-            InputAction.CallbackContext context)
+        private void OnFirePerformed(InputAction.CallbackContext context)
         {
-            if (_giftCharges.Count == 0)
+            if (_activeWeapon != null && _activeWeapon.IsBusy)
             {
                 return;
             }
 
-            Vector2 mousePosition = _aimAction.action.ReadValue<Vector2>();
+            bool continuing = _activeWeapon != null && _activeWeapon.HasRemainingShots;
+
+            if (!continuing && _gifts.Count == 0)
+            {
+                return;
+            }
+
+            Vector2 mousePosition =
+                _aimAction.action.ReadValue<Vector2>();
 
             Vector3 screenPoint = new Vector3(mousePosition.x, mousePosition.y, -_camera.transform.position.z);
 
@@ -75,19 +93,39 @@ namespace GunSurprise.Player
                 return;
             }
 
-            float charge = _giftCharges.Dequeue();
+            direction.Normalize();
+
+            if (continuing)
+            {
+                _activeWeapon.FireNext(origin, direction);
+                return;
+            }
+
+            WeaponGift gift = _gifts.Dequeue();
+
+            switch (gift.Data.Type)
+            {
+                case WeaponType.Burst:
+                    _activeWeapon = _burstWeapon;
+                    break;
+
+                case WeaponType.Shotgun:
+                    _activeWeapon = _shotgunWeapon;
+                    break;
+
+                default:
+                    _activeWeapon = _weapon;
+                    break;
+            }
+
             QueueChanged?.Invoke();
 
-            _weapon.Fire(origin, direction.normalized);
-
-#if UNITY_EDITOR
-            Debug.Log($"Оружие применено. Заряд подарка: {charge}. " + $"Осталось: {_giftCharges.Count}", this);
-#endif
+            _activeWeapon.Fire(origin, direction, gift.Data);
         }
 
-        public void CopyGiftCharges(float[] destination)
+        public void CopyGifts(WeaponGift[] destination)
         {
-            _giftCharges.CopyTo(destination, 0);
+            _gifts.CopyTo(destination, 0);
         }
     }
 }

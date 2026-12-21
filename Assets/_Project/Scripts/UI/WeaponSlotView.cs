@@ -1,5 +1,7 @@
+using GunSurprise.Weapons;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace GunSurprise.UI
 {
@@ -9,17 +11,22 @@ namespace GunSurprise.UI
 
         [SerializeField] private TMP_Text _chargeText;
 
+        [SerializeField] private Image _icon;
+
         [SerializeField] private GameObject _nextMarker;
 
-        public void SetState(bool occupied, float charge, bool isNext)
+        public void SetState(bool occupied, WeaponGift gift, bool isNext)
         {
             _content.SetActive(occupied);
             _nextMarker.SetActive(isNext);
 
-            if (occupied)
+            if (!occupied)
             {
-                _chargeText.SetText("{0}%", charge);
+                return;
             }
+
+            _icon.sprite = gift.Data.Icon;
+            _chargeText.SetText("{0}%", gift.Charge);
         }
     }
 }
