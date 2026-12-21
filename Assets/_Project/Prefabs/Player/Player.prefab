@@ -207,7 +207,11 @@ GameObject:
   - component: {fileID: 2632745695795121957}
   - component: {fileID: 2285459971119858123}
   - component: {fileID: 8159850873113248647}
-  - component: {fileID: 1058380155089701609}
+  - component: {fileID: 8376386553668279688}
+  - component: {fileID: 6866872483338129865}
+  - component: {fileID: 7918194087841361834}
+  - component: {fileID: 759439777666000926}
+  - component: {fileID: 1263669518908915933}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -228,7 +232,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 5522973889070533555}
+  - {fileID: 8314321195489998109}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &427539240202489881
@@ -379,25 +383,235 @@ MonoBehaviour:
   _rigidbody: {fileID: 2632745695795121957}
   _moveAction: {fileID: 7366456909011705961, guid: 875a6e7d800ca5e408de872efd7241a1, type: 3}
   _moveSpeed: 4
---- !u!95 &1058380155089701609
-Animator:
-  serializedVersion: 7
+--- !u!114 &8376386553668279688
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7995718976858794875}
   m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: f7f1074edeffb5b488416f3328b0c326, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94ea1d71092c3fe4aaac8b4ec1f528d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Combat.Health
+  _maxHealth: 20
+  _onDied:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8159850873113248647}
+        m_TargetAssemblyTypeName: GunSurprise.Player.PlayerMovement, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 6866872483338129865}
+        m_TargetAssemblyTypeName: GunSurprise.Player.PlayerAutoAttack, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 759439777666000926}
+        m_TargetAssemblyTypeName: GunSurprise.Player.PlayerGiftActivation, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1263669518908915933}
+        m_TargetAssemblyTypeName: GunSurprise.Player.PlayerGiftWeapon, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &6866872483338129865
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7995718976858794875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f313d7250ba2c214192eba19e979f9ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Player.PlayerAutoAttack
+  _enemyLayers:
+    serializedVersion: 2
+    m_Bits: 8
+  _attackRadius: 1.5
+  _attackInterval: 0.6
+  _damage: 3
+  _onHit:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 7918194087841361834}
+        m_TargetAssemblyTypeName: GunSurprise.Player.PlayerAdrenaline, Assembly-CSharp
+        m_MethodName: AddCharge
+        m_Mode: 4
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 25
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &7918194087841361834
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7995718976858794875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d113f08cdc04c654c8ce7736ac1eefaa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Player.PlayerAdrenaline
+  _onChargeChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UnityEngine.UI.Slider, UnityEngine.UI
+        m_MethodName: SetValueWithoutNotify
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &759439777666000926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7995718976858794875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdda1e6b17d269d4b859e362df8852ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Player.PlayerGiftActivation
+  _adrenaline: {fileID: 7918194087841361834}
+  _giftWeapon: {fileID: 1263669518908915933}
+  _activateAction: {fileID: -6553155671818407742, guid: 875a6e7d800ca5e408de872efd7241a1, type: 3}
+--- !u!114 &1263669518908915933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7995718976858794875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ab919f1085379048a92f47c82bf3f05, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Player.PlayerGiftWeapon
+  _weapon: {fileID: 3203168685988827365}
+  _camera: {fileID: 0}
+  _aimAction: {fileID: 8773865985191333290, guid: 875a6e7d800ca5e408de872efd7241a1, type: 3}
+  _fireAction: {fileID: -5619233949658101064, guid: 875a6e7d800ca5e408de872efd7241a1, type: 3}
+  _availableWeapons:
+  - {fileID: 11400000, guid: 32b413409f32d0e4eb1396b3c135df9f, type: 2}
+  _burstWeapon: {fileID: 0}
+  _shotgunWeapon: {fileID: 0}
+--- !u!1001 &299658375521588219
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1587837730765855127}
+    m_Modifications:
+    - target: {fileID: 8466878849156152063, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_Name
+      value: SingleShotWeapon
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+--- !u!114 &3203168685988827365 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2908033736298431262, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+  m_PrefabInstance: {fileID: 299658375521588219}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e53897bf63c2824489b19236849951d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Weapons.SingleShotWeapon
+--- !u!4 &8314321195489998109 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8595962832258983654, guid: b30f312163d84c04a9ff3d57c3ea4bc4, type: 3}
+  m_PrefabInstance: {fileID: 299658375521588219}
+  m_PrefabAsset: {fileID: 0}
