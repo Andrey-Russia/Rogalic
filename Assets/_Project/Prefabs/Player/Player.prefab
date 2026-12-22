@@ -212,6 +212,8 @@ GameObject:
   - component: {fileID: 7918194087841361834}
   - component: {fileID: 759439777666000926}
   - component: {fileID: 1263669518908915933}
+  - component: {fileID: 1532718618483208076}
+  - component: {fileID: 4388888895206485898}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -233,6 +235,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 8314321195489998109}
+  - {fileID: 5522973889070533555}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &427539240202489881
@@ -480,6 +483,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 4388888895206485898}
+        m_TargetAssemblyTypeName: GunSurprise.Rendering.CharacterAnimation, Assembly-CSharp
+        m_MethodName: PlayAttack
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 25
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &7918194087841361834
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -494,19 +509,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Player.PlayerAdrenaline
   _onChargeChanged:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UnityEngine.UI.Slider, UnityEngine.UI
-        m_MethodName: SetValueWithoutNotify
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &759439777666000926
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -542,6 +545,48 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 32b413409f32d0e4eb1396b3c135df9f, type: 2}
   _burstWeapon: {fileID: 0}
   _shotgunWeapon: {fileID: 0}
+--- !u!95 &1532718618483208076
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7995718976858794875}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f7f1074edeffb5b488416f3328b0c326, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &4388888895206485898
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7995718976858794875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c8ff1076d0f194bab5a0fe9f0fd2d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Rendering.CharacterAnimation
+  _health: {fileID: 8376386553668279688}
+  _body: {fileID: 2632745695795121957}
+  _sprite: {fileID: 427539240202489881}
+  _animator: {fileID: 1532718618483208076}
+  _attackAnimator: {fileID: 617668474420524185}
+  _onDeathAnimationFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1001 &299658375521588219
 PrefabInstance:
   m_ObjectHideFlags: 0

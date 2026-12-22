@@ -50,6 +50,22 @@ MonoBehaviour:
     m_Localized: Close
     m_Metadata:
       m_Items: []
+  - m_Id: 1796001806409728
+    m_Localized: Defeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1796000741056512
+    m_Localized: Victory!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1797837141565440
+    m_Localized: Retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1797838341136384
+    m_Localized: Main Menu
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

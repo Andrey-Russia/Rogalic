@@ -15,13 +15,15 @@ GameObject:
   - component: {fileID: 5184760998567679688}
   - component: {fileID: 6981040863358888914}
   - component: {fileID: 6268157552607365386}
+  - component: {fileID: 1290491820840983808}
+  - component: {fileID: 5260107942832206399}
   m_Layer: 3
   m_Name: EnemyWarrior
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1651061790745813976
 Transform:
   m_ObjectHideFlags: 0
@@ -187,7 +189,9 @@ MonoBehaviour:
   _moveSpeed: 2
   _damage: 1
   _attackInterval: 1
-  _knockback: {fileID: 0}
+  _knockback: {fileID: 6268157552607365386}
+  _health: {fileID: 6981040863358888914}
+  _animation: {fileID: 5260107942832206399}
 --- !u!114 &6981040863358888914
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -204,10 +208,10 @@ MonoBehaviour:
   _onDied:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 618701573381042331}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
+      - m_Target: {fileID: 5184760998567679688}
+        m_TargetAssemblyTypeName: GunSurprise.Enemies.EnemyWarrior, Assembly-CSharp
+        m_MethodName: StopForDeath
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -229,3 +233,57 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Combat.KnockbackReceiver
   _deceleration: 20
+--- !u!95 &1290491820840983808
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 618701573381042331}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8c6e8692e514f9e4bb100d02b82c6480, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &5260107942832206399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 618701573381042331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c8ff1076d0f194bab5a0fe9f0fd2d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Rendering.CharacterAnimation
+  _health: {fileID: 6981040863358888914}
+  _body: {fileID: 5652721669731461981}
+  _sprite: {fileID: 5458235338524701467}
+  _animator: {fileID: 1290491820840983808}
+  _attackAnimator: {fileID: 1290491820840983808}
+  _onDeathAnimationFinished:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 5184760998567679688}
+        m_TargetAssemblyTypeName: GunSurprise.Enemies.EnemyWarrior, Assembly-CSharp
+        m_MethodName: ReturnToPool
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GunSurprise.Weapons.WeaponData
   _damage: 2
   _range: 6
-  _icon: {fileID: 892964638181408460, guid: 5eb9ea3265d7c174e93dd446b51c70d6, type: 3}
+  _icon: {fileID: 1632053909474226046, guid: 221479e36f785a040a52f99b2a9e5221, type: 3}
   _weapon: {fileID: 11400000}
   _burstsCount: 5
   _burstsInterval: 0.2

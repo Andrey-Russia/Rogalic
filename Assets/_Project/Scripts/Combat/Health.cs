@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
+using System;
 
 namespace GunSurprise.Combat
 {
@@ -12,10 +13,11 @@ namespace GunSurprise.Combat
         public float MaxHealth => _maxHealth;
         public float CurrentHealth { get; private set; }
         public bool IsDead => CurrentHealth <= 0f;
+        public event Action Changed;
 
         private void Awake()
         {
-            CurrentHealth = _maxHealth;
+            ResetHealth();
         }
 
         public void TakeDamage(float damage)
@@ -26,11 +28,18 @@ namespace GunSurprise.Combat
             }
 
             CurrentHealth = Mathf.Max(0f, CurrentHealth - damage);
+            Changed?.Invoke();
 
             if (IsDead)
             {
                 _onDied.Invoke();
             }
+        }
+
+        public void ResetHealth()
+        {
+            CurrentHealth = _maxHealth;
+            Changed?.Invoke();
         }
 
 #if UNITY_EDITOR

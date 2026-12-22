@@ -47,6 +47,22 @@ MonoBehaviour:
     m_Key: common.close
     m_Metadata:
       m_Items: []
+  - m_Id: 1796000741056512
+    m_Key: result.victory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1796001806409728
+    m_Key: result.defeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1797837141565440
+    m_Key: result.retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1797838341136384
+    m_Key: result.mainMenu
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

@@ -1,5 +1,6 @@
 using GunSurprise.Combat;
 using UnityEngine;
+using GunSurprise.Rendering;
 
 namespace GunSurprise.Enemies
 {
@@ -17,8 +18,18 @@ namespace GunSurprise.Enemies
         
         [SerializeField] private KnockbackReceiver _knockback;
 
+        [SerializeField] private Health _health;
+
+        [SerializeField] private CharacterAnimation _animation;
+
         private bool _isTouchingTarget;
         private float _nextAttackTime;
+        private EnemyPool _pool;
+
+        public void Initialize(EnemyPool pool)
+        {
+            _pool = pool;
+        }
 
         private void FixedUpdate()
         {
@@ -37,6 +48,8 @@ namespace GunSurprise.Enemies
             if (_isTouchingTarget && Time.time >= _nextAttackTime)
             {
                 _nextAttackTime = Time.time + _attackInterval;
+
+                _animation.PlayAttack();
                 _target.TakeDamage(_damage);
             }
         }
@@ -62,6 +75,36 @@ namespace GunSurprise.Enemies
             _rigidbody.linearVelocity = Vector2.zero;
             _isTouchingTarget = false;
             _nextAttackTime = 0f;
+        }
+
+        public void PrepareForSpawn(Vector2 position, Health target)
+        {
+            _target = target;
+
+            _health.ResetHealth();
+            _knockback.ResetState();
+
+            _isTouchingTarget = false;
+            _nextAttackTime = 0f;
+
+            _rigidbody.position = position;
+            _rigidbody.linearVelocity = Vector2.zero;
+            _rigidbody.angularVelocity = 0f;
+            _rigidbody.simulated = true;
+            enabled = true;
+        }
+
+        public void ReturnToPool()
+        {
+            _pool.Despawn(this);
+        }
+
+        public void StopForDeath()
+        {
+            enabled = false;
+
+            _rigidbody.linearVelocity = Vector2.zero;
+            _rigidbody.simulated = false;
         }
     }
 }

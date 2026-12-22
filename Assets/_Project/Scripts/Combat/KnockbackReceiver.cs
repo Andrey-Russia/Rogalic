@@ -20,6 +20,11 @@ namespace GunSurprise.Combat
 
         private void OnDisable()
         {
+            ResetState();
+        }
+
+        public void ResetState()
+        {
             Velocity = Vector2.zero;
         }
     }
